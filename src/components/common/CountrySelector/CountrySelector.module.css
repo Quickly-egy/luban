@@ -1,0 +1,361 @@
+/* CountrySelector styles with new auto-detection features */
+
+/* Main container */
+.countrySelector {
+  position: relative;
+}
+
+/* Selector button */
+.selectorButton {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  min-width: 140px;
+}
+
+.selectorButton:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+/* Current country display */
+.currentCountry {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+/* Country info container */
+.countryInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+.countryName {
+  font-weight: 500;
+  color: #333;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.countryCode {
+  font-size: 12px;
+  color: #666;
+  line-height: 1;
+}
+
+/* Flag container */
+.flagContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 18px;
+  border-radius: 2px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Dropdown icon */
+.dropdownIcon {
+  color: #666;
+  font-size: 12px;
+  transition: transform 0.2s ease;
+}
+
+/* Auto-detected location icons */
+.autoDetectedIcon {
+  color: #00bd7e;
+  font-size: 12px;
+  margin-left: 4px;
+}
+
+.autoDetectedIconMobile {
+  color: #00bd7e;
+  font-size: 14px;
+  margin-left: 6px;
+}
+
+/* Desktop dropdown */
+.dropdown {
+  position: relative;
+}
+
+.dropdownMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  min-width: 280px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+/* Location info section */
+.locationInfoSection {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  background: #f8f9fa;
+}
+
+.locationInfoHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #00bd7e;
+  font-weight: 500;
+}
+
+.infoIcon {
+  font-size: 12px;
+}
+
+.redetectButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+  margin-left: auto;
+}
+
+.redetectButton:hover:not(:disabled) {
+  background: rgba(0, 189, 126, 0.1);
+}
+
+.redetectButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.syncIcon {
+  font-size: 12px;
+  color: #00bd7e;
+  transition: transform 0.2s ease;
+}
+
+.syncIcon.spinning {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.locationDetails {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #666;
+}
+
+.divider {
+  height: 1px;
+  background: #e0e0e0;
+  margin: 8px 0 0;
+}
+
+/* Countries dropdown */
+.countriesDropdown {
+  padding: 8px 0;
+}
+
+.countryOption {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  text-align: left;
+}
+
+.countryOption:hover {
+  background: #f5f5f5;
+}
+
+.countryOption.selected {
+  background: rgba(0, 189, 126, 0.1);
+  color: #00bd7e;
+}
+
+.checkIcon {
+  margin-left: auto;
+  color: #00bd7e;
+  font-size: 14px;
+}
+
+/* Mobile styles */
+.locationInfoSectionMobile {
+  padding: 16px;
+  border-bottom: 1px solid #f0f0f0;
+  background: #f8f9fa;
+  margin-bottom: 8px;
+}
+
+.locationInfoHeaderMobile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #00bd7e;
+  font-weight: 500;
+}
+
+.redetectButtonMobile {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+  margin-left: auto;
+}
+
+.redetectButtonMobile:hover:not(:disabled) {
+  background: rgba(0, 189, 126, 0.1);
+}
+
+.redetectButtonMobile:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.syncIconMobile {
+  font-size: 14px;
+  color: #00bd7e;
+  transition: transform 0.2s ease;
+}
+
+.syncIconMobile.spinning {
+  animation: spin 1s linear infinite;
+}
+
+.locationDetailsMobile {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #666;
+}
+
+.dividerMobile {
+  height: 1px;
+  background: #e0e0e0;
+  margin: 12px 0 0;
+}
+
+/* Bottom sheet styles */
+.countriesBottomSheet {
+  padding: 0;
+  direction: rtl;
+}
+
+.countryOptionBottomSheet {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 16px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  text-align: right;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.countryOptionBottomSheet:hover {
+  background: #f5f5f5;
+}
+
+.countryOptionBottomSheet.selectedBottomSheet {
+  background: rgba(0, 189, 126, 0.1);
+  color: #00bd7e;
+}
+
+.countryInfoBottomSheet {
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.countryTextBottomSheet {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.countryNameBottomSheet {
+  font-weight: 500;
+  font-size: 16px;
+  color: #333;
+  line-height: 1.2;
+}
+
+.countryCodeBottomSheet {
+  font-size: 14px;
+  color: #666;
+  line-height: 1;
+}
+
+.checkIconBottomSheet {
+  color: #00bd7e;
+  font-size: 16px;
+  margin-right: 8px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .selectorButton {
+    min-width: 120px;
+    padding: 6px 8px;
+  }
+  
+  .countryName {
+    font-size: 13px;
+  }
+  
+  .countryCode {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .selectorButton {
+    min-width: 100px;
+    padding: 4px 6px;
+  }
+  
+  .countryName {
+    font-size: 12px;
+  }
+  
+  .countryCode {
+    font-size: 10px;
+  }
+  
+  .dropdownMenu {
+    min-width: 260px;
+  }
+}

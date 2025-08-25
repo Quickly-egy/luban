@@ -1,0 +1,72 @@
+.secHeader {}
+
+.secHeader .container {
+    flex-wrap: wrap;
+    padding: 15px 0;
+}
+
+.secHeader .container .social {
+    gap: 10px;
+}
+
+.secHeader .container .social a {
+    color: #4a5568;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.secHeader .container .social a:hover {
+    transform: translateY(-3px) scale(1.1);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    color: #00bd7e;
+}
+
+/* start right side contact */
+.secHeader .container .contact {
+    gap: 20px;
+}
+
+.secHeader .container .contact a {
+    gap: 10px;
+}
+
+.secHeader .container .contact a p {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.secHeader .container .contact a:hover p {
+    color: #00bd7e !important;
+}
+
+.secHeader .container .contact a span {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+
+.secHeader .container .contact a span .icon {
+    border-radius: 100%;
+    -webkit-border-radius: 100%;
+    -moz-border-radius: 100%;
+    -ms-border-radius: 100%;
+    -o-border-radius: 100%;
+}
+
+@media(max-width:835px) {
+    .secHeader .container {
+        flex-direction: column;
+        gap: 15px;
+        justify-content: center;
+        align-items: center;
+    }
+}

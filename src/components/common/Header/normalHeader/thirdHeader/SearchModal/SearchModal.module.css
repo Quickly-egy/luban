@@ -1,0 +1,303 @@
+/* Search Dropdown Container */
+.searchDropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  margin-top: 4px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+/* Search Results Dropdown */
+.searchResults {
+  padding: 16px;
+}
+
+/* Loading State */
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  gap: 10px;
+}
+
+.spinner {
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #3498db;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.error {
+  color: #e53935;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Results Header */
+.resultsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding: 0 8px;
+}
+
+.resultsHeader h4 {
+  margin: 0;
+  color: #333;
+  font-size: 16px;
+}
+
+.viewAllButton {
+  background: none;
+  border: none;
+  color: #3498db;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Results List */
+.resultsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Product Item */
+.productItem {
+  display: flex;
+  gap: 16px;
+  padding: 12px;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+  cursor: pointer;
+}
+
+.productItem:hover {
+  background-color: #f5f5f5;
+}
+
+/* Product Image */
+.productImage {
+  width: 80px;
+  height: 80px;
+  flex-shrink: 0;
+}
+
+.productImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.discountBadge {
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  background: linear-gradient(135deg, #7cb342 0%, #8bc34a 100%);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 0 0 8px 0;
+  font-size: 11px;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(124, 179, 66, 0.3);
+  backdrop-filter: blur(5px);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Product Details */
+.productDetails {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.productCategory {
+  font-size: 12px;
+  color: #666;
+}
+
+.productName {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.productPrice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.originalPrice {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 0.9em;
+}
+
+.discountedPrice {
+  color: #e53935;
+  font-weight: bold;
+}
+
+.price {
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.stockStatus {
+  font-size: 11px;
+  font-weight: 500;
+  font-family: "Cairo", sans-serif;
+}
+
+.inStock {
+  color: #059669;
+}
+
+.outOfStock {
+  color: #dc2626;
+}
+
+/* Product Actions */
+.productActions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.actionButton {
+  background: none;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 4px 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.actionButton:hover {
+  background-color: #f0f0f0;
+}
+
+.cartButton {
+  color: #3498db;
+}
+
+.cartButton:disabled {
+  color: #999;
+  cursor: not-allowed;
+}
+
+.wishlistButton {
+  color: #e74c3c;
+}
+
+.wishlistButton.active {
+  background-color: #fde8e7;
+  border-color: #e74c3c;
+}
+
+/* No Results */
+.noResults {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+}
+
+.noResultsIcon {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: #d1d5db;
+}
+
+.noResults h4 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #374151;
+  font-family: "Cairo", sans-serif;
+}
+
+.noResults p {
+  margin: 0;
+  font-size: 14px;
+  font-family: "Cairo", sans-serif;
+  line-height: 1.4;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .searchResults {
+    max-height: 400px;
+  }
+
+  .productItem {
+    padding: 10px;
+  }
+
+  .productImage {
+    width: 50px;
+    height: 50px;
+  }
+
+  .productName {
+    font-size: 13px;
+  }
+
+  .price {
+    font-size: 13px;
+  }
+
+  .actionButton {
+    padding: 5px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .searchResults {
+    max-height: 350px;
+  }
+
+  .productItem {
+    padding: 10px;
+  }
+
+  .productImage {
+    width: 60px;
+    height: 60px;
+  }
+
+  .productName {
+    font-size: 13px;
+  }
+
+  .price {
+    font-size: 14px;
+  }
+
+  .originalPrice {
+    font-size: 12px;
+  }
+
+  .actionButton {
+    padding: 6px;
+  }
+}

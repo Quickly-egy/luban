@@ -1,0 +1,424 @@
+/* Image Slider Styles */
+.image-slider {
+  position: relative;
+  width: 100%;
+  height: 48vh;
+  overflow: hidden;
+  /* background: #000; */
+  margin-top: 30px;
+  border-radius: 0;
+}
+
+.slider-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0;
+  transition: opacity 1.2s ease-in-out, transform 1.2s ease-in-out;
+  transform: scale(1.05);
+  /* كان فيه background-size أو background-position؟ شيلهم */
+  background: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slide.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.slide img {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.slide-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Navigation Arrows */
+.slider-arrow {
+  position: absolute !important;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(9, 198, 91);
+  color: rgb(255, 255, 255);
+  border: none;
+  font-size: 29px;
+  width: 40px;
+  height: 40px;
+  border-radius: 30px;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+  font-weight: bold;
+}
+
+.slider-arrow:hover {
+  /* background: rgba(0, 0, 0, 0.8);
+  transform: translateY(-50%) scale(1.1); */
+  box-shadow: 0 0 8px #64748b;
+}
+
+.slider-arrow-prev {
+  left: 20px;
+}
+
+.slider-arrow-next {
+  right: 0px;
+}
+
+/* Dots Navigation */
+.slider-dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 10;
+}
+
+.slider-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.slider-dot:hover {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.slider-dot.active {
+  background: rgba(4, 114, 183, 0.4);
+  transform: scale(1.2);
+}
+
+/* Loading Animation */
+.slider-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Shimmer Effect */
+.shimmer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 80%;
+  max-width: 600px;
+  height: 60%;
+}
+
+.shimmer-item {
+  width: 100%;
+  height: 25%;
+  background: linear-gradient(
+    90deg,
+    #f0f0f0 25%,
+    #e0e0e0 50%,
+    #f0f0f0 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.6),
+    transparent
+  );
+  animation: shimmer-wave 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes shimmer-wave {
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+/* Image Loading Overlay */
+.image-loading-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  transition: opacity 0.5s ease;
+}
+
+.image-loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-top: 3px solid #ffffff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Error State */
+.slider-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  background: #f8fafc;
+  color: #64748b;
+  font-family: 'Cairo', sans-serif;
+}
+
+.slider-error p {
+  margin: 0;
+  font-size: 16px;
+  text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 1440px) {
+  .image-slider {
+    height: 44vh;
+  }
+}
+
+@media (max-width: 1200px) {
+  .image-slider {
+    height: 40vh;
+  }
+}
+
+@media (max-width: 1024px) {
+  .image-slider {
+    height: 36vh;
+  }
+  
+  .shimmer-container {
+    width: 85%;
+    height: 65%;
+  }
+  
+  .shimmer-item {
+    height: 28%;
+  }
+  
+  .slider-arrow {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+  
+  .slider-arrow-prev {
+    left: 15px;
+  }
+  
+  .slider-arrow-next {
+    right: 15px;
+  }
+}
+
+@media (max-width: 885px) {
+  .image-slider {
+    height: 13vh;
+    width: 100%;
+  }
+  
+  .shimmer-container {
+    width: 90%;
+    height: 85%;
+    gap: 8px;
+  }
+  
+  .shimmer-item {
+    height: 40%;
+    border-radius: 4px;
+  }
+  
+  .slider-arrow {
+    width: 35px;
+    height: 35px;
+    font-size: 18px;
+  }
+  
+  .slider-arrow-prev {
+    left: 10px;
+  }
+  
+  .slider-arrow-next {
+    right: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .image-slider {
+    height: 29vh;
+  }
+  
+  .shimmer-container {
+    width: 90%;
+    height: 70%;
+    gap: 12px;
+  }
+  
+  .shimmer-item {
+    height: 30%;
+    border-radius: 6px;
+  }
+  
+  .image-loading-spinner {
+    width: 30px;
+    height: 30px;
+    border-width: 2px;
+  }
+  
+  .slider-arrow {
+    width: 35px;
+    height: 35px;
+    font-size: 18px;
+  }
+  
+  .slider-dots {
+    bottom: 15px;
+  }
+  
+  .slider-dot {
+    width: 10px;
+    height: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .image-slider {
+    height: 25vh;
+  }
+  
+  .shimmer-container {
+    width: 95%;
+    height: 75%;
+    gap: 10px;
+  }
+  
+  .shimmer-item {
+    height: 32%;
+    border-radius: 4px;
+  }
+  
+  .slider-arrow {
+    width: 30px;
+    height: 30px;
+    font-size: 16px;
+  }
+  
+  .slider-arrow-prev {
+    left: 8px;
+  }
+  
+  .slider-arrow-next {
+    right: 8px;
+  }
+  
+  .slider-dots {
+    bottom: 10px;
+    gap: 6px;
+  }
+  
+  .slider-dot {
+    width: 8px;
+    height: 8px;
+  }
+}
+
+@media (max-width: 360px) {
+  .image-slider {
+    height: 22vh;
+  }
+  
+  .shimmer-container {
+    width: 100%;
+    height: 80%;
+    gap: 8px;
+  }
+  
+  .shimmer-item {
+    height: 35%;
+    border-radius: 3px;
+  }
+  
+  .slider-arrow {
+    width: 28px;
+    height: 28px;
+    font-size: 14px;
+  }
+  
+  .slider-arrow-prev {
+    left: 5px;
+  }
+  
+  .slider-arrow-next {
+    right: 5px;
+  }
+}

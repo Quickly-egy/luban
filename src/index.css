@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@100..900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --main-color: #009970;
+  --main-font: 'Cairo', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box !important;
+  font-family: 'Cairo', sans-serif !important;
+  /* user-select: none; */
+}
+
+a{
+  text-decoration: none;
+ 
+}
+
+ul{
+  list-style: none;
+}
+
+body {
+  font-family: var(--main-font) !important;
+  width: 100%;
+  direction: rtl;
+  scrollbar-gutter: stable;
+}
+
+html {
+  width: 100%;
+  scrollbar-gutter: stable;
+
+}
+
+.error {
+  color: red;
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+  font-family: 'Cairo', sans-serif !important;
+}
+
+/* تحسين شكل شريط التمرير */
+/* Webkit browsers (Chrome, Safari, newer versions of Edge) */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #4caf50, #45a049);
+  border-radius: 10px;
+  border: 2px solid #f1f1f1;
+  transition: all 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #45a049, #3d8b40);
+  border: 2px solid #e0e0e0;
+}
+
+::-webkit-scrollbar-thumb:active {
+  background: linear-gradient(135deg, #3d8b40, #2e7d32);
+}
+
+/* Firefox */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #4caf50 #f1f1f1;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.center-x {
+  display: flex;
+  justify-content: center;
+}
+.between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* Container مخصص لصفحة المنتجات فقط - تم تعطيل القيود العامة */
+.container:not(.products-page .container) {
+  padding: 0 15px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .container:not(.products-page .container) {
+    width: 750px;
+  }
+}
+
+/*medium*/
+@media (min-width: 992px) {
+  .container:not(.products-page .container) {
+    width: 970px;
+  }
+}
+
+/*larg*/
+
+@media (min-width: 1200px) {
+  .container:not(.products-page .container) {
+    width: 1170px;
+  }
+}
+
+/* end media for containers */
+
+.app {
+  min-height: 100vh;
+  /* display: flex;
+  flex-direction: column;
+  align-items: center; */
+  width: 100%;
+  max-width: none;
+  overflow-x: hidden;
+  /* background-color: red !important; */
+}
+
+/* تأكد من أن صفحة المنتجات تأخذ العرض الكامل */
+.products-page {
+  width: 100% !important;
+  max-width: none !important;
+}
+
+.products-page * {
+  max-width: none !important;
+}
+
+.main-content {
+
+  padding: 0;
+  width: 100%;
+}
+/* @media(max-width:800px){
+  .between{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+} */

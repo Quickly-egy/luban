@@ -1,0 +1,16 @@
+[09-Jun-2025 16:05:09 UTC] PHP Fatal error:  Uncaught Exception: This script must be run from the command line. in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/Resources/bin/extract-tentative-return-types.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/Resources/bin/extract-tentative-return-types.php on line 14
+[12-Jun-2025 05:29:22 UTC] PHP Fatal error:  Uncaught Exception: This script must be run from the command line. in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/Resources/bin/extract-tentative-return-types.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/Resources/bin/extract-tentative-return-types.php on line 14
+[12-Jun-2025 05:38:08 UTC] PHP Fatal error:  Uncaught Exception: This script must be run from the command line. in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/Resources/bin/extract-tentative-return-types.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/Resources/bin/extract-tentative-return-types.php on line 14
+[25-Jun-2025 19:39:08 UTC] PHP Fatal error:  Uncaught Exception: This script must be run from the command line. in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/Resources/bin/extract-tentative-return-types.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/Resources/bin/extract-tentative-return-types.php on line 14

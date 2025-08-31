@@ -1,0 +1,12 @@
+[25-Jun-2025 19:12:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Compilers\Compiler" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Compilers/BladeCompiler.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Compilers/BladeCompiler.php on line 15
+[01-Jul-2025 07:09:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Compilers\Compiler" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Compilers/BladeCompiler.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Compilers/BladeCompiler.php on line 15
+[01-Jul-2025 07:19:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Compilers\Compiler" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Compilers/BladeCompiler.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Compilers/BladeCompiler.php on line 15

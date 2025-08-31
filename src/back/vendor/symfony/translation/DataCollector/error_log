@@ -1,0 +1,20 @@
+[09-Jun-2025 06:28:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollector/TranslationDataCollector.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollector/TranslationDataCollector.php on line 26
+[13-Jun-2025 21:36:43 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollector/TranslationDataCollector.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollector/TranslationDataCollector.php on line 26
+[13-Jun-2025 21:53:02 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollector/TranslationDataCollector.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollector/TranslationDataCollector.php on line 26
+[14-Jun-2025 01:46:06 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollector/TranslationDataCollector.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollector/TranslationDataCollector.php on line 26
+[25-Jun-2025 19:45:01 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollector/TranslationDataCollector.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollector/TranslationDataCollector.php on line 26

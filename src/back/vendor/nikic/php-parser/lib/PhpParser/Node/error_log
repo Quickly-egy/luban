@@ -1,0 +1,180 @@
+[23-Jun-2025 13:54:34 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/StaticVar.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/StaticVar.php on line 8
+[25-Jun-2025 19:23:19 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Arg.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Arg.php on line 7
+[25-Jun-2025 19:23:19 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/ArrayItem.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/ArrayItem.php on line 7
+[25-Jun-2025 19:23:20 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Attribute.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Attribute.php on line 8
+[25-Jun-2025 19:23:20 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/AttributeGroup.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/AttributeGroup.php on line 7
+[25-Jun-2025 19:23:21 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/ClosureUse.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/ClosureUse.php on line 7
+[25-Jun-2025 19:23:21 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/ComplexType.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/ComplexType.php on line 12
+[25-Jun-2025 19:23:22 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Const_.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Const_.php on line 7
+[25-Jun-2025 19:23:22 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/DeclareItem.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/DeclareItem.php on line 8
+[25-Jun-2025 19:23:23 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Expr.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Expr.php on line 7
+[25-Jun-2025 19:23:24 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\Node" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/FunctionLike.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/FunctionLike.php on line 7
+[25-Jun-2025 19:23:24 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Identifier.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Identifier.php on line 10
+[25-Jun-2025 19:23:25 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/InterpolatedStringPart.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/InterpolatedStringPart.php on line 7
+[25-Jun-2025 19:23:25 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Node\ComplexType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/IntersectionType.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/IntersectionType.php on line 5
+[25-Jun-2025 19:23:26 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/MatchArm.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/MatchArm.php on line 8
+[25-Jun-2025 19:23:26 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Name.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Name.php on line 7
+[25-Jun-2025 19:23:27 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Node\ComplexType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/NullableType.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/NullableType.php on line 7
+[25-Jun-2025 19:23:27 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Param.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Param.php on line 9
+[25-Jun-2025 19:23:28 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/PropertyHook.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/PropertyHook.php on line 13
+[25-Jun-2025 19:23:28 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/PropertyItem.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/PropertyItem.php on line 8
+[25-Jun-2025 19:23:29 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Node\Expr" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Scalar.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Scalar.php on line 5
+[25-Jun-2025 19:23:29 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/StaticVar.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/StaticVar.php on line 8
+[25-Jun-2025 19:23:30 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Stmt.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Stmt.php on line 7
+[25-Jun-2025 19:23:30 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Node\ComplexType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/UnionType.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/UnionType.php on line 5
+[25-Jun-2025 19:23:31 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/UseItem.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/UseItem.php on line 9
+[25-Jun-2025 19:23:31 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/VariadicPlaceholder.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/VariadicPlaceholder.php on line 10
+[25-Jun-2025 19:23:32 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Node\Identifier" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/VarLikeIdentifier.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/VarLikeIdentifier.php on line 12
+[01-Jul-2025 15:39:40 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/InterpolatedStringPart.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/InterpolatedStringPart.php on line 7
+[02-Jul-2025 16:17:44 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/MatchArm.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/MatchArm.php on line 8
+[02-Jul-2025 16:18:46 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/UseItem.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/UseItem.php on line 9
+[02-Jul-2025 23:47:38 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/PropertyHook.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/PropertyHook.php on line 13
+[03-Jul-2025 00:04:02 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/ClosureUse.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/ClosureUse.php on line 7
+[03-Jul-2025 00:08:17 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Identifier.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Identifier.php on line 10
+[03-Jul-2025 00:09:21 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Node\ComplexType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/NullableType.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/NullableType.php on line 7
+[03-Jul-2025 00:10:23 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/DeclareItem.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/DeclareItem.php on line 8
+[03-Jul-2025 00:11:27 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Node\ComplexType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/UnionType.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/UnionType.php on line 5
+[03-Jul-2025 00:12:29 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Attribute.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Attribute.php on line 8
+[03-Jul-2025 00:26:10 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/ComplexType.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/ComplexType.php on line 12
+[03-Jul-2025 00:26:11 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/ArrayItem.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/ArrayItem.php on line 7
+[03-Jul-2025 00:26:15 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\Node" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/FunctionLike.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/FunctionLike.php on line 7
+[03-Jul-2025 00:26:25 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/PropertyItem.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/PropertyItem.php on line 8
+[03-Jul-2025 00:26:57 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/AttributeGroup.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/AttributeGroup.php on line 7
+[04-Jul-2025 20:18:22 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Node\Identifier" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/VarLikeIdentifier.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/VarLikeIdentifier.php on line 12
+[04-Jul-2025 20:20:30 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Node\ComplexType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/IntersectionType.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/IntersectionType.php on line 5
+[05-Jul-2025 05:18:12 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Node\Expr" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Scalar.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Scalar.php on line 5

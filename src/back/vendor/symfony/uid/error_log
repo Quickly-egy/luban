@@ -1,0 +1,264 @@
+[08-Jun-2025 03:30:14 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\AbstractUid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Ulid.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Ulid.php on line 21
+[08-Jun-2025 04:10:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV7.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV7.php on line 21
+[08-Jun-2025 04:11:41 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV3.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV3.php on line 21
+[08-Jun-2025 04:12:45 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV1.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV1.php on line 19
+[08-Jun-2025 04:13:48 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV4.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV4.php on line 19
+[08-Jun-2025 04:14:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV5.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV5.php on line 21
+[08-Jun-2025 04:15:53 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV6.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV6.php on line 21
+[08-Jun-2025 04:16:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV8.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV8.php on line 19
+[08-Jun-2025 09:25:52 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\AbstractUid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Uuid.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Uuid.php on line 19
+[09-Jun-2025 20:26:18 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Ulid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUlid.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUlid.php on line 14
+[09-Jun-2025 20:41:29 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Ulid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUlid.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUlid.php on line 14
+[10-Jun-2025 20:40:04 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUuid.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUuid.php on line 17
+[11-Jun-2025 08:22:04 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUuid.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUuid.php on line 14
+[20-Jun-2025 11:10:38 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\AbstractUid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Ulid.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Ulid.php on line 21
+[20-Jun-2025 11:10:44 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV7.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV7.php on line 21
+[20-Jun-2025 11:11:04 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV4.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV4.php on line 19
+[20-Jun-2025 11:12:05 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV6.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV6.php on line 21
+[20-Jun-2025 11:13:07 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV1.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV1.php on line 19
+[20-Jun-2025 11:14:08 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV3.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV3.php on line 21
+[20-Jun-2025 11:15:09 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV5.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV5.php on line 21
+[20-Jun-2025 11:16:14 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV8.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV8.php on line 19
+[20-Jun-2025 11:17:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\AbstractUid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Uuid.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Uuid.php on line 19
+[20-Jun-2025 11:20:22 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Ulid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUlid.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUlid.php on line 14
+[20-Jun-2025 11:21:10 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Ulid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUlid.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUlid.php on line 14
+[20-Jun-2025 11:22:14 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUuid.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUuid.php on line 17
+[20-Jun-2025 11:23:15 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUuid.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUuid.php on line 14
+[20-Jun-2025 11:33:00 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\AbstractUid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Ulid.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Ulid.php on line 21
+[20-Jun-2025 11:33:36 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV5.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV5.php on line 21
+[20-Jun-2025 11:34:38 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV1.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV1.php on line 19
+[20-Jun-2025 11:35:41 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV8.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV8.php on line 19
+[20-Jun-2025 11:36:42 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV3.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV3.php on line 21
+[20-Jun-2025 11:37:46 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV7.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV7.php on line 21
+[20-Jun-2025 11:38:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV4.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV4.php on line 19
+[20-Jun-2025 11:39:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV6.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV6.php on line 21
+[20-Jun-2025 11:42:02 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\AbstractUid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Uuid.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Uuid.php on line 19
+[20-Jun-2025 11:42:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Ulid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUlid.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUlid.php on line 14
+[20-Jun-2025 11:44:03 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\AbstractUid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Ulid.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Ulid.php on line 21
+[20-Jun-2025 11:45:06 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Ulid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUlid.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUlid.php on line 14
+[20-Jun-2025 11:46:07 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUuid.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUuid.php on line 17
+[20-Jun-2025 11:47:07 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUuid.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUuid.php on line 14
+[25-Jun-2025 19:45:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Ulid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUlid.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUlid.php on line 14
+[25-Jun-2025 19:45:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUuid.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUuid.php on line 14
+[25-Jun-2025 19:45:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Ulid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUlid.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUlid.php on line 14
+[25-Jun-2025 19:45:52 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUuid.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUuid.php on line 17
+[25-Jun-2025 19:45:52 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\AbstractUid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Ulid.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Ulid.php on line 21
+[25-Jun-2025 19:45:53 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\AbstractUid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Uuid.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Uuid.php on line 19
+[25-Jun-2025 19:45:53 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV1.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV1.php on line 19
+[25-Jun-2025 19:45:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV3.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV3.php on line 21
+[25-Jun-2025 19:45:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV4.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV4.php on line 19
+[25-Jun-2025 19:45:55 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV5.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV5.php on line 21
+[25-Jun-2025 19:45:55 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV6.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV6.php on line 21
+[25-Jun-2025 19:45:56 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV7.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV7.php on line 21
+[25-Jun-2025 19:45:56 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV8.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV8.php on line 19
+[20-Aug-2025 07:50:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV1.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV1.php on line 19
+[20-Aug-2025 07:50:45 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV4.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV4.php on line 19
+[20-Aug-2025 08:53:06 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUuid.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUuid.php on line 17
+[20-Aug-2025 11:57:01 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Ulid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUlid.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/NilUlid.php on line 14
+[20-Aug-2025 12:40:44 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV8.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV8.php on line 19
+[20-Aug-2025 13:15:12 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\AbstractUid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Ulid.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Ulid.php on line 21
+[20-Aug-2025 13:50:32 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\AbstractUid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Uuid.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/Uuid.php on line 19
+[20-Aug-2025 15:51:12 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV3.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV3.php on line 21
+[20-Aug-2025 16:18:53 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV5.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV5.php on line 21
+[20-Aug-2025 16:38:49 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Ulid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUlid.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUlid.php on line 14
+[20-Aug-2025 17:05:45 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV7.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV7.php on line 21
+[20-Aug-2025 21:33:36 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV6.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/UuidV6.php on line 21
+[20-Aug-2025 22:35:24 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Uid\Uuid" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUuid.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/uid/MaxUuid.php on line 14

@@ -1,0 +1,100 @@
+[10-Jun-2025 01:09:16 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/DumpCompletionCommand.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/DumpCompletionCommand.php on line 28
+[10-Jun-2025 01:15:20 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/CompleteCommand.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/CompleteCommand.php on line 33
+[10-Jun-2025 01:16:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/TraceableCommand.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/TraceableCommand.php on line 30
+[10-Jun-2025 01:19:40 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/ListCommand.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/ListCommand.php on line 26
+[10-Jun-2025 01:21:38 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/HelpCommand.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/HelpCommand.php on line 26
+[10-Jun-2025 01:22:40 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/LazyCommand.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/LazyCommand.php on line 27
+[25-Jun-2025 19:37:23 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/CompleteCommand.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/CompleteCommand.php on line 33
+[25-Jun-2025 19:37:23 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/DumpCompletionCommand.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/DumpCompletionCommand.php on line 28
+[25-Jun-2025 19:37:24 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/HelpCommand.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/HelpCommand.php on line 26
+[25-Jun-2025 19:37:24 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/LazyCommand.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/LazyCommand.php on line 27
+[25-Jun-2025 19:37:25 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/ListCommand.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/ListCommand.php on line 26
+[25-Jun-2025 19:37:26 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/TraceableCommand.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/TraceableCommand.php on line 30
+[26-Jun-2025 18:17:44 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/DumpCompletionCommand.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/DumpCompletionCommand.php on line 28
+[26-Jun-2025 18:18:16 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/TraceableCommand.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/TraceableCommand.php on line 30
+[26-Jun-2025 18:18:58 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/CompleteCommand.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/CompleteCommand.php on line 33
+[26-Jun-2025 18:23:10 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/ListCommand.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/ListCommand.php on line 26
+[26-Jun-2025 18:24:03 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/HelpCommand.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/HelpCommand.php on line 26
+[26-Jun-2025 18:25:04 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/LazyCommand.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/LazyCommand.php on line 27
+[26-Jun-2025 18:37:11 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/TraceableCommand.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/TraceableCommand.php on line 30
+[26-Jun-2025 18:37:13 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/DumpCompletionCommand.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/DumpCompletionCommand.php on line 28
+[26-Jun-2025 18:37:46 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/CompleteCommand.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/CompleteCommand.php on line 33
+[26-Jun-2025 18:39:48 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/ListCommand.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/ListCommand.php on line 26
+[26-Jun-2025 18:40:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/HelpCommand.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/HelpCommand.php on line 26
+[26-Jun-2025 18:41:56 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/LazyCommand.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/LazyCommand.php on line 27
+[26-Jun-2025 18:44:56 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/TraceableCommand.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Command/TraceableCommand.php on line 30

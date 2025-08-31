@@ -1,0 +1,12 @@
+[16-Jun-2025 13:23:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Facade" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jenssegers/agent/src/Facades/Agent.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jenssegers/agent/src/Facades/Agent.php on line 7
+[25-Jun-2025 19:02:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Facade" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jenssegers/agent/src/Facades/Agent.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jenssegers/agent/src/Facades/Agent.php on line 7
+[22-Aug-2025 15:59:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Facade" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jenssegers/agent/src/Facades/Agent.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jenssegers/agent/src/Facades/Agent.php on line 7

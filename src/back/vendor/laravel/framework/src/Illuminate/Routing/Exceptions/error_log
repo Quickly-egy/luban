@@ -1,0 +1,8 @@
+[16-Jun-2025 15:44:29 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Exception\HttpException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Routing/Exceptions/InvalidSignatureException.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Routing/Exceptions/InvalidSignatureException.php on line 7
+[25-Jun-2025 19:10:43 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Exception\HttpException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Routing/Exceptions/InvalidSignatureException.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Routing/Exceptions/InvalidSignatureException.php on line 7

@@ -1,0 +1,38 @@
+[25-Jun-2025 19:06:22 UTC] PHP Fatal error:  Trait "Illuminate\Database\Concerns\BuildsQueries" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php on line 29
+[25-Jun-2025 19:06:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Query\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/JoinClause.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/JoinClause.php on line 7
+[25-Jun-2025 23:39:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Query\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/JoinClause.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/JoinClause.php on line 7
+[27-Jun-2025 10:58:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Query\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/JoinClause.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/JoinClause.php on line 7
+[27-Jun-2025 11:19:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Query\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/JoinClause.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/JoinClause.php on line 7
+[27-Jun-2025 11:27:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Query\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/JoinClause.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/JoinClause.php on line 7
+[27-Jun-2025 11:31:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Query\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/JoinClause.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/JoinClause.php on line 7
+[27-Jun-2025 12:51:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Query\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/JoinClause.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/JoinClause.php on line 7
+[27-Jun-2025 13:13:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Query\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/JoinClause.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/JoinClause.php on line 7
+[30-Jun-2025 05:45:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Query\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/JoinClause.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/JoinClause.php on line 7
+[02-Jul-2025 09:14:05 UTC] PHP Fatal error:  Trait "Illuminate\Database\Concerns\BuildsQueries" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php on line 29

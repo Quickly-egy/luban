@@ -1,0 +1,28 @@
+[12-Jun-2025 19:28:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Auth/Notifications/VerifyEmail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Auth/Notifications/VerifyEmail.php on line 12
+[15-Jun-2025 22:24:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Auth/Notifications/VerifyEmail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Auth/Notifications/VerifyEmail.php on line 12
+[15-Jun-2025 22:32:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Auth/Notifications/VerifyEmail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Auth/Notifications/VerifyEmail.php on line 12
+[15-Jun-2025 22:59:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Auth/Notifications/VerifyEmail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Auth/Notifications/VerifyEmail.php on line 12
+[25-Jun-2025 19:03:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Auth/Notifications/ResetPassword.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Auth/Notifications/ResetPassword.php on line 9
+[25-Jun-2025 19:03:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Auth/Notifications/VerifyEmail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Auth/Notifications/VerifyEmail.php on line 12
+[30-Jun-2025 09:34:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Notification" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Auth/Notifications/ResetPassword.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Auth/Notifications/ResetPassword.php on line 9

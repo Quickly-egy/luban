@@ -1,0 +1,48 @@
+[22-Jun-2025 23:57:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/RouteServiceProvider.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/RouteServiceProvider.php on line 14
+[22-Jun-2025 23:58:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/EventServiceProvider.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/EventServiceProvider.php on line 9
+[22-Jun-2025 23:59:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/AuthServiceProvider.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/AuthServiceProvider.php on line 8
+[25-Jun-2025 19:08:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/AuthServiceProvider.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/AuthServiceProvider.php on line 8
+[25-Jun-2025 19:08:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/EventServiceProvider.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/EventServiceProvider.php on line 9
+[25-Jun-2025 19:08:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/RouteServiceProvider.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/RouteServiceProvider.php on line 14
+[30-Jun-2025 15:17:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/RouteServiceProvider.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/RouteServiceProvider.php on line 14
+[30-Jun-2025 15:17:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/AuthServiceProvider.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/AuthServiceProvider.php on line 8
+[30-Jun-2025 15:18:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/EventServiceProvider.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/EventServiceProvider.php on line 9
+[30-Jun-2025 15:29:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/RouteServiceProvider.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/RouteServiceProvider.php on line 14
+[30-Jun-2025 15:29:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/EventServiceProvider.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/EventServiceProvider.php on line 9
+[30-Jun-2025 15:29:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/AuthServiceProvider.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Support/Providers/AuthServiceProvider.php on line 8

@@ -1,0 +1,8 @@
+[25-Jun-2025 19:05:41 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\DBAL\Types\Type" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/DBAL/TimestampType.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/DBAL/TimestampType.php on line 10
+[30-Jun-2025 09:20:47 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\DBAL\Types\Type" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/DBAL/TimestampType.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/DBAL/TimestampType.php on line 10

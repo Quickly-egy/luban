@@ -1,0 +1,92 @@
+[08-Jun-2025 06:21:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/PersonalAccessToken.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/PersonalAccessToken.php on line 8
+[08-Jun-2025 08:41:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/SanctumServiceProvider.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/SanctumServiceProvider.php on line 14
+[08-Jun-2025 15:39:40 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Arrayable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/NewAccessToken.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/NewAccessToken.php on line 8
+[08-Jun-2025 17:49:00 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\Sanctum\Contracts\HasAbilities" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/TransientToken.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/TransientToken.php on line 7
+[14-Jun-2025 04:46:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/PersonalAccessToken.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/PersonalAccessToken.php on line 8
+[14-Jun-2025 04:47:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/SanctumServiceProvider.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/SanctumServiceProvider.php on line 14
+[14-Jun-2025 04:48:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Arrayable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/NewAccessToken.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/NewAccessToken.php on line 8
+[14-Jun-2025 04:50:01 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\Sanctum\Contracts\HasAbilities" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/TransientToken.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/TransientToken.php on line 7
+[14-Jun-2025 05:18:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/PersonalAccessToken.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/PersonalAccessToken.php on line 8
+[14-Jun-2025 05:19:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/SanctumServiceProvider.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/SanctumServiceProvider.php on line 14
+[14-Jun-2025 05:25:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Arrayable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/NewAccessToken.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/NewAccessToken.php on line 8
+[14-Jun-2025 05:26:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\Sanctum\Contracts\HasAbilities" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/TransientToken.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/TransientToken.php on line 7
+[14-Jun-2025 08:16:27 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\Sanctum\Contracts\HasAbilities" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/TransientToken.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/TransientToken.php on line 7
+[14-Jun-2025 08:18:13 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Arrayable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/NewAccessToken.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/NewAccessToken.php on line 8
+[14-Jun-2025 12:05:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/SanctumServiceProvider.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/SanctumServiceProvider.php on line 14
+[14-Jun-2025 12:07:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/SanctumServiceProvider.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/SanctumServiceProvider.php on line 14
+[14-Jun-2025 12:07:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Arrayable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/NewAccessToken.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/NewAccessToken.php on line 8
+[14-Jun-2025 12:07:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\Sanctum\Contracts\HasAbilities" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/TransientToken.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/TransientToken.php on line 7
+[14-Jun-2025 12:09:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/PersonalAccessToken.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/PersonalAccessToken.php on line 8
+[25-Jun-2025 19:12:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Arrayable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/NewAccessToken.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/NewAccessToken.php on line 8
+[25-Jun-2025 19:12:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/PersonalAccessToken.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/PersonalAccessToken.php on line 8
+[25-Jun-2025 19:12:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/SanctumServiceProvider.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/SanctumServiceProvider.php on line 14
+[25-Jun-2025 19:12:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\Sanctum\Contracts\HasAbilities" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/TransientToken.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/TransientToken.php on line 7

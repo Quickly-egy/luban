@@ -1,0 +1,44 @@
+[09-Jun-2025 09:13:11 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Cloner\AbstractCloner" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/VarCloner.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/VarCloner.php on line 17
+[09-Jun-2025 23:03:46 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Cloner\ClonerInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/AbstractCloner.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/AbstractCloner.php on line 22
+[22-Jun-2025 08:16:49 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Cloner\ClonerInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/AbstractCloner.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/AbstractCloner.php on line 22
+[22-Jun-2025 08:17:07 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Cloner\AbstractCloner" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/VarCloner.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/VarCloner.php on line 17
+[22-Jun-2025 08:25:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Cloner\AbstractCloner" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/VarCloner.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/VarCloner.php on line 17
+[22-Jun-2025 08:27:16 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Cloner\ClonerInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/AbstractCloner.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/AbstractCloner.php on line 22
+[22-Jun-2025 08:35:02 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Cloner\AbstractCloner" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/VarCloner.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/VarCloner.php on line 17
+[25-Jun-2025 19:46:15 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Cloner\ClonerInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/AbstractCloner.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/AbstractCloner.php on line 22
+[25-Jun-2025 19:46:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Cloner\AbstractCloner" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/VarCloner.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/VarCloner.php on line 17
+[21-Aug-2025 19:58:50 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Cloner\ClonerInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/AbstractCloner.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/AbstractCloner.php on line 22
+[21-Aug-2025 21:34:07 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Cloner\AbstractCloner" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/VarCloner.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Cloner/VarCloner.php on line 17

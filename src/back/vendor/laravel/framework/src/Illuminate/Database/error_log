@@ -1,0 +1,140 @@
+[13-Jun-2025 08:06:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/MigrationServiceProvider.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/MigrationServiceProvider.php on line 20
+[13-Jun-2025 08:21:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Database\ConnectionResolverInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/ConnectionResolver.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/ConnectionResolver.php on line 5
+[13-Jun-2025 08:32:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ConfigurationUrlParser" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/ConfigurationUrlParser.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/ConfigurationUrlParser.php on line 7
+[13-Jun-2025 08:34:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/SqlServerConnection.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/SqlServerConnection.php on line 15
+[13-Jun-2025 08:35:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/PostgresConnection.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/PostgresConnection.php on line 13
+[13-Jun-2025 08:43:50 UTC] PHP Fatal error:  Trait "Illuminate\Database\DetectsConcurrencyErrors" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 30
+[13-Jun-2025 09:11:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/SQLiteConnection.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/SQLiteConnection.php on line 13
+[13-Jun-2025 09:23:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/MySqlConnection.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/MySqlConnection.php on line 14
+[13-Jun-2025 15:10:07 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Grammar.php on line 9
+[14-Jun-2025 15:39:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/DatabaseServiceProvider.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/DatabaseServiceProvider.php on line 13
+[17-Jun-2025 10:02:15 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php on line 19
+[25-Jun-2025 19:05:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ConfigurationUrlParser" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/ConfigurationUrlParser.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/ConfigurationUrlParser.php on line 7
+[25-Jun-2025 19:05:13 UTC] PHP Fatal error:  Trait "Illuminate\Database\DetectsConcurrencyErrors" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 30
+[25-Jun-2025 19:05:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Database\ConnectionResolverInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/ConnectionResolver.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/ConnectionResolver.php on line 5
+[25-Jun-2025 19:05:15 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php on line 19
+[25-Jun-2025 19:05:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/DatabaseServiceProvider.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/DatabaseServiceProvider.php on line 13
+[25-Jun-2025 19:05:17 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Grammar.php on line 9
+[25-Jun-2025 19:05:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/MigrationServiceProvider.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/MigrationServiceProvider.php on line 20
+[25-Jun-2025 19:05:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/MySqlConnection.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/MySqlConnection.php on line 14
+[25-Jun-2025 19:05:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/PostgresConnection.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/PostgresConnection.php on line 13
+[25-Jun-2025 19:05:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/SQLiteConnection.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/SQLiteConnection.php on line 13
+[25-Jun-2025 19:05:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/SqlServerConnection.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/SqlServerConnection.php on line 15
+[26-Jun-2025 02:36:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/MigrationServiceProvider.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/MigrationServiceProvider.php on line 20
+[26-Jun-2025 02:36:40 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Database\ConnectionResolverInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/ConnectionResolver.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/ConnectionResolver.php on line 5
+[26-Jun-2025 02:36:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/SqlServerConnection.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/SqlServerConnection.php on line 15
+[26-Jun-2025 02:38:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ConfigurationUrlParser" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/ConfigurationUrlParser.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/ConfigurationUrlParser.php on line 7
+[26-Jun-2025 02:41:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/PostgresConnection.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/PostgresConnection.php on line 13
+[26-Jun-2025 02:44:36 UTC] PHP Fatal error:  Trait "Illuminate\Database\DetectsConcurrencyErrors" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 30
+[26-Jun-2025 02:47:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/SQLiteConnection.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/SQLiteConnection.php on line 13
+[26-Jun-2025 02:48:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/MySqlConnection.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/MySqlConnection.php on line 14
+[26-Jun-2025 02:50:57 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Grammar.php on line 9
+[26-Jun-2025 02:52:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/DatabaseServiceProvider.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/DatabaseServiceProvider.php on line 13
+[26-Jun-2025 02:54:07 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php on line 19
+[26-Jun-2025 03:02:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/MigrationServiceProvider.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/MigrationServiceProvider.php on line 20
+[26-Jun-2025 03:02:47 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Database\ConnectionResolverInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/ConnectionResolver.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/ConnectionResolver.php on line 5
+[26-Jun-2025 03:03:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/PostgresConnection.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/PostgresConnection.php on line 13
+[26-Jun-2025 03:04:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/SqlServerConnection.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/SqlServerConnection.php on line 15
+[26-Jun-2025 03:05:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ConfigurationUrlParser" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/ConfigurationUrlParser.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/ConfigurationUrlParser.php on line 7
+[26-Jun-2025 03:10:02 UTC] PHP Fatal error:  Trait "Illuminate\Database\DetectsConcurrencyErrors" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 30
+[26-Jun-2025 03:13:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/SQLiteConnection.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/SQLiteConnection.php on line 13
+[26-Jun-2025 03:14:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/MySqlConnection.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/MySqlConnection.php on line 14
+[26-Jun-2025 03:16:22 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Grammar.php on line 9
+[26-Jun-2025 03:17:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/DatabaseServiceProvider.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/DatabaseServiceProvider.php on line 13
+[26-Jun-2025 03:19:25 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/DatabaseManager.php on line 19

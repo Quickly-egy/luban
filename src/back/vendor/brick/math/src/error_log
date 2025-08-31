@@ -1,0 +1,68 @@
+[09-Jun-2025 04:55:42 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigRational.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigRational.php on line 19
+[09-Jun-2025 23:28:08 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigInteger.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigInteger.php on line 22
+[09-Jun-2025 23:28:34 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigDecimal.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigDecimal.php on line 17
+[09-Jun-2025 23:33:58 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigDecimal.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigDecimal.php on line 17
+[13-Jun-2025 15:25:36 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigRational.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigRational.php on line 19
+[13-Jun-2025 15:25:55 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigInteger.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigInteger.php on line 22
+[13-Jun-2025 15:26:47 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigDecimal.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigDecimal.php on line 17
+[13-Jun-2025 15:34:34 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigRational.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigRational.php on line 19
+[13-Jun-2025 15:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigRational.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigRational.php on line 19
+[13-Jun-2025 15:39:38 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigInteger.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigInteger.php on line 22
+[13-Jun-2025 15:40:39 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigDecimal.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigDecimal.php on line 17
+[25-Jun-2025 18:54:13 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigDecimal.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigDecimal.php on line 17
+[25-Jun-2025 18:54:13 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigInteger.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigInteger.php on line 22
+[25-Jun-2025 18:54:14 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigRational.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigRational.php on line 19
+[21-Aug-2025 06:27:49 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigDecimal.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigDecimal.php on line 17
+[21-Aug-2025 21:37:34 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigInteger.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigInteger.php on line 22
+[21-Aug-2025 23:29:57 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigRational.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/BigRational.php on line 19

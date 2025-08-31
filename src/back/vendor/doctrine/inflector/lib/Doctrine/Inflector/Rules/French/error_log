@@ -1,0 +1,4 @@
+[25-Jun-2025 18:54:47 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\Inflector\GenericLanguageInflectorFactory" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/doctrine/inflector/lib/Doctrine/Inflector/Rules/French/InflectorFactory.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/doctrine/inflector/lib/Doctrine/Inflector/Rules/French/InflectorFactory.php on line 10

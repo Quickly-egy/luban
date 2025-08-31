@@ -1,0 +1,24 @@
+[25-Jun-2025 19:22:56 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\Node" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/NodeAbstract.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/NodeAbstract.php on line 5
+[25-Jun-2025 19:22:57 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\NodeTraverserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/NodeTraverser.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/NodeTraverser.php on line 5
+[25-Jun-2025 19:22:58 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\NodeVisitor" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/NodeVisitorAbstract.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/NodeVisitorAbstract.php on line 8
+[25-Jun-2025 19:22:58 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\Parser" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/ParserAbstract.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/ParserAbstract.php on line 38
+[25-Jun-2025 19:22:59 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\PrettyPrinter" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/PrettyPrinterAbstract.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/PrettyPrinterAbstract.php on line 22
+[25-Jun-2025 19:23:00 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Internal\TokenPolyfill" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Token.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Token.php on line 8

@@ -1,0 +1,40 @@
+[12-Jun-2025 22:52:41 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\Exception\MathException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/NumberFormatException.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/NumberFormatException.php on line 10
+[14-Jun-2025 00:46:35 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\Exception\MathException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/RoundingNecessaryException.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/RoundingNecessaryException.php on line 10
+[15-Jun-2025 01:06:48 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\Exception\MathException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/NegativeNumberException.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/NegativeNumberException.php on line 10
+[15-Jun-2025 04:16:56 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\Exception\MathException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/IntegerOverflowException.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/IntegerOverflowException.php on line 12
+[15-Jun-2025 04:17:42 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\Exception\MathException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/DivisionByZeroException.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/DivisionByZeroException.php on line 10
+[25-Jun-2025 18:54:15 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\Exception\MathException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/DivisionByZeroException.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/DivisionByZeroException.php on line 10
+[25-Jun-2025 18:54:16 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\Exception\MathException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/IntegerOverflowException.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/IntegerOverflowException.php on line 12
+[25-Jun-2025 18:54:17 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\Exception\MathException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/NegativeNumberException.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/NegativeNumberException.php on line 10
+[25-Jun-2025 18:54:17 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\Exception\MathException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/NumberFormatException.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/NumberFormatException.php on line 10
+[25-Jun-2025 18:54:18 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\Exception\MathException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/RoundingNecessaryException.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Exception/RoundingNecessaryException.php on line 10

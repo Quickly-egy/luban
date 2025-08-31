@@ -1,0 +1,28 @@
+[08-Jun-2025 22:22:48 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation-contracts/Test/TranslatorTest.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation-contracts/Test/TranslatorTest.php on line 33
+[18-Jun-2025 14:53:04 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation-contracts/Test/TranslatorTest.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation-contracts/Test/TranslatorTest.php on line 33
+[18-Jun-2025 15:01:04 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation-contracts/Test/TranslatorTest.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation-contracts/Test/TranslatorTest.php on line 33
+[18-Jun-2025 15:12:28 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation-contracts/Test/TranslatorTest.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation-contracts/Test/TranslatorTest.php on line 33
+[18-Jun-2025 15:17:41 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation-contracts/Test/TranslatorTest.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation-contracts/Test/TranslatorTest.php on line 33
+[25-Jun-2025 19:45:47 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation-contracts/Test/TranslatorTest.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation-contracts/Test/TranslatorTest.php on line 33
+[21-Aug-2025 15:49:45 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation-contracts/Test/TranslatorTest.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation-contracts/Test/TranslatorTest.php on line 33

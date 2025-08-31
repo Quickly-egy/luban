@@ -1,0 +1,88 @@
+[18-Jun-2025 18:17:17 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\SessionBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBagInterface.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBagInterface.php on line 21
+[20-Jun-2025 07:55:17 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\Flash\FlashBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/AutoExpireFlashBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/AutoExpireFlashBag.php on line 19
+[20-Jun-2025 08:08:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\Flash\FlashBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBag.php on line 19
+[22-Jun-2025 16:48:07 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\SessionBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBagInterface.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBagInterface.php on line 21
+[22-Jun-2025 16:49:12 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\Flash\FlashBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/AutoExpireFlashBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/AutoExpireFlashBag.php on line 19
+[22-Jun-2025 16:50:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\Flash\FlashBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBag.php on line 19
+[22-Jun-2025 17:07:04 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\SessionBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBagInterface.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBagInterface.php on line 21
+[22-Jun-2025 17:11:15 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\Flash\FlashBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/AutoExpireFlashBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/AutoExpireFlashBag.php on line 19
+[22-Jun-2025 17:12:19 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\Flash\FlashBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBag.php on line 19
+[25-Jun-2025 19:40:09 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\Flash\FlashBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/AutoExpireFlashBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/AutoExpireFlashBag.php on line 19
+[25-Jun-2025 19:40:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\Flash\FlashBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBag.php on line 19
+[25-Jun-2025 19:40:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\SessionBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBagInterface.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBagInterface.php on line 21
+[26-Jun-2025 23:08:07 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\SessionBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBagInterface.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBagInterface.php on line 21
+[26-Jun-2025 23:09:08 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\Flash\FlashBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/AutoExpireFlashBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/AutoExpireFlashBag.php on line 19
+[26-Jun-2025 23:10:12 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\Flash\FlashBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBag.php on line 19
+[26-Jun-2025 23:17:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\Flash\FlashBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/AutoExpireFlashBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/AutoExpireFlashBag.php on line 19
+[26-Jun-2025 23:21:03 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\SessionBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBagInterface.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBagInterface.php on line 21
+[26-Jun-2025 23:26:43 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\Flash\FlashBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/AutoExpireFlashBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/AutoExpireFlashBag.php on line 19
+[26-Jun-2025 23:27:18 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\Flash\FlashBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBag.php on line 19
+[30-Jun-2025 01:35:41 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\SessionBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBagInterface.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBagInterface.php on line 21
+[30-Jun-2025 02:21:52 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\Flash\FlashBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/AutoExpireFlashBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/AutoExpireFlashBag.php on line 19
+[30-Jun-2025 02:22:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\Session\Flash\FlashBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Flash/FlashBag.php on line 19

@@ -1,0 +1,16 @@
+[24-Jun-2025 02:44:23 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Extension\FrontMatter\Data\FrontMatterDataParserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/FrontMatter/Data/SymfonyYamlFrontMatterParser.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/FrontMatter/Data/SymfonyYamlFrontMatterParser.php on line 21
+[25-Jun-2025 19:14:55 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Extension\FrontMatter\Data\FrontMatterDataParserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/FrontMatter/Data/LibYamlFrontMatterParser.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/FrontMatter/Data/LibYamlFrontMatterParser.php on line 19
+[25-Jun-2025 19:14:55 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Extension\FrontMatter\Data\FrontMatterDataParserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/FrontMatter/Data/SymfonyYamlFrontMatterParser.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/FrontMatter/Data/SymfonyYamlFrontMatterParser.php on line 21
+[27-Jun-2025 21:55:45 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Extension\FrontMatter\Data\FrontMatterDataParserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/FrontMatter/Data/LibYamlFrontMatterParser.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/FrontMatter/Data/LibYamlFrontMatterParser.php on line 19

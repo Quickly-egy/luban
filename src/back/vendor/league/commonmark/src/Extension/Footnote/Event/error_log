@@ -1,0 +1,40 @@
+[19-Jun-2025 10:25:38 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Config\ConfigurationAwareInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/GatherFootnotesListener.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/GatherFootnotesListener.php on line 27
+[19-Jun-2025 10:31:40 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Config\ConfigurationAwareInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/AnonymousFootnotesListener.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/AnonymousFootnotesListener.php on line 27
+[24-Jun-2025 13:14:54 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Config\ConfigurationAwareInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/AnonymousFootnotesListener.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/AnonymousFootnotesListener.php on line 27
+[24-Jun-2025 13:15:04 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Config\ConfigurationAwareInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/GatherFootnotesListener.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/GatherFootnotesListener.php on line 27
+[24-Jun-2025 13:22:49 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Config\ConfigurationAwareInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/GatherFootnotesListener.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/GatherFootnotesListener.php on line 27
+[24-Jun-2025 13:23:09 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Config\ConfigurationAwareInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/AnonymousFootnotesListener.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/AnonymousFootnotesListener.php on line 27
+[24-Jun-2025 13:41:46 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Config\ConfigurationAwareInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/AnonymousFootnotesListener.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/AnonymousFootnotesListener.php on line 27
+[24-Jun-2025 13:41:49 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Config\ConfigurationAwareInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/GatherFootnotesListener.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/GatherFootnotesListener.php on line 27
+[25-Jun-2025 19:14:42 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Config\ConfigurationAwareInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/AnonymousFootnotesListener.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/AnonymousFootnotesListener.php on line 27
+[25-Jun-2025 19:14:43 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Config\ConfigurationAwareInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/GatherFootnotesListener.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Footnote/Event/GatherFootnotesListener.php on line 27

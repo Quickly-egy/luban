@@ -1,0 +1,54 @@
+[12-Jun-2025 18:40:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/AnonymousComponent.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/AnonymousComponent.php on line 5
+[12-Jun-2025 18:40:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/DynamicComponent.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/DynamicComponent.php on line 9
+[12-Jun-2025 18:43:42 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\View\ViewFinderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/FileViewFinder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/FileViewFinder.php on line 8
+[12-Jun-2025 18:53:05 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Htmlable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/ComponentSlot.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/ComponentSlot.php on line 7
+[12-Jun-2025 18:55:07 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Conditionable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/ComponentAttributeBag.php on line 16
+[12-Jun-2025 18:57:15 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\DeferringDisplayableValue" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/InvokableComponentVariable.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/InvokableComponentVariable.php on line 12
+[13-Jun-2025 00:41:48 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Factory.php on line 14
+[14-Jun-2025 15:18:47 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/View.php on line 19
+[15-Jun-2025 04:26:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/ViewServiceProvider.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/ViewServiceProvider.php on line 12
+[25-Jun-2025 19:12:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/AnonymousComponent.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/AnonymousComponent.php on line 5
+[25-Jun-2025 19:12:04 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Conditionable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/ComponentAttributeBag.php on line 16
+[25-Jun-2025 19:12:05 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Htmlable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/ComponentSlot.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/ComponentSlot.php on line 7
+[25-Jun-2025 19:12:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Component" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/DynamicComponent.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/DynamicComponent.php on line 9
+[25-Jun-2025 19:12:07 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Factory.php on line 14
+[25-Jun-2025 19:12:07 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\View\ViewFinderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/FileViewFinder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/FileViewFinder.php on line 8
+[25-Jun-2025 19:12:08 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\DeferringDisplayableValue" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/InvokableComponentVariable.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/InvokableComponentVariable.php on line 12
+[25-Jun-2025 19:12:09 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/View.php on line 19
+[25-Jun-2025 19:12:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/ViewServiceProvider.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/ViewServiceProvider.php on line 12

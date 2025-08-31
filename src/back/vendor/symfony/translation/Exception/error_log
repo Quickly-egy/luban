@@ -1,0 +1,160 @@
+[10-Jun-2025 08:20:49 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/LogicException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/LogicException.php on line 19
+[10-Jun-2025 08:21:38 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Exception\RuntimeException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/ProviderException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/ProviderException.php on line 19
+[10-Jun-2025 08:22:39 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/RuntimeException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/RuntimeException.php on line 19
+[10-Jun-2025 08:23:44 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Exception\LogicException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/UnsupportedSchemeException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/UnsupportedSchemeException.php on line 17
+[10-Jun-2025 08:24:50 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/ProviderExceptionInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/ProviderExceptionInterface.php on line 17
+[10-Jun-2025 08:25:52 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/NotFoundResourceException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/NotFoundResourceException.php on line 19
+[10-Jun-2025 08:26:53 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/InvalidArgumentException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/InvalidArgumentException.php on line 19
+[10-Jun-2025 08:27:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/InvalidResourceException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/InvalidResourceException.php on line 19
+[10-Jun-2025 08:28:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Exception\InvalidArgumentException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/IncompleteDsnException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/IncompleteDsnException.php on line 14
+[10-Jun-2025 08:30:05 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Exception\IncompleteDsnException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/MissingRequiredOptionException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/MissingRequiredOptionException.php on line 17
+[20-Jun-2025 20:04:36 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/LogicException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/LogicException.php on line 19
+[20-Jun-2025 20:05:10 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Exception\RuntimeException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/ProviderException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/ProviderException.php on line 19
+[20-Jun-2025 20:06:11 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/RuntimeException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/RuntimeException.php on line 19
+[20-Jun-2025 20:07:16 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/NotFoundResourceException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/NotFoundResourceException.php on line 19
+[20-Jun-2025 20:08:19 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Exception\LogicException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/UnsupportedSchemeException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/UnsupportedSchemeException.php on line 17
+[20-Jun-2025 20:10:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/ProviderExceptionInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/ProviderExceptionInterface.php on line 17
+[20-Jun-2025 20:11:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/InvalidArgumentException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/InvalidArgumentException.php on line 19
+[20-Jun-2025 20:12:22 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Exception\InvalidArgumentException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/IncompleteDsnException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/IncompleteDsnException.php on line 14
+[20-Jun-2025 20:13:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/InvalidResourceException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/InvalidResourceException.php on line 19
+[20-Jun-2025 20:14:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Exception\IncompleteDsnException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/MissingRequiredOptionException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/MissingRequiredOptionException.php on line 17
+[20-Jun-2025 20:23:42 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Exception\RuntimeException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/ProviderException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/ProviderException.php on line 19
+[20-Jun-2025 20:24:03 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/RuntimeException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/RuntimeException.php on line 19
+[20-Jun-2025 20:25:00 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/LogicException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/LogicException.php on line 19
+[20-Jun-2025 20:26:01 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/ProviderExceptionInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/ProviderExceptionInterface.php on line 17
+[20-Jun-2025 20:27:03 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Exception\LogicException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/UnsupportedSchemeException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/UnsupportedSchemeException.php on line 17
+[20-Jun-2025 20:28:06 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/NotFoundResourceException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/NotFoundResourceException.php on line 19
+[20-Jun-2025 20:29:08 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/InvalidArgumentException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/InvalidArgumentException.php on line 19
+[20-Jun-2025 20:30:09 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/InvalidResourceException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/InvalidResourceException.php on line 19
+[20-Jun-2025 20:31:14 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Exception\InvalidArgumentException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/IncompleteDsnException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/IncompleteDsnException.php on line 14
+[20-Jun-2025 20:32:14 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Exception\IncompleteDsnException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/MissingRequiredOptionException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/MissingRequiredOptionException.php on line 17
+[25-Jun-2025 19:45:12 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Exception\InvalidArgumentException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/IncompleteDsnException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/IncompleteDsnException.php on line 14
+[25-Jun-2025 19:45:12 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/InvalidArgumentException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/InvalidArgumentException.php on line 19
+[25-Jun-2025 19:45:13 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/InvalidResourceException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/InvalidResourceException.php on line 19
+[25-Jun-2025 19:45:13 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/LogicException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/LogicException.php on line 19
+[25-Jun-2025 19:45:14 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Exception\IncompleteDsnException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/MissingRequiredOptionException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/MissingRequiredOptionException.php on line 17
+[25-Jun-2025 19:45:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/NotFoundResourceException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/NotFoundResourceException.php on line 19
+[25-Jun-2025 19:45:15 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Exception\RuntimeException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/ProviderException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/ProviderException.php on line 19
+[25-Jun-2025 19:45:15 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/ProviderExceptionInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/ProviderExceptionInterface.php on line 17
+[25-Jun-2025 19:45:16 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/RuntimeException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/RuntimeException.php on line 19
+[25-Jun-2025 19:45:16 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Exception\LogicException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/UnsupportedSchemeException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Exception/UnsupportedSchemeException.php on line 17

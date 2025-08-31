@@ -1,0 +1,24 @@
+[25-Jun-2025 19:12:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Engines\PhpEngine" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php on line 10
+[25-Jun-2025 19:12:17 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\View\Engine" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Engines/FileEngine.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Engines/FileEngine.php on line 8
+[25-Jun-2025 19:12:18 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\View\Engine" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Engines/PhpEngine.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Engines/PhpEngine.php on line 9
+[05-Jul-2025 03:59:26 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\View\Engine" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Engines/FileEngine.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Engines/FileEngine.php on line 8
+[05-Jul-2025 04:02:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\View\Engines\PhpEngine" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php on line 10
+[05-Jul-2025 05:10:06 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\View\Engine" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Engines/PhpEngine.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/View/Engines/PhpEngine.php on line 9

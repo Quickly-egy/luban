@@ -1,0 +1,4 @@
+[25-Jun-2025 19:23:08 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Comment" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Comment/Doc.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Comment/Doc.php on line 5

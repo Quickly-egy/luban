@@ -1,0 +1,24 @@
+[14-Jun-2025 21:11:53 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Extension\ConfigurableExtensionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Attributes/AttributesExtension.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Attributes/AttributesExtension.php on line 26
+[25-Jun-2025 14:00:40 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Extension\ConfigurableExtensionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Attributes/AttributesExtension.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Attributes/AttributesExtension.php on line 26
+[25-Jun-2025 14:12:15 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Extension\ConfigurableExtensionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Attributes/AttributesExtension.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Attributes/AttributesExtension.php on line 26
+[25-Jun-2025 14:51:22 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Extension\ConfigurableExtensionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Attributes/AttributesExtension.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Attributes/AttributesExtension.php on line 26
+[25-Jun-2025 19:13:43 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Extension\ConfigurableExtensionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Attributes/AttributesExtension.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Attributes/AttributesExtension.php on line 26
+[29-Jun-2025 19:47:31 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Extension\ConfigurableExtensionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Attributes/AttributesExtension.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Attributes/AttributesExtension.php on line 26

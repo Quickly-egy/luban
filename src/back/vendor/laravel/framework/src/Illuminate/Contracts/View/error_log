@@ -1,0 +1,36 @@
+[15-Jun-2025 15:02:07 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Renderable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/View/View.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/View/View.php on line 7
+[25-Jun-2025 19:05:06 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Renderable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/View/View.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/View/View.php on line 7
+[27-Jun-2025 08:57:53 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Renderable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/View/View.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/View/View.php on line 7
+[27-Jun-2025 09:29:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Renderable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/View/View.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/View/View.php on line 7
+[27-Jun-2025 10:54:52 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Renderable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/View/View.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/View/View.php on line 7
+[27-Jun-2025 13:02:30 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Renderable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/View/View.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/View/View.php on line 7
+[27-Jun-2025 13:25:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Renderable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/View/View.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/View/View.php on line 7
+[27-Jun-2025 13:37:36 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Renderable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/View/View.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/View/View.php on line 7
+[29-Jun-2025 23:27:44 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Renderable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/View/View.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/View/View.php on line 7

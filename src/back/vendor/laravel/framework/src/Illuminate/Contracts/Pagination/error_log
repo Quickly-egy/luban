@@ -1,0 +1,8 @@
+[25-Jun-2025 09:57:03 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Pagination\Paginator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Pagination/LengthAwarePaginator.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Pagination/LengthAwarePaginator.php on line 5
+[25-Jun-2025 19:04:52 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Pagination\Paginator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Pagination/LengthAwarePaginator.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Pagination/LengthAwarePaginator.php on line 5

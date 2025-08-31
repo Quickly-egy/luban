@@ -1,0 +1,16 @@
+[12-Jun-2025 21:59:50 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Redis\Factory" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Redis/RedisManager.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Redis/RedisManager.php on line 17
+[13-Jun-2025 15:07:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Redis/RedisServiceProvider.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Redis/RedisServiceProvider.php on line 9
+[25-Jun-2025 19:10:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Redis\Factory" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Redis/RedisManager.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Redis/RedisManager.php on line 17
+[25-Jun-2025 19:10:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Redis/RedisServiceProvider.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Redis/RedisServiceProvider.php on line 9

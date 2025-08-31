@@ -1,0 +1,3 @@
+[25-Jun-2025 19:22:32 UTC] PHP Fatal error:  Trait "Nette\Schema\Elements\Base" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nette/schema/src/Schema/Elements/AnyOf.php on line 18
+[25-Jun-2025 19:22:33 UTC] PHP Fatal error:  Trait "Nette\Schema\Elements\Base" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nette/schema/src/Schema/Elements/Structure.php on line 18
+[25-Jun-2025 19:22:34 UTC] PHP Fatal error:  Trait "Nette\Schema\Elements\Base" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nette/schema/src/Schema/Elements/Type.php on line 18

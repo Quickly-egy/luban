@@ -1,0 +1,48 @@
+[12-Jun-2025 08:00:32 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Parser\MarkdownParserStateInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/MarkdownParserState.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/MarkdownParserState.php on line 22
+[12-Jun-2025 10:59:04 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Parser\InlineParserEngineInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/InlineParserEngine.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/InlineParserEngine.php on line 29
+[19-Jun-2025 22:42:08 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Parser\MarkdownParserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/MarkdownParser.php:39
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/MarkdownParser.php on line 39
+[20-Jun-2025 07:31:29 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Exception\CommonMarkException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/ParserLogicException.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/ParserLogicException.php on line 18
+[25-Jun-2025 19:15:46 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Parser\InlineParserEngineInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/InlineParserEngine.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/InlineParserEngine.php on line 29
+[25-Jun-2025 19:15:47 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Parser\MarkdownParserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/MarkdownParser.php:39
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/MarkdownParser.php on line 39
+[25-Jun-2025 19:15:47 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Parser\MarkdownParserStateInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/MarkdownParserState.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/MarkdownParserState.php on line 22
+[25-Jun-2025 19:15:48 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Exception\CommonMarkException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/ParserLogicException.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/ParserLogicException.php on line 18
+[22-Aug-2025 09:22:12 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Parser\MarkdownParserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/MarkdownParser.php:39
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/MarkdownParser.php on line 39
+[22-Aug-2025 14:21:13 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Exception\CommonMarkException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/ParserLogicException.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/ParserLogicException.php on line 18
+[22-Aug-2025 15:58:04 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Parser\InlineParserEngineInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/InlineParserEngine.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/InlineParserEngine.php on line 29
+[22-Aug-2025 17:52:55 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Parser\MarkdownParserStateInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/MarkdownParserState.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Parser/MarkdownParserState.php on line 22

@@ -1,0 +1,244 @@
+[07-Jun-2025 10:33:13 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\StreamedResponse" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedJsonResponse.php:45
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedJsonResponse.php on line 45
+[07-Jun-2025 12:51:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/BinaryFileResponse.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/BinaryFileResponse.php on line 26
+[07-Jun-2025 12:55:20 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/JsonResponse.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/JsonResponse.php on line 25
+[07-Jun-2025 12:58:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedResponse.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedResponse.php on line 27
+[07-Jun-2025 13:00:53 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RedirectResponse.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RedirectResponse.php on line 19
+[07-Jun-2025 14:35:07 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ChainRequestMatcher.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ChainRequestMatcher.php on line 19
+[07-Jun-2025 14:38:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\HeaderBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ResponseHeaderBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ResponseHeaderBag.php on line 19
+[07-Jun-2025 14:39:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\HttpFoundation\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RequestMatcher.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RequestMatcher.php on line 14
+[07-Jun-2025 14:41:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\HttpFoundation\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ExpressionRequestMatcher.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ExpressionRequestMatcher.php on line 18
+[07-Jun-2025 23:10:31 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\ParameterBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/InputBag.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/InputBag.php on line 22
+[08-Jun-2025 02:31:04 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\ParameterBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ServerBag.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ServerBag.php on line 21
+[08-Jun-2025 10:29:03 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\ParameterBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/FileBag.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/FileBag.php on line 22
+[17-Jun-2025 14:18:40 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\StreamedResponse" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedJsonResponse.php:45
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedJsonResponse.php on line 45
+[17-Jun-2025 14:18:56 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/BinaryFileResponse.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/BinaryFileResponse.php on line 26
+[17-Jun-2025 14:19:46 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/JsonResponse.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/JsonResponse.php on line 25
+[17-Jun-2025 14:20:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedResponse.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedResponse.php on line 27
+[17-Jun-2025 14:21:53 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RedirectResponse.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RedirectResponse.php on line 19
+[17-Jun-2025 14:23:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ChainRequestMatcher.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ChainRequestMatcher.php on line 19
+[17-Jun-2025 14:24:58 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\HeaderBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ResponseHeaderBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ResponseHeaderBag.php on line 19
+[17-Jun-2025 14:26:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\HttpFoundation\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RequestMatcher.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RequestMatcher.php on line 14
+[17-Jun-2025 14:27:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\HttpFoundation\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ExpressionRequestMatcher.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ExpressionRequestMatcher.php on line 18
+[17-Jun-2025 14:29:11 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\ParameterBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/InputBag.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/InputBag.php on line 22
+[17-Jun-2025 14:30:08 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\ParameterBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ServerBag.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ServerBag.php on line 21
+[17-Jun-2025 14:31:12 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\ParameterBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/FileBag.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/FileBag.php on line 22
+[17-Jun-2025 14:41:40 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\StreamedResponse" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedJsonResponse.php:45
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedJsonResponse.php on line 45
+[17-Jun-2025 14:42:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/BinaryFileResponse.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/BinaryFileResponse.php on line 26
+[17-Jun-2025 14:43:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/JsonResponse.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/JsonResponse.php on line 25
+[17-Jun-2025 14:44:32 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedResponse.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedResponse.php on line 27
+[17-Jun-2025 14:45:37 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RedirectResponse.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RedirectResponse.php on line 19
+[17-Jun-2025 14:46:43 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ChainRequestMatcher.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ChainRequestMatcher.php on line 19
+[17-Jun-2025 14:47:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\HttpFoundation\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RequestMatcher.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RequestMatcher.php on line 14
+[17-Jun-2025 14:48:45 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\HeaderBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ResponseHeaderBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ResponseHeaderBag.php on line 19
+[17-Jun-2025 14:49:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\HttpFoundation\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ExpressionRequestMatcher.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ExpressionRequestMatcher.php on line 18
+[17-Jun-2025 14:50:52 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\ParameterBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/InputBag.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/InputBag.php on line 22
+[17-Jun-2025 14:51:58 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\ParameterBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ServerBag.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ServerBag.php on line 21
+[17-Jun-2025 14:53:04 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\ParameterBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/FileBag.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/FileBag.php on line 22
+[17-Jun-2025 14:59:34 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\ParameterBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/InputBag.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/InputBag.php on line 22
+[25-Jun-2025 19:39:35 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/BinaryFileResponse.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/BinaryFileResponse.php on line 26
+[25-Jun-2025 19:39:35 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ChainRequestMatcher.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ChainRequestMatcher.php on line 19
+[25-Jun-2025 19:39:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\HttpFoundation\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ExpressionRequestMatcher.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ExpressionRequestMatcher.php on line 18
+[25-Jun-2025 19:39:38 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\ParameterBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/FileBag.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/FileBag.php on line 22
+[25-Jun-2025 19:39:39 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\ParameterBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/InputBag.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/InputBag.php on line 22
+[25-Jun-2025 19:39:39 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/JsonResponse.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/JsonResponse.php on line 25
+[25-Jun-2025 19:39:40 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RedirectResponse.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RedirectResponse.php on line 19
+[25-Jun-2025 19:39:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\HttpFoundation\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RequestMatcher.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RequestMatcher.php on line 14
+[25-Jun-2025 19:39:42 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\HeaderBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ResponseHeaderBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ResponseHeaderBag.php on line 19
+[25-Jun-2025 19:39:43 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\ParameterBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ServerBag.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ServerBag.php on line 21
+[25-Jun-2025 19:39:43 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\StreamedResponse" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedJsonResponse.php:45
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedJsonResponse.php on line 45
+[25-Jun-2025 19:39:44 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedResponse.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedResponse.php on line 27
+[20-Aug-2025 03:07:13 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RedirectResponse.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RedirectResponse.php on line 19
+[20-Aug-2025 04:23:49 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\StreamedResponse" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedJsonResponse.php:45
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedJsonResponse.php on line 45
+[20-Aug-2025 05:44:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\HttpFoundation\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ExpressionRequestMatcher.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ExpressionRequestMatcher.php on line 18
+[20-Aug-2025 06:47:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\HttpFoundation\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RequestMatcher.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/RequestMatcher.php on line 14
+[20-Aug-2025 08:44:02 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\ParameterBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/FileBag.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/FileBag.php on line 22
+[20-Aug-2025 08:44:21 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/BinaryFileResponse.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/BinaryFileResponse.php on line 26
+[20-Aug-2025 10:12:25 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\ParameterBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ServerBag.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ServerBag.php on line 21
+[20-Aug-2025 10:43:58 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\HeaderBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ResponseHeaderBag.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ResponseHeaderBag.php on line 19
+[20-Aug-2025 11:13:44 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/JsonResponse.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/JsonResponse.php on line 25
+[20-Aug-2025 12:12:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ChainRequestMatcher.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/ChainRequestMatcher.php on line 19
+[20-Aug-2025 14:07:05 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Response" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedResponse.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/StreamedResponse.php on line 27
+[20-Aug-2025 16:09:06 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\ParameterBag" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/InputBag.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/InputBag.php on line 22

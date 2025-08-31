@@ -1,0 +1,2 @@
+[25-Jun-2025 01:37:22 UTC] PHP Warning:  Undefined variable $level in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Notifications/resources/views/email.blade.php on line 22
+[25-Jun-2025 19:09:20 UTC] PHP Warning:  Undefined variable $level in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Notifications/resources/views/email.blade.php on line 22

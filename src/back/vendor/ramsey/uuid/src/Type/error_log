@@ -1,0 +1,80 @@
+[15-Jun-2025 07:32:52 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\TypeInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/NumberInterface.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/NumberInterface.php on line 22
+[16-Jun-2025 07:41:12 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\TypeInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Time.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Time.php on line 34
+[16-Jun-2025 15:35:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\NumberInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Integer.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Integer.php on line 38
+[16-Jun-2025 15:36:44 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\NumberInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Decimal.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Decimal.php on line 36
+[16-Jun-2025 16:53:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\TypeInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Hexadecimal.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Hexadecimal.php on line 33
+[22-Jun-2025 10:42:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\TypeInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/NumberInterface.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/NumberInterface.php on line 22
+[22-Jun-2025 10:43:00 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\TypeInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Time.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Time.php on line 34
+[22-Jun-2025 10:43:46 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\NumberInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Decimal.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Decimal.php on line 36
+[22-Jun-2025 10:44:13 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\NumberInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Integer.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Integer.php on line 38
+[22-Jun-2025 10:52:27 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\TypeInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Hexadecimal.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Hexadecimal.php on line 33
+[22-Jun-2025 11:00:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\TypeInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/NumberInterface.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/NumberInterface.php on line 22
+[22-Jun-2025 11:01:11 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\TypeInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Time.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Time.php on line 34
+[22-Jun-2025 11:03:11 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\NumberInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Integer.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Integer.php on line 38
+[22-Jun-2025 11:04:16 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\NumberInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Decimal.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Decimal.php on line 36
+[22-Jun-2025 11:05:19 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\TypeInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Hexadecimal.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Hexadecimal.php on line 33
+[25-Jun-2025 19:33:46 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\NumberInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Decimal.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Decimal.php on line 36
+[25-Jun-2025 19:33:47 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\TypeInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Hexadecimal.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Hexadecimal.php on line 33
+[25-Jun-2025 19:33:47 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\NumberInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Integer.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Integer.php on line 38
+[25-Jun-2025 19:33:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\TypeInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/NumberInterface.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/NumberInterface.php on line 22
+[25-Jun-2025 19:33:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Type\TypeInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Time.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Type/Time.php on line 34

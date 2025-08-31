@@ -1,0 +1,448 @@
+[10-Jun-2025 00:19:52 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Config\Loader\LoaderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeClassLoader.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeClassLoader.php on line 54
+[10-Jun-2025 00:20:24 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Loader\AttributeFileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeDirectoryLoader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeDirectoryLoader.php on line 24
+[10-Jun-2025 00:23:30 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeFileLoader.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeFileLoader.php on line 26
+[10-Jun-2025 00:30:38 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/Psr4DirectoryLoader.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/Psr4DirectoryLoader.php on line 25
+[10-Jun-2025 00:32:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationClassLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationClassLoader.php on line 14
+[10-Jun-2025 00:33:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationFileLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationFileLoader.php on line 14
+[10-Jun-2025 00:35:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationDirectoryLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationDirectoryLoader.php on line 14
+[10-Jun-2025 00:40:23 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Loader\ObjectLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ContainerLoader.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ContainerLoader.php on line 21
+[10-Jun-2025 00:41:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/DirectoryLoader.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/DirectoryLoader.php on line 18
+[10-Jun-2025 00:45:38 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ObjectLoader.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ObjectLoader.php on line 23
+[10-Jun-2025 02:21:38 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/PhpFileLoader.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/PhpFileLoader.php on line 28
+[10-Jun-2025 06:59:30 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ClosureLoader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ClosureLoader.php on line 24
+[10-Jun-2025 08:13:03 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/GlobFileLoader.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/GlobFileLoader.php on line 22
+[10-Jun-2025 18:33:13 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/XmlFileLoader.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/XmlFileLoader.php on line 28
+[10-Jun-2025 18:34:08 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/YamlFileLoader.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/YamlFileLoader.php on line 30
+[25-Jun-2025 02:53:29 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Loader\AttributeFileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeDirectoryLoader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeDirectoryLoader.php on line 24
+[25-Jun-2025 02:54:31 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Config\Loader\LoaderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeClassLoader.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeClassLoader.php on line 54
+[25-Jun-2025 02:55:36 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeFileLoader.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeFileLoader.php on line 26
+[25-Jun-2025 02:56:40 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/Psr4DirectoryLoader.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/Psr4DirectoryLoader.php on line 25
+[25-Jun-2025 02:58:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationClassLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationClassLoader.php on line 14
+[25-Jun-2025 02:59:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationFileLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationFileLoader.php on line 14
+[25-Jun-2025 03:00:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationDirectoryLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationDirectoryLoader.php on line 14
+[25-Jun-2025 03:03:49 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Loader\ObjectLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ContainerLoader.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ContainerLoader.php on line 21
+[25-Jun-2025 03:04:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/DirectoryLoader.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/DirectoryLoader.php on line 18
+[25-Jun-2025 03:07:01 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ObjectLoader.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ObjectLoader.php on line 23
+[25-Jun-2025 03:12:12 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/PhpFileLoader.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/PhpFileLoader.php on line 28
+[25-Jun-2025 03:13:16 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ClosureLoader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ClosureLoader.php on line 24
+[25-Jun-2025 03:14:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/GlobFileLoader.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/GlobFileLoader.php on line 22
+[25-Jun-2025 03:19:35 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/YamlFileLoader.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/YamlFileLoader.php on line 30
+[25-Jun-2025 03:20:37 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/XmlFileLoader.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/XmlFileLoader.php on line 28
+[25-Jun-2025 03:33:18 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Loader\AttributeFileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeDirectoryLoader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeDirectoryLoader.php on line 24
+[25-Jun-2025 03:34:19 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Config\Loader\LoaderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeClassLoader.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeClassLoader.php on line 54
+[25-Jun-2025 03:35:25 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeFileLoader.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeFileLoader.php on line 26
+[25-Jun-2025 03:36:29 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/Psr4DirectoryLoader.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/Psr4DirectoryLoader.php on line 25
+[25-Jun-2025 03:37:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationFileLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationFileLoader.php on line 14
+[25-Jun-2025 03:38:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationClassLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationClassLoader.php on line 14
+[25-Jun-2025 03:41:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationDirectoryLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationDirectoryLoader.php on line 14
+[25-Jun-2025 03:45:44 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Loader\ObjectLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ContainerLoader.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ContainerLoader.php on line 21
+[25-Jun-2025 03:46:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/DirectoryLoader.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/DirectoryLoader.php on line 18
+[25-Jun-2025 03:48:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ObjectLoader.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ObjectLoader.php on line 23
+[25-Jun-2025 03:52:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Config\Loader\LoaderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeClassLoader.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeClassLoader.php on line 54
+[25-Jun-2025 03:53:07 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Loader\AttributeFileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeDirectoryLoader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeDirectoryLoader.php on line 24
+[25-Jun-2025 03:54:08 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeFileLoader.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeFileLoader.php on line 26
+[25-Jun-2025 03:55:08 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/Psr4DirectoryLoader.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/Psr4DirectoryLoader.php on line 25
+[25-Jun-2025 03:56:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationClassLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationClassLoader.php on line 14
+[25-Jun-2025 03:57:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationFileLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationFileLoader.php on line 14
+[25-Jun-2025 04:01:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/PhpFileLoader.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/PhpFileLoader.php on line 28
+[25-Jun-2025 04:02:29 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ClosureLoader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ClosureLoader.php on line 24
+[25-Jun-2025 04:03:33 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/GlobFileLoader.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/GlobFileLoader.php on line 22
+[25-Jun-2025 04:04:35 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Loader\AttributeFileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeDirectoryLoader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeDirectoryLoader.php on line 24
+[25-Jun-2025 04:05:36 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/XmlFileLoader.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/XmlFileLoader.php on line 28
+[25-Jun-2025 04:06:40 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/YamlFileLoader.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/YamlFileLoader.php on line 30
+[25-Jun-2025 04:15:37 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Loader\AttributeFileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeDirectoryLoader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeDirectoryLoader.php on line 24
+[25-Jun-2025 04:15:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Config\Loader\LoaderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeClassLoader.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeClassLoader.php on line 54
+[25-Jun-2025 04:17:00 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeFileLoader.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeFileLoader.php on line 26
+[25-Jun-2025 04:18:04 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/Psr4DirectoryLoader.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/Psr4DirectoryLoader.php on line 25
+[25-Jun-2025 04:19:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationFileLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationFileLoader.php on line 14
+[25-Jun-2025 04:20:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationClassLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationClassLoader.php on line 14
+[25-Jun-2025 04:21:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationDirectoryLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationDirectoryLoader.php on line 14
+[25-Jun-2025 04:24:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Loader\ObjectLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ContainerLoader.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ContainerLoader.php on line 21
+[25-Jun-2025 04:25:29 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/DirectoryLoader.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/DirectoryLoader.php on line 18
+[25-Jun-2025 04:26:30 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ObjectLoader.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ObjectLoader.php on line 23
+[25-Jun-2025 04:29:37 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/PhpFileLoader.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/PhpFileLoader.php on line 28
+[25-Jun-2025 04:30:38 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ClosureLoader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ClosureLoader.php on line 24
+[25-Jun-2025 04:31:38 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/GlobFileLoader.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/GlobFileLoader.php on line 22
+[25-Jun-2025 04:32:39 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/YamlFileLoader.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/YamlFileLoader.php on line 30
+[25-Jun-2025 04:33:42 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/XmlFileLoader.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/XmlFileLoader.php on line 28
+[25-Jun-2025 04:47:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Loader\AttributeFileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeDirectoryLoader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeDirectoryLoader.php on line 24
+[25-Jun-2025 04:48:36 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Config\Loader\LoaderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeClassLoader.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeClassLoader.php on line 54
+[25-Jun-2025 04:49:37 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeFileLoader.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeFileLoader.php on line 26
+[25-Jun-2025 04:50:39 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/Psr4DirectoryLoader.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/Psr4DirectoryLoader.php on line 25
+[25-Jun-2025 04:51:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationClassLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationClassLoader.php on line 14
+[25-Jun-2025 04:52:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationFileLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationFileLoader.php on line 14
+[25-Jun-2025 04:53:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationDirectoryLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationDirectoryLoader.php on line 14
+[25-Jun-2025 04:57:00 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Loader\ObjectLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ContainerLoader.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ContainerLoader.php on line 21
+[25-Jun-2025 04:58:01 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/DirectoryLoader.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/DirectoryLoader.php on line 18
+[25-Jun-2025 04:59:06 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ObjectLoader.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ObjectLoader.php on line 23
+[25-Jun-2025 05:01:12 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/PhpFileLoader.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/PhpFileLoader.php on line 28
+[25-Jun-2025 05:02:14 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ClosureLoader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ClosureLoader.php on line 24
+[25-Jun-2025 05:03:15 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/GlobFileLoader.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/GlobFileLoader.php on line 22
+[25-Jun-2025 05:04:18 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/XmlFileLoader.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/XmlFileLoader.php on line 28
+[25-Jun-2025 05:06:19 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/YamlFileLoader.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/YamlFileLoader.php on line 30
+[25-Jun-2025 19:44:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationClassLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationClassLoader.php on line 14
+[25-Jun-2025 19:44:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationDirectoryLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationDirectoryLoader.php on line 14
+[25-Jun-2025 19:44:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationFileLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationFileLoader.php on line 14
+[25-Jun-2025 19:44:09 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Config\Loader\LoaderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeClassLoader.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeClassLoader.php on line 54
+[25-Jun-2025 19:44:09 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Loader\AttributeFileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeDirectoryLoader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeDirectoryLoader.php on line 24
+[25-Jun-2025 19:44:10 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeFileLoader.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeFileLoader.php on line 26
+[25-Jun-2025 19:44:10 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ClosureLoader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ClosureLoader.php on line 24
+[25-Jun-2025 19:44:11 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Loader\ObjectLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ContainerLoader.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ContainerLoader.php on line 21
+[25-Jun-2025 19:44:11 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/DirectoryLoader.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/DirectoryLoader.php on line 18
+[25-Jun-2025 19:44:12 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/GlobFileLoader.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/GlobFileLoader.php on line 22
+[25-Jun-2025 19:44:13 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ObjectLoader.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ObjectLoader.php on line 23
+[25-Jun-2025 19:44:13 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/PhpFileLoader.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/PhpFileLoader.php on line 28
+[25-Jun-2025 19:44:14 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/Psr4DirectoryLoader.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/Psr4DirectoryLoader.php on line 25
+[25-Jun-2025 19:44:14 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/XmlFileLoader.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/XmlFileLoader.php on line 28
+[25-Jun-2025 19:44:15 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/YamlFileLoader.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/YamlFileLoader.php on line 30
+[21-Aug-2025 01:40:48 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ObjectLoader.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ObjectLoader.php on line 23
+[21-Aug-2025 06:58:53 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/Psr4DirectoryLoader.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/Psr4DirectoryLoader.php on line 25
+[21-Aug-2025 07:28:52 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Loader\AttributeFileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeDirectoryLoader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeDirectoryLoader.php on line 24
+[21-Aug-2025 08:57:41 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/XmlFileLoader.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/XmlFileLoader.php on line 28
+[21-Aug-2025 11:03:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationClassLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationClassLoader.php on line 14
+[21-Aug-2025 11:04:30 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Loader\ObjectLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ContainerLoader.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ContainerLoader.php on line 21
+[21-Aug-2025 13:08:02 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/YamlFileLoader.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/YamlFileLoader.php on line 30
+[21-Aug-2025 13:09:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationDirectoryLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationDirectoryLoader.php on line 14
+[21-Aug-2025 14:51:53 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\Loader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ClosureLoader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/ClosureLoader.php on line 24
+[21-Aug-2025 15:53:24 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Config\Loader\LoaderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeClassLoader.php:54
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeClassLoader.php on line 54
+[21-Aug-2025 18:13:13 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/GlobFileLoader.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/GlobFileLoader.php on line 22
+[21-Aug-2025 19:58:22 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/PhpFileLoader.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/PhpFileLoader.php on line 28
+[21-Aug-2025 19:59:26 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeFileLoader.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AttributeFileLoader.php on line 26
+[21-Aug-2025 21:32:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\Routing\Loader\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationFileLoader.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/AnnotationFileLoader.php on line 14
+[21-Aug-2025 22:59:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Config\Loader\FileLoader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/DirectoryLoader.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Loader/DirectoryLoader.php on line 18

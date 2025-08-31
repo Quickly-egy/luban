@@ -1,0 +1,40 @@
+[18-Jun-2025 00:52:43 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Provider\NodeProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/FallbackNodeProvider.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/FallbackNodeProvider.php on line 25
+[18-Jun-2025 00:53:27 UTC] PHP Fatal error:  Uncaught Error: Class "Ramsey\Collection\AbstractCollection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/NodeProviderCollection.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/NodeProviderCollection.php on line 31
+[18-Jun-2025 00:54:28 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Provider\NodeProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/RandomNodeProvider.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/RandomNodeProvider.php on line 36
+[18-Jun-2025 00:55:34 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Provider\NodeProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/SystemNodeProvider.php:45
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/SystemNodeProvider.php on line 45
+[18-Jun-2025 00:56:41 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Provider\NodeProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/StaticNodeProvider.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/StaticNodeProvider.php on line 33
+[25-Jun-2025 19:33:33 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Provider\NodeProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/FallbackNodeProvider.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/FallbackNodeProvider.php on line 25
+[25-Jun-2025 19:33:33 UTC] PHP Fatal error:  Uncaught Error: Class "Ramsey\Collection\AbstractCollection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/NodeProviderCollection.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/NodeProviderCollection.php on line 31
+[25-Jun-2025 19:33:34 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Provider\NodeProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/RandomNodeProvider.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/RandomNodeProvider.php on line 36
+[25-Jun-2025 19:33:34 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Provider\NodeProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/StaticNodeProvider.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/StaticNodeProvider.php on line 33
+[25-Jun-2025 19:33:35 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Provider\NodeProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/SystemNodeProvider.php:45
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Node/SystemNodeProvider.php on line 45

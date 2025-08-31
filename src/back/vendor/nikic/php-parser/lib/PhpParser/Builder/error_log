@@ -1,0 +1,92 @@
+[25-Jun-2025 19:23:00 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Builder\Declaration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Class_.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Class_.php on line 12
+[25-Jun-2025 19:23:01 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/ClassConst.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/ClassConst.php on line 15
+[25-Jun-2025 19:23:01 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Declaration.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Declaration.php on line 8
+[25-Jun-2025 19:23:02 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Builder\Declaration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Enum_.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Enum_.php on line 12
+[25-Jun-2025 19:23:02 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/EnumCase.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/EnumCase.php on line 13
+[25-Jun-2025 19:23:03 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Builder\FunctionLike" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Function_.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Function_.php on line 10
+[25-Jun-2025 19:23:03 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Builder\Declaration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/FunctionLike.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/FunctionLike.php on line 8
+[25-Jun-2025 19:23:04 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Builder\Declaration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Interface_.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Interface_.php on line 11
+[25-Jun-2025 19:23:04 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Builder\FunctionLike" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Method.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Method.php on line 11
+[25-Jun-2025 19:23:05 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Builder\Declaration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Namespace_.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Namespace_.php on line 10
+[25-Jun-2025 19:23:05 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Param.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Param.php on line 10
+[25-Jun-2025 19:23:06 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Property.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Property.php on line 14
+[25-Jun-2025 19:23:06 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Builder\Declaration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Trait_.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Trait_.php on line 10
+[25-Jun-2025 19:23:07 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/TraitUse.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/TraitUse.php on line 10
+[25-Jun-2025 19:23:07 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/TraitUseAdaptation.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/TraitUseAdaptation.php on line 11
+[25-Jun-2025 19:23:08 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Use_.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Use_.php on line 10
+[02-Jul-2025 11:26:30 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/TraitUseAdaptation.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/TraitUseAdaptation.php on line 11
+[02-Jul-2025 23:48:10 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/TraitUse.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/TraitUse.php on line 10
+[02-Jul-2025 23:49:12 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/EnumCase.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/EnumCase.php on line 13
+[02-Jul-2025 23:50:16 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Declaration.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Declaration.php on line 8
+[03-Jul-2025 00:03:05 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Property.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Property.php on line 14
+[03-Jul-2025 00:06:08 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\Builder" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/ClassConst.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/ClassConst.php on line 15
+[03-Jul-2025 00:07:13 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Builder\FunctionLike" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Method.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Builder/Method.php on line 11

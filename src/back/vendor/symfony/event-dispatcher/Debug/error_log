@@ -1,0 +1,20 @@
+[09-Jun-2025 03:52:39 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventDispatcherInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php on line 31
+[24-Jun-2025 09:53:30 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventDispatcherInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php on line 31
+[24-Jun-2025 10:03:19 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventDispatcherInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php on line 31
+[24-Jun-2025 10:11:01 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventDispatcherInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php on line 31
+[25-Jun-2025 19:39:18 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventDispatcherInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/Debug/TraceableEventDispatcher.php on line 31

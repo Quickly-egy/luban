@@ -1,0 +1,32 @@
+[10-Jun-2025 04:53:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Finder\Comparator\Comparator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/finder/Comparator/NumberComparator.php:35
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/finder/Comparator/NumberComparator.php on line 35
+[10-Jun-2025 04:56:23 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Finder\Comparator\Comparator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/finder/Comparator/DateComparator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/finder/Comparator/DateComparator.php on line 19
+[24-Jun-2025 19:48:46 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Finder\Comparator\Comparator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/finder/Comparator/NumberComparator.php:35
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/finder/Comparator/NumberComparator.php on line 35
+[24-Jun-2025 19:49:49 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Finder\Comparator\Comparator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/finder/Comparator/DateComparator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/finder/Comparator/DateComparator.php on line 19
+[24-Jun-2025 20:00:10 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Finder\Comparator\Comparator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/finder/Comparator/NumberComparator.php:35
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/finder/Comparator/NumberComparator.php on line 35
+[24-Jun-2025 20:00:30 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Finder\Comparator\Comparator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/finder/Comparator/DateComparator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/finder/Comparator/DateComparator.php on line 19
+[25-Jun-2025 19:39:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Finder\Comparator\Comparator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/finder/Comparator/DateComparator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/finder/Comparator/DateComparator.php on line 19
+[25-Jun-2025 19:39:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Finder\Comparator\Comparator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/finder/Comparator/NumberComparator.php:35
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/finder/Comparator/NumberComparator.php on line 35

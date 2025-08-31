@@ -1,0 +1,40 @@
+[10-Jun-2025 20:11:37 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Header\UnstructuredHeader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/MetadataHeader.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/MetadataHeader.php on line 19
+[11-Jun-2025 05:02:40 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Header\UnstructuredHeader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/TagHeader.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/TagHeader.php on line 19
+[23-Jun-2025 09:55:13 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Header\UnstructuredHeader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/MetadataHeader.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/MetadataHeader.php on line 19
+[23-Jun-2025 09:56:14 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Header\UnstructuredHeader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/TagHeader.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/TagHeader.php on line 19
+[23-Jun-2025 10:22:25 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Header\UnstructuredHeader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/MetadataHeader.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/MetadataHeader.php on line 19
+[23-Jun-2025 10:25:30 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Header\UnstructuredHeader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/TagHeader.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/TagHeader.php on line 19
+[25-Jun-2025 19:42:12 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Header\UnstructuredHeader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/MetadataHeader.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/MetadataHeader.php on line 19
+[25-Jun-2025 19:42:12 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Header\UnstructuredHeader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/TagHeader.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/TagHeader.php on line 19
+[29-Jun-2025 14:51:12 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Header\UnstructuredHeader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/MetadataHeader.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/MetadataHeader.php on line 19
+[29-Jun-2025 14:52:13 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Header\UnstructuredHeader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/TagHeader.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Header/TagHeader.php on line 19

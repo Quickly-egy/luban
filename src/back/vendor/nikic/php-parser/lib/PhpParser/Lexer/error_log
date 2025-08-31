@@ -1,0 +1,8 @@
+[25-Jun-2025 19:23:12 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Lexer" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Lexer/Emulative.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Lexer/Emulative.php on line 22
+[03-Jul-2025 00:05:06 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Lexer" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Lexer/Emulative.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Lexer/Emulative.php on line 22

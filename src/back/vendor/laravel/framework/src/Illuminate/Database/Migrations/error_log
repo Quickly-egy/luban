@@ -1,0 +1,8 @@
+[20-Jun-2025 00:47:26 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Database\Migrations\MigrationRepositoryInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Migrations/DatabaseMigrationRepository.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Migrations/DatabaseMigrationRepository.php on line 7
+[25-Jun-2025 19:06:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Database\Migrations\MigrationRepositoryInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Migrations/DatabaseMigrationRepository.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Migrations/DatabaseMigrationRepository.php on line 7

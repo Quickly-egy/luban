@@ -1,0 +1,24 @@
+[09-Jun-2025 01:23:12 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Command/XliffLintCommand.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Command/XliffLintCommand.php on line 36
+[09-Jun-2025 01:23:13 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Command/TranslationPullCommand.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Command/TranslationPullCommand.php on line 33
+[09-Jun-2025 01:23:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Command/TranslationPushCommand.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Command/TranslationPushCommand.php on line 33
+[25-Jun-2025 19:44:58 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Command/TranslationPullCommand.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Command/TranslationPullCommand.php on line 33
+[25-Jun-2025 19:44:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Command/TranslationPushCommand.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Command/TranslationPushCommand.php on line 33
+[25-Jun-2025 19:44:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Command/XliffLintCommand.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Command/XliffLintCommand.php on line 36

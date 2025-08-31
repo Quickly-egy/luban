@@ -1,0 +1,48 @@
+[09-Jun-2025 06:09:46 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Contracts\EventDispatcher\Event" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/FailedMessageEvent.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/FailedMessageEvent.php on line 20
+[10-Jun-2025 06:41:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Contracts\EventDispatcher\Event" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/MessageEvent.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/MessageEvent.php on line 25
+[11-Jun-2025 02:06:07 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Contracts\EventDispatcher\Event" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/SentMessageEvent.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/SentMessageEvent.php on line 20
+[13-Jun-2025 02:25:42 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Contracts\EventDispatcher\Event" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/FailedMessageEvent.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/FailedMessageEvent.php on line 20
+[13-Jun-2025 02:30:56 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Contracts\EventDispatcher\Event" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/MessageEvent.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/MessageEvent.php on line 25
+[13-Jun-2025 02:34:05 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Contracts\EventDispatcher\Event" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/SentMessageEvent.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/SentMessageEvent.php on line 20
+[13-Jun-2025 02:47:36 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Contracts\EventDispatcher\Event" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/FailedMessageEvent.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/FailedMessageEvent.php on line 20
+[13-Jun-2025 02:50:47 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Contracts\EventDispatcher\Event" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/MessageEvent.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/MessageEvent.php on line 25
+[13-Jun-2025 02:52:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Contracts\EventDispatcher\Event" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/SentMessageEvent.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/SentMessageEvent.php on line 20
+[25-Jun-2025 19:42:02 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Contracts\EventDispatcher\Event" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/FailedMessageEvent.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/FailedMessageEvent.php on line 20
+[25-Jun-2025 19:42:02 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Contracts\EventDispatcher\Event" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/MessageEvent.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/MessageEvent.php on line 25
+[25-Jun-2025 19:42:03 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Contracts\EventDispatcher\Event" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/SentMessageEvent.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Event/SentMessageEvent.php on line 20

@@ -1,0 +1,6 @@
+[25-Jun-2025 09:55:21 UTC] PHP Fatal error:  Trait "Illuminate\Bus\Queueable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Notifications/Messages/BroadcastMessage.php on line 7
+[25-Jun-2025 19:09:18 UTC] PHP Fatal error:  Trait "Illuminate\Bus\Queueable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Notifications/Messages/BroadcastMessage.php on line 7
+[25-Jun-2025 19:09:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Notifications\Messages\SimpleMessage" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Notifications/Messages/MailMessage.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Notifications/Messages/MailMessage.php on line 13

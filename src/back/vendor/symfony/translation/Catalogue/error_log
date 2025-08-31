@@ -1,0 +1,60 @@
+[09-Jun-2025 02:54:23 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Catalogue\OperationInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/AbstractOperation.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/AbstractOperation.php on line 27
+[09-Jun-2025 03:05:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Catalogue\AbstractOperation" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/TargetOperation.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/TargetOperation.php on line 26
+[09-Jun-2025 03:06:24 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Catalogue\AbstractOperation" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/MergeOperation.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/MergeOperation.php on line 25
+[20-Jun-2025 22:26:34 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Catalogue\OperationInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/AbstractOperation.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/AbstractOperation.php on line 27
+[20-Jun-2025 22:26:46 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Catalogue\AbstractOperation" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/TargetOperation.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/TargetOperation.php on line 26
+[20-Jun-2025 22:31:19 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Catalogue\AbstractOperation" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/MergeOperation.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/MergeOperation.php on line 25
+[20-Jun-2025 22:50:40 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Catalogue\OperationInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/AbstractOperation.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/AbstractOperation.php on line 27
+[20-Jun-2025 22:51:44 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Catalogue\AbstractOperation" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/TargetOperation.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/TargetOperation.php on line 26
+[20-Jun-2025 22:52:46 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Catalogue\AbstractOperation" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/MergeOperation.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/MergeOperation.php on line 25
+[20-Jun-2025 23:02:08 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Catalogue\OperationInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/AbstractOperation.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/AbstractOperation.php on line 27
+[20-Jun-2025 23:13:35 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Catalogue\AbstractOperation" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/MergeOperation.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/MergeOperation.php on line 25
+[20-Jun-2025 23:14:36 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Catalogue\AbstractOperation" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/TargetOperation.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/TargetOperation.php on line 26
+[25-Jun-2025 19:44:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Catalogue\OperationInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/AbstractOperation.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/AbstractOperation.php on line 27
+[25-Jun-2025 19:44:56 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Catalogue\AbstractOperation" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/MergeOperation.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/MergeOperation.php on line 25
+[25-Jun-2025 19:44:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Catalogue\AbstractOperation" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/TargetOperation.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Catalogue/TargetOperation.php on line 26

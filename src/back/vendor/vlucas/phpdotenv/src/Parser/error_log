@@ -1,0 +1,8 @@
+[20-Jun-2025 04:44:13 UTC] PHP Fatal error:  Uncaught Error: Interface "Dotenv\Parser\ParserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/vlucas/phpdotenv/src/Parser/Parser.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/vlucas/phpdotenv/src/Parser/Parser.php on line 12
+[25-Jun-2025 19:46:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Dotenv\Parser\ParserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/vlucas/phpdotenv/src/Parser/Parser.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/vlucas/phpdotenv/src/Parser/Parser.php on line 12

@@ -1,0 +1,16 @@
+[13-Jun-2025 05:45:13 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Generator\Dumper\GeneratorDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Generator/Dumper/GeneratorDumper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Generator/Dumper/GeneratorDumper.php on line 21
+[14-Jun-2025 00:58:16 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Generator\Dumper\GeneratorDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Generator/Dumper/CompiledUrlGeneratorDumper.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Generator/Dumper/CompiledUrlGeneratorDumper.php on line 25
+[25-Jun-2025 19:44:05 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Generator\Dumper\GeneratorDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Generator/Dumper/CompiledUrlGeneratorDumper.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Generator/Dumper/CompiledUrlGeneratorDumper.php on line 25
+[25-Jun-2025 19:44:06 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Generator\Dumper\GeneratorDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Generator/Dumper/GeneratorDumper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Generator/Dumper/GeneratorDumper.php on line 21

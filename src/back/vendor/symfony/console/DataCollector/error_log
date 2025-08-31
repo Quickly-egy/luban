@@ -1,0 +1,20 @@
+[09-Jun-2025 06:43:26 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/DataCollector/CommandDataCollector.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/DataCollector/CommandDataCollector.php on line 28
+[18-Jun-2025 23:35:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/DataCollector/CommandDataCollector.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/DataCollector/CommandDataCollector.php on line 28
+[18-Jun-2025 23:42:03 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/DataCollector/CommandDataCollector.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/DataCollector/CommandDataCollector.php on line 28
+[25-Jun-2025 19:37:32 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/DataCollector/CommandDataCollector.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/DataCollector/CommandDataCollector.php on line 28
+[18-Jul-2025 01:30:44 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/DataCollector/CommandDataCollector.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/DataCollector/CommandDataCollector.php on line 28

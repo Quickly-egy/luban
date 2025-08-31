@@ -1,0 +1,36 @@
+[16-Jun-2025 15:20:05 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\SerializableClosure\Contracts\Signer" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Signers/Hmac.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Signers/Hmac.php on line 7
+[24-Jun-2025 11:20:03 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\SerializableClosure\Contracts\Signer" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Signers/Hmac.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Signers/Hmac.php on line 7
+[24-Jun-2025 11:28:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\SerializableClosure\Contracts\Signer" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Signers/Hmac.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Signers/Hmac.php on line 7
+[25-Jun-2025 19:13:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\SerializableClosure\Contracts\Signer" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Signers/Hmac.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Signers/Hmac.php on line 7
+[29-Jun-2025 18:16:35 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\SerializableClosure\Contracts\Signer" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Signers/Hmac.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Signers/Hmac.php on line 7
+[29-Jun-2025 18:36:24 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\SerializableClosure\Contracts\Signer" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Signers/Hmac.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Signers/Hmac.php on line 7
+[29-Jun-2025 19:01:46 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\SerializableClosure\Contracts\Signer" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Signers/Hmac.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Signers/Hmac.php on line 7
+[29-Jun-2025 19:51:33 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\SerializableClosure\Contracts\Signer" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Signers/Hmac.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Signers/Hmac.php on line 7
+[29-Jun-2025 20:14:23 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\SerializableClosure\Contracts\Signer" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Signers/Hmac.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Signers/Hmac.php on line 7

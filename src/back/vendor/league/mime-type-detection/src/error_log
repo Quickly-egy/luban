@@ -1,0 +1,64 @@
+[21-Jun-2025 03:10:00 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\MimeTypeDetector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/ExtensionMimeTypeDetector.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/ExtensionMimeTypeDetector.php on line 9
+[21-Jun-2025 03:11:33 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\MimeTypeDetector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/FinfoMimeTypeDetector.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/FinfoMimeTypeDetector.php on line 12
+[21-Jun-2025 03:26:56 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\ExtensionToMimeTypeMap" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/OverridingExtensionToMimeTypeMap.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/OverridingExtensionToMimeTypeMap.php on line 5
+[21-Jun-2025 03:27:41 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\ExtensionToMimeTypeMap" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/GeneratedExtensionToMimeTypeMap.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/GeneratedExtensionToMimeTypeMap.php on line 7
+[22-Jun-2025 23:55:27 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\ExtensionToMimeTypeMap" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/EmptyExtensionToMimeTypeMap.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/EmptyExtensionToMimeTypeMap.php on line 7
+[22-Jun-2025 23:56:31 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\ExtensionToMimeTypeMap" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/EmptyExtensionToMimeTypeMap.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/EmptyExtensionToMimeTypeMap.php on line 7
+[25-Jun-2025 19:16:44 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\ExtensionToMimeTypeMap" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/EmptyExtensionToMimeTypeMap.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/EmptyExtensionToMimeTypeMap.php on line 7
+[25-Jun-2025 19:16:46 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\MimeTypeDetector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/ExtensionMimeTypeDetector.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/ExtensionMimeTypeDetector.php on line 9
+[25-Jun-2025 19:16:46 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\MimeTypeDetector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/FinfoMimeTypeDetector.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/FinfoMimeTypeDetector.php on line 12
+[25-Jun-2025 19:16:47 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\ExtensionToMimeTypeMap" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/GeneratedExtensionToMimeTypeMap.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/GeneratedExtensionToMimeTypeMap.php on line 7
+[25-Jun-2025 19:16:47 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\ExtensionToMimeTypeMap" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/OverridingExtensionToMimeTypeMap.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/OverridingExtensionToMimeTypeMap.php on line 5
+[21-Aug-2025 05:06:24 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\MimeTypeDetector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/ExtensionMimeTypeDetector.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/ExtensionMimeTypeDetector.php on line 9
+[21-Aug-2025 12:16:20 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\ExtensionToMimeTypeMap" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/OverridingExtensionToMimeTypeMap.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/OverridingExtensionToMimeTypeMap.php on line 5
+[21-Aug-2025 16:17:53 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\MimeTypeDetector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/FinfoMimeTypeDetector.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/FinfoMimeTypeDetector.php on line 12
+[21-Aug-2025 19:45:58 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\ExtensionToMimeTypeMap" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/EmptyExtensionToMimeTypeMap.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/EmptyExtensionToMimeTypeMap.php on line 7
+[21-Aug-2025 23:30:00 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\ExtensionToMimeTypeMap" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/GeneratedExtensionToMimeTypeMap.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/mime-type-detection/src/GeneratedExtensionToMimeTypeMap.php on line 7

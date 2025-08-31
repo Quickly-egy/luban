@@ -1,0 +1,28 @@
+[25-Jun-2025 19:24:16 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Node\Expr\Cast" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Expr/Cast/Array_.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Expr/Cast/Array_.php on line 7
+[25-Jun-2025 19:24:17 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Node\Expr\Cast" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Expr/Cast/Bool_.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Expr/Cast/Bool_.php on line 7
+[25-Jun-2025 19:24:17 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Node\Expr\Cast" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Expr/Cast/Double.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Expr/Cast/Double.php on line 7
+[25-Jun-2025 19:24:18 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Node\Expr\Cast" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Expr/Cast/Int_.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Expr/Cast/Int_.php on line 7
+[25-Jun-2025 19:24:18 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Node\Expr\Cast" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Expr/Cast/Object_.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Expr/Cast/Object_.php on line 7
+[25-Jun-2025 19:24:19 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Node\Expr\Cast" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Expr/Cast/String_.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Expr/Cast/String_.php on line 7
+[25-Jun-2025 19:24:19 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\Node\Expr\Cast" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Expr/Cast/Unset_.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/Node/Expr/Cast/Unset_.php on line 7

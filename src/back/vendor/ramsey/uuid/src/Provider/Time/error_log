@@ -1,0 +1,16 @@
+[14-Jun-2025 12:34:47 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Provider\TimeProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Time/FixedTimeProvider.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Time/FixedTimeProvider.php on line 27
+[14-Jun-2025 14:53:30 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Provider\TimeProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Time/SystemTimeProvider.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Time/SystemTimeProvider.php on line 25
+[25-Jun-2025 19:33:36 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Provider\TimeProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Time/FixedTimeProvider.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Time/FixedTimeProvider.php on line 27
+[25-Jun-2025 19:33:36 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Provider\TimeProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Time/SystemTimeProvider.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Time/SystemTimeProvider.php on line 25

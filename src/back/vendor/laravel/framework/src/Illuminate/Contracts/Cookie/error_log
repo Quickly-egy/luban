@@ -1,0 +1,8 @@
+[25-Jun-2025 19:04:41 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Cookie\Factory" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Cookie/QueueingFactory.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Cookie/QueueingFactory.php on line 5
+[30-Jun-2025 09:14:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Cookie\Factory" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Cookie/QueueingFactory.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Cookie/QueueingFactory.php on line 5

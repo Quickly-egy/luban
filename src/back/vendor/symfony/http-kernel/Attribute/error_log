@@ -1,0 +1,88 @@
+[08-Jun-2025 20:30:29 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryParameter.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryParameter.php on line 22
+[08-Jun-2025 20:31:22 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryString.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryString.php on line 25
+[08-Jun-2025 20:32:24 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapRequestPayload.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapRequestPayload.php on line 25
+[08-Jun-2025 20:38:02 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapDateTime.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapDateTime.php on line 20
+[24-Jun-2025 03:50:10 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryParameter.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryParameter.php on line 22
+[24-Jun-2025 03:50:30 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryString.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryString.php on line 25
+[24-Jun-2025 03:51:33 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapRequestPayload.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapRequestPayload.php on line 25
+[24-Jun-2025 03:52:37 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapDateTime.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapDateTime.php on line 20
+[25-Jun-2025 12:45:19 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryParameter.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryParameter.php on line 22
+[25-Jun-2025 12:47:10 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryString.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryString.php on line 25
+[25-Jun-2025 12:48:05 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapRequestPayload.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapRequestPayload.php on line 25
+[25-Jun-2025 12:49:09 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapDateTime.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapDateTime.php on line 20
+[25-Jun-2025 12:57:35 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryString.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryString.php on line 25
+[25-Jun-2025 12:58:40 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryParameter.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryParameter.php on line 22
+[25-Jun-2025 13:15:41 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryParameter.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryParameter.php on line 22
+[25-Jun-2025 13:16:46 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryString.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryString.php on line 25
+[25-Jun-2025 13:17:49 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapRequestPayload.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapRequestPayload.php on line 25
+[25-Jun-2025 13:18:53 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapDateTime.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapDateTime.php on line 20
+[25-Jun-2025 19:40:39 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapDateTime.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapDateTime.php on line 20
+[25-Jun-2025 19:40:39 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryParameter.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryParameter.php on line 22
+[25-Jun-2025 19:40:40 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryString.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapQueryString.php on line 25
+[25-Jun-2025 19:40:40 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Attribute\ValueResolver" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapRequestPayload.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Attribute/MapRequestPayload.php on line 25

@@ -1,0 +1,32 @@
+[16-Jun-2025 13:26:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Output/PassthruPager.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Output/PassthruPager.php on line 20
+[18-Jun-2025 23:54:24 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Output/ProcOutputPager.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Output/ProcOutputPager.php on line 24
+[21-Jun-2025 13:08:35 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Output/OutputPager.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Output/OutputPager.php on line 20
+[21-Jun-2025 13:45:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\ConsoleOutput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Output/ShellOutput.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Output/ShellOutput.php on line 21
+[25-Jun-2025 19:31:41 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Output/OutputPager.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Output/OutputPager.php on line 20
+[25-Jun-2025 19:31:42 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Output/PassthruPager.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Output/PassthruPager.php on line 20
+[25-Jun-2025 19:31:42 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Output/ProcOutputPager.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Output/ProcOutputPager.php on line 24
+[25-Jun-2025 19:31:43 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\ConsoleOutput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Output/ShellOutput.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Output/ShellOutput.php on line 21

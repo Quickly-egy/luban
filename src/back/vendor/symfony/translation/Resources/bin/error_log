@@ -1,0 +1,16 @@
+[19-Jun-2025 11:20:21 UTC] PHP Fatal error:  Uncaught Exception: This script must be run from the command line. in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Resources/bin/translation-status.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Resources/bin/translation-status.php on line 13
+[25-Jun-2025 19:45:37 UTC] PHP Fatal error:  Uncaught Exception: This script must be run from the command line. in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Resources/bin/translation-status.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Resources/bin/translation-status.php on line 13
+[04-Jul-2025 23:27:24 UTC] PHP Fatal error:  Uncaught Exception: This script must be run from the command line. in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Resources/bin/translation-status.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Resources/bin/translation-status.php on line 13
+[04-Jul-2025 23:44:14 UTC] PHP Fatal error:  Uncaught Exception: This script must be run from the command line. in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Resources/bin/translation-status.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Resources/bin/translation-status.php on line 13

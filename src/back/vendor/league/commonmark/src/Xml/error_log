@@ -1,0 +1,24 @@
+[10-Jun-2025 18:04:59 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\ConverterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Xml/MarkdownToXmlConverter.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Xml/MarkdownToXmlConverter.php on line 24
+[14-Jun-2025 23:12:03 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Xml\XmlNodeRendererInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Xml/FallbackNodeXmlRenderer.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Xml/FallbackNodeXmlRenderer.php on line 23
+[17-Jun-2025 16:43:24 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Renderer\DocumentRendererInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Xml/XmlRenderer.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Xml/XmlRenderer.php on line 18
+[25-Jun-2025 19:16:06 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Xml\XmlNodeRendererInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Xml/FallbackNodeXmlRenderer.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Xml/FallbackNodeXmlRenderer.php on line 23
+[25-Jun-2025 19:16:06 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\ConverterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Xml/MarkdownToXmlConverter.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Xml/MarkdownToXmlConverter.php on line 24
+[25-Jun-2025 19:16:07 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Renderer\DocumentRendererInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Xml/XmlRenderer.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Xml/XmlRenderer.php on line 18

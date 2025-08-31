@@ -1,0 +1,24 @@
+[17-Jun-2025 17:10:51 UTC] PHP Fatal error:  Uncaught Error: Class "GuzzleHttp\Cookie\CookieJar" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/guzzlehttp/guzzle/src/Cookie/SessionCookieJar.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/guzzlehttp/guzzle/src/Cookie/SessionCookieJar.php on line 8
+[18-Jun-2025 23:55:40 UTC] PHP Fatal error:  Uncaught Error: Class "GuzzleHttp\Cookie\CookieJar" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/guzzlehttp/guzzle/src/Cookie/FileCookieJar.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/guzzlehttp/guzzle/src/Cookie/FileCookieJar.php on line 10
+[20-Jun-2025 07:57:12 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Cookie\CookieJarInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/guzzlehttp/guzzle/src/Cookie/CookieJar.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/guzzlehttp/guzzle/src/Cookie/CookieJar.php on line 11
+[25-Jun-2025 19:01:05 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Cookie\CookieJarInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/guzzlehttp/guzzle/src/Cookie/CookieJar.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/guzzlehttp/guzzle/src/Cookie/CookieJar.php on line 11
+[25-Jun-2025 19:01:06 UTC] PHP Fatal error:  Uncaught Error: Class "GuzzleHttp\Cookie\CookieJar" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/guzzlehttp/guzzle/src/Cookie/FileCookieJar.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/guzzlehttp/guzzle/src/Cookie/FileCookieJar.php on line 10
+[25-Jun-2025 19:01:07 UTC] PHP Fatal error:  Uncaught Error: Class "GuzzleHttp\Cookie\CookieJar" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/guzzlehttp/guzzle/src/Cookie/SessionCookieJar.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/guzzlehttp/guzzle/src/Cookie/SessionCookieJar.php on line 8

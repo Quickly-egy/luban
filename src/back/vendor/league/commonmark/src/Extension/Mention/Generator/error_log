@@ -1,0 +1,16 @@
+[17-Jun-2025 15:33:08 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Extension\Mention\Generator\MentionGeneratorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Mention/Generator/StringTemplateLinkGenerator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Mention/Generator/StringTemplateLinkGenerator.php on line 19
+[23-Jun-2025 22:30:56 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Extension\Mention\Generator\MentionGeneratorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Mention/Generator/CallbackGenerator.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Mention/Generator/CallbackGenerator.php on line 20
+[25-Jun-2025 19:15:06 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Extension\Mention\Generator\MentionGeneratorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Mention/Generator/CallbackGenerator.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Mention/Generator/CallbackGenerator.php on line 20
+[25-Jun-2025 19:15:07 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Extension\Mention\Generator\MentionGeneratorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Mention/Generator/StringTemplateLinkGenerator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/Mention/Generator/StringTemplateLinkGenerator.php on line 19

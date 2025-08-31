@@ -1,0 +1,260 @@
+[12-Jun-2025 22:48:49 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoFileException.php on line 19
+[12-Jun-2025 22:50:37 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UploadException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UploadException.php on line 19
+[14-Jun-2025 17:23:58 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/AccessDeniedException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/AccessDeniedException.php on line 19
+[14-Jun-2025 17:24:58 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FormSizeFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FormSizeFileException.php on line 19
+[14-Jun-2025 17:26:00 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/CannotWriteFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/CannotWriteFileException.php on line 19
+[14-Jun-2025 17:27:01 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/ExtensionFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/ExtensionFileException.php on line 19
+[14-Jun-2025 17:30:14 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UnexpectedTypeException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UnexpectedTypeException.php on line 14
+[14-Jun-2025 17:31:18 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FileNotFoundException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FileNotFoundException.php on line 19
+[15-Jun-2025 00:48:26 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/PartialFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/PartialFileException.php on line 19
+[15-Jun-2025 00:49:16 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/IniSizeFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/IniSizeFileException.php on line 19
+[16-Jun-2025 15:17:10 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoTmpDirFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoTmpDirFileException.php on line 19
+[25-Jun-2025 19:39:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/AccessDeniedException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/AccessDeniedException.php on line 19
+[25-Jun-2025 19:39:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/CannotWriteFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/CannotWriteFileException.php on line 19
+[25-Jun-2025 19:39:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/ExtensionFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/ExtensionFileException.php on line 19
+[25-Jun-2025 19:39:52 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FileNotFoundException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FileNotFoundException.php on line 19
+[25-Jun-2025 19:39:53 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FormSizeFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FormSizeFileException.php on line 19
+[25-Jun-2025 19:39:53 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/IniSizeFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/IniSizeFileException.php on line 19
+[25-Jun-2025 19:39:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoFileException.php on line 19
+[25-Jun-2025 19:39:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoTmpDirFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoTmpDirFileException.php on line 19
+[25-Jun-2025 19:39:55 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/PartialFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/PartialFileException.php on line 19
+[25-Jun-2025 19:39:55 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UnexpectedTypeException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UnexpectedTypeException.php on line 14
+[25-Jun-2025 19:39:56 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UploadException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UploadException.php on line 19
+[26-Jun-2025 01:40:43 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UploadException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UploadException.php on line 19
+[26-Jun-2025 01:41:40 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoFileException.php on line 19
+[26-Jun-2025 01:43:20 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UnexpectedTypeException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UnexpectedTypeException.php on line 14
+[26-Jun-2025 01:44:22 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FileNotFoundException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FileNotFoundException.php on line 19
+[26-Jun-2025 01:45:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/ExtensionFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/ExtensionFileException.php on line 19
+[26-Jun-2025 01:46:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FormSizeFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FormSizeFileException.php on line 19
+[26-Jun-2025 01:47:30 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/CannotWriteFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/CannotWriteFileException.php on line 19
+[26-Jun-2025 01:48:33 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/AccessDeniedException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/AccessDeniedException.php on line 19
+[26-Jun-2025 01:49:37 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/PartialFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/PartialFileException.php on line 19
+[26-Jun-2025 01:50:42 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/IniSizeFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/IniSizeFileException.php on line 19
+[26-Jun-2025 01:51:44 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UploadException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UploadException.php on line 19
+[26-Jun-2025 01:52:48 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoTmpDirFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoTmpDirFileException.php on line 19
+[26-Jun-2025 01:55:48 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/ExtensionFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/ExtensionFileException.php on line 19
+[26-Jun-2025 02:00:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/IniSizeFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/IniSizeFileException.php on line 19
+[26-Jun-2025 02:05:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UploadException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UploadException.php on line 19
+[26-Jun-2025 02:06:07 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoFileException.php on line 19
+[26-Jun-2025 02:07:12 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FormSizeFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FormSizeFileException.php on line 19
+[26-Jun-2025 02:08:16 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/CannotWriteFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/CannotWriteFileException.php on line 19
+[26-Jun-2025 02:10:19 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FileNotFoundException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FileNotFoundException.php on line 19
+[26-Jun-2025 02:11:16 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UnexpectedTypeException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UnexpectedTypeException.php on line 14
+[26-Jun-2025 02:12:16 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/ExtensionFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/ExtensionFileException.php on line 19
+[26-Jun-2025 02:13:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/AccessDeniedException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/AccessDeniedException.php on line 19
+[26-Jun-2025 02:14:20 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/IniSizeFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/IniSizeFileException.php on line 19
+[26-Jun-2025 02:15:24 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/PartialFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/PartialFileException.php on line 19
+[26-Jun-2025 02:17:29 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoTmpDirFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoTmpDirFileException.php on line 19
+[26-Jun-2025 02:19:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/CannotWriteFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/CannotWriteFileException.php on line 19
+[26-Jun-2025 02:25:08 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/IniSizeFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/IniSizeFileException.php on line 19
+[29-Jun-2025 21:20:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UploadException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UploadException.php on line 19
+[29-Jun-2025 21:42:20 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoFileException.php on line 19
+[29-Jun-2025 21:46:34 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UploadException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UploadException.php on line 19
+[29-Jun-2025 22:20:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoFileException.php on line 19
+[29-Jun-2025 22:21:19 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UploadException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UploadException.php on line 19
+[29-Jun-2025 22:51:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UploadException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UploadException.php on line 19
+[29-Jun-2025 22:52:55 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoFileException.php on line 19
+[29-Jun-2025 23:20:22 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/ExtensionFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/ExtensionFileException.php on line 19
+[29-Jun-2025 23:21:26 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UnexpectedTypeException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/UnexpectedTypeException.php on line 14
+[29-Jun-2025 23:22:29 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/CannotWriteFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/CannotWriteFileException.php on line 19
+[29-Jun-2025 23:23:33 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FormSizeFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FormSizeFileException.php on line 19
+[29-Jun-2025 23:24:35 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/AccessDeniedException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/AccessDeniedException.php on line 19
+[29-Jun-2025 23:25:36 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FileNotFoundException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/FileNotFoundException.php on line 19
+[29-Jun-2025 23:26:41 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/PartialFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/PartialFileException.php on line 19
+[29-Jun-2025 23:28:48 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/IniSizeFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/IniSizeFileException.php on line 19
+[30-Jun-2025 01:14:53 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\File\Exception\FileException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoTmpDirFileException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/File/Exception/NoTmpDirFileException.php on line 19

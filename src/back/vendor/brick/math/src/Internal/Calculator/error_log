@@ -1,0 +1,24 @@
+[15-Jun-2025 00:35:09 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\Internal\Calculator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Internal/Calculator/NativeCalculator.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Internal/Calculator/NativeCalculator.php on line 16
+[15-Jun-2025 00:38:18 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\Internal\Calculator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Internal/Calculator/BcMathCalculator.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Internal/Calculator/BcMathCalculator.php on line 16
+[17-Jun-2025 21:48:18 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\Internal\Calculator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Internal/Calculator/GmpCalculator.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Internal/Calculator/GmpCalculator.php on line 16
+[25-Jun-2025 18:54:19 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\Internal\Calculator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Internal/Calculator/BcMathCalculator.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Internal/Calculator/BcMathCalculator.php on line 16
+[25-Jun-2025 18:54:20 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\Internal\Calculator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Internal/Calculator/GmpCalculator.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Internal/Calculator/GmpCalculator.php on line 16
+[25-Jun-2025 18:54:20 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\Internal\Calculator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Internal/Calculator/NativeCalculator.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/brick/math/src/Internal/Calculator/NativeCalculator.php on line 16

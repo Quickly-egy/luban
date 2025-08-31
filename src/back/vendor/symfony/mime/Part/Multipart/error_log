@@ -1,0 +1,40 @@
+[11-Jun-2025 08:29:52 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Part\AbstractMultipartPart" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/MixedPart.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/MixedPart.php on line 19
+[16-Jun-2025 16:23:46 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Part\AbstractMultipartPart" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/DigestPart.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/DigestPart.php on line 20
+[16-Jun-2025 21:46:42 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Part\AbstractMultipartPart" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/AlternativePart.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/AlternativePart.php on line 19
+[17-Jun-2025 12:58:07 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Part\AbstractMultipartPart" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/FormDataPart.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/FormDataPart.php on line 23
+[17-Jun-2025 13:01:13 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Part\AbstractMultipartPart" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/RelatedPart.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/RelatedPart.php on line 20
+[25-Jun-2025 19:43:02 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Part\AbstractMultipartPart" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/AlternativePart.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/AlternativePart.php on line 19
+[25-Jun-2025 19:43:02 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Part\AbstractMultipartPart" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/DigestPart.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/DigestPart.php on line 20
+[25-Jun-2025 19:43:03 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Part\AbstractMultipartPart" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/FormDataPart.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/FormDataPart.php on line 23
+[25-Jun-2025 19:43:04 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Part\AbstractMultipartPart" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/MixedPart.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/MixedPart.php on line 19
+[25-Jun-2025 19:43:04 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Part\AbstractMultipartPart" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/RelatedPart.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Part/Multipart/RelatedPart.php on line 20

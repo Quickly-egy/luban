@@ -1,0 +1,32 @@
+[25-Jun-2025 19:19:32 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\PHPStan\AbstractMacro" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/PHPStan/AbstractMacroBuiltin.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/PHPStan/AbstractMacroBuiltin.php on line 20
+[25-Jun-2025 19:19:33 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\PHPStan\AbstractMacro" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/PHPStan/AbstractMacroStatic.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/PHPStan/AbstractMacroStatic.php on line 20
+[25-Jun-2025 19:19:33 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\PHPStan\AbstractReflectionMacro" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/PHPStan/MacroStrongType.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/PHPStan/MacroStrongType.php on line 17
+[25-Jun-2025 19:19:34 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\PHPStan\AbstractReflectionMacro" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/PHPStan/MacroWeakType.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/PHPStan/MacroWeakType.php on line 17
+[02-Jul-2025 16:02:08 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\PHPStan\AbstractMacro" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/PHPStan/AbstractMacroBuiltin.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/PHPStan/AbstractMacroBuiltin.php on line 20
+[02-Jul-2025 16:03:10 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\PHPStan\AbstractMacro" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/PHPStan/AbstractMacroStatic.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/PHPStan/AbstractMacroStatic.php on line 20
+[02-Jul-2025 16:05:16 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\PHPStan\AbstractReflectionMacro" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/PHPStan/MacroStrongType.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/PHPStan/MacroStrongType.php on line 17
+[02-Jul-2025 16:06:21 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\PHPStan\AbstractReflectionMacro" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/PHPStan/MacroWeakType.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/PHPStan/MacroWeakType.php on line 17

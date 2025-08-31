@@ -1,0 +1,8 @@
+[24-Jun-2025 02:46:26 UTC] PHP Fatal error:  Uncaught Error: Class "League\CommonMark\Input\MarkdownInput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/FrontMatter/Input/MarkdownInputWithFrontMatter.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/FrontMatter/Input/MarkdownInputWithFrontMatter.php on line 19
+[25-Jun-2025 19:14:57 UTC] PHP Fatal error:  Uncaught Error: Class "League\CommonMark\Input\MarkdownInput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/FrontMatter/Input/MarkdownInputWithFrontMatter.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/FrontMatter/Input/MarkdownInputWithFrontMatter.php on line 19

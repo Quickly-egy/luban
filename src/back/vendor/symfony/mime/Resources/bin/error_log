@@ -1,0 +1,8 @@
+[16-Jun-2025 04:14:18 UTC] PHP Fatal error:  Uncaught Exception: This script must be run from the command line. in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Resources/bin/update_mime_types.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Resources/bin/update_mime_types.php on line 13
+[25-Jun-2025 19:43:06 UTC] PHP Fatal error:  Uncaught Exception: This script must be run from the command line. in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Resources/bin/update_mime_types.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Resources/bin/update_mime_types.php on line 13

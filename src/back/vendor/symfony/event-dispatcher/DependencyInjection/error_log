@@ -1,0 +1,32 @@
+[08-Jun-2025 16:10:06 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/DependencyInjection/RegisterListenersPass.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/DependencyInjection/RegisterListenersPass.php on line 26
+[09-Jun-2025 02:05:23 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/DependencyInjection/AddEventAliasesPass.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/DependencyInjection/AddEventAliasesPass.php on line 22
+[12-Jun-2025 22:10:28 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/DependencyInjection/RegisterListenersPass.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/DependencyInjection/RegisterListenersPass.php on line 26
+[12-Jun-2025 22:11:29 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/DependencyInjection/AddEventAliasesPass.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/DependencyInjection/AddEventAliasesPass.php on line 22
+[12-Jun-2025 22:20:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/DependencyInjection/RegisterListenersPass.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/DependencyInjection/RegisterListenersPass.php on line 26
+[12-Jun-2025 22:20:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/DependencyInjection/AddEventAliasesPass.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/DependencyInjection/AddEventAliasesPass.php on line 22
+[25-Jun-2025 19:39:19 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/DependencyInjection/AddEventAliasesPass.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/DependencyInjection/AddEventAliasesPass.php on line 22
+[25-Jun-2025 19:39:20 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/DependencyInjection/RegisterListenersPass.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher/DependencyInjection/RegisterListenersPass.php on line 26

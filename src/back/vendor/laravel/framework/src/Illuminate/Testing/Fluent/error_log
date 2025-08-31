@@ -1,0 +1,2 @@
+[25-Jun-2025 19:11:43 UTC] PHP Fatal error:  Trait "Illuminate\Testing\Fluent\Concerns\Has" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/Fluent/AssertableJson.php on line 13
+[02-Jul-2025 10:02:04 UTC] PHP Fatal error:  Trait "Illuminate\Testing\Fluent\Concerns\Has" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/Fluent/AssertableJson.php on line 13

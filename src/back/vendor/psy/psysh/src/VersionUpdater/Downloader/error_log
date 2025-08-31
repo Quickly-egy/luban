@@ -1,0 +1,16 @@
+[15-Jun-2025 00:36:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Psy\VersionUpdater\Downloader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/Downloader/FileDownloader.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/Downloader/FileDownloader.php on line 17
+[15-Jun-2025 00:39:18 UTC] PHP Fatal error:  Uncaught Error: Interface "Psy\VersionUpdater\Downloader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/Downloader/CurlDownloader.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/Downloader/CurlDownloader.php on line 19
+[25-Jun-2025 19:32:28 UTC] PHP Fatal error:  Uncaught Error: Interface "Psy\VersionUpdater\Downloader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/Downloader/CurlDownloader.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/Downloader/CurlDownloader.php on line 19
+[25-Jun-2025 19:32:29 UTC] PHP Fatal error:  Uncaught Error: Interface "Psy\VersionUpdater\Downloader" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/Downloader/FileDownloader.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/Downloader/FileDownloader.php on line 17

@@ -1,0 +1,144 @@
+[10-Jun-2025 03:25:13 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RouteNotFoundException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RouteNotFoundException.php on line 19
+[10-Jun-2025 03:27:08 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RuntimeException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RuntimeException.php on line 14
+[10-Jun-2025 03:31:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/InvalidParameterException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/InvalidParameterException.php on line 19
+[10-Jun-2025 03:32:23 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Exception\ResourceNotFoundException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/NoConfigurationException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/NoConfigurationException.php on line 19
+[10-Jun-2025 04:11:18 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/InvalidArgumentException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/InvalidArgumentException.php on line 14
+[10-Jun-2025 04:11:37 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/MissingMandatoryParametersException.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/MissingMandatoryParametersException.php on line 20
+[10-Jun-2025 04:11:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/ResourceNotFoundException.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/ResourceNotFoundException.php on line 21
+[10-Jun-2025 04:14:00 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/MethodNotAllowedException.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/MethodNotAllowedException.php on line 21
+[10-Jun-2025 04:18:55 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Exception\RuntimeException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RouteCircularReferenceException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RouteCircularReferenceException.php on line 14
+[25-Jun-2025 19:43:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/InvalidArgumentException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/InvalidArgumentException.php on line 14
+[25-Jun-2025 19:43:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/InvalidParameterException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/InvalidParameterException.php on line 19
+[25-Jun-2025 19:43:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/MethodNotAllowedException.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/MethodNotAllowedException.php on line 21
+[25-Jun-2025 19:44:00 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/MissingMandatoryParametersException.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/MissingMandatoryParametersException.php on line 20
+[25-Jun-2025 19:44:00 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Exception\ResourceNotFoundException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/NoConfigurationException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/NoConfigurationException.php on line 19
+[25-Jun-2025 19:44:01 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/ResourceNotFoundException.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/ResourceNotFoundException.php on line 21
+[25-Jun-2025 19:44:01 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Exception\RuntimeException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RouteCircularReferenceException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RouteCircularReferenceException.php on line 14
+[25-Jun-2025 19:44:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RouteNotFoundException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RouteNotFoundException.php on line 19
+[25-Jun-2025 19:44:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RuntimeException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RuntimeException.php on line 14
+[26-Jun-2025 12:04:11 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RuntimeException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RuntimeException.php on line 14
+[26-Jun-2025 12:05:03 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RouteNotFoundException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RouteNotFoundException.php on line 19
+[26-Jun-2025 12:07:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/InvalidParameterException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/InvalidParameterException.php on line 19
+[26-Jun-2025 12:09:19 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Exception\ResourceNotFoundException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/NoConfigurationException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/NoConfigurationException.php on line 19
+[26-Jun-2025 12:10:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/InvalidArgumentException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/InvalidArgumentException.php on line 14
+[26-Jun-2025 12:11:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/ResourceNotFoundException.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/ResourceNotFoundException.php on line 21
+[26-Jun-2025 12:12:31 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/MethodNotAllowedException.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/MethodNotAllowedException.php on line 21
+[26-Jun-2025 12:17:47 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/MissingMandatoryParametersException.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/MissingMandatoryParametersException.php on line 20
+[26-Jun-2025 12:18:52 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Exception\RuntimeException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RouteCircularReferenceException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RouteCircularReferenceException.php on line 14
+[26-Jun-2025 12:31:34 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RouteNotFoundException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RouteNotFoundException.php on line 19
+[26-Jun-2025 12:32:39 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RuntimeException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RuntimeException.php on line 14
+[26-Jun-2025 12:35:46 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/InvalidParameterException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/InvalidParameterException.php on line 19
+[26-Jun-2025 12:37:52 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Exception\ResourceNotFoundException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/NoConfigurationException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/NoConfigurationException.php on line 19
+[26-Jun-2025 12:39:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/ResourceNotFoundException.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/ResourceNotFoundException.php on line 21
+[26-Jun-2025 12:41:01 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/MethodNotAllowedException.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/MethodNotAllowedException.php on line 21
+[26-Jun-2025 12:43:06 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/InvalidArgumentException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/InvalidArgumentException.php on line 14
+[26-Jun-2025 12:45:09 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/MissingMandatoryParametersException.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/MissingMandatoryParametersException.php on line 20
+[26-Jun-2025 12:46:12 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Exception\RuntimeException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RouteCircularReferenceException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/routing/Exception/RouteCircularReferenceException.php on line 14

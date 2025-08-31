@@ -1,0 +1,20 @@
+[25-Jun-2025 19:22:17 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "Symfony\Component\Translation\Formatter\MessageFormatterInterface" does not exist in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/MessageFormatter/MessageFormatterMapper.php:19
+Stack trace:
+#0 /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/MessageFormatter/MessageFormatterMapper.php(19): ReflectionMethod->__construct()
+#1 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/MessageFormatter/MessageFormatterMapper.php on line 19
+[27-Jun-2025 13:52:57 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "Symfony\Component\Translation\Formatter\MessageFormatterInterface" does not exist in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/MessageFormatter/MessageFormatterMapper.php:19
+Stack trace:
+#0 /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/MessageFormatter/MessageFormatterMapper.php(19): ReflectionMethod->__construct()
+#1 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/MessageFormatter/MessageFormatterMapper.php on line 19
+[27-Jun-2025 14:04:42 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "Symfony\Component\Translation\Formatter\MessageFormatterInterface" does not exist in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/MessageFormatter/MessageFormatterMapper.php:19
+Stack trace:
+#0 /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/MessageFormatter/MessageFormatterMapper.php(19): ReflectionMethod->__construct()
+#1 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/MessageFormatter/MessageFormatterMapper.php on line 19
+[27-Jun-2025 14:12:43 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "Symfony\Component\Translation\Formatter\MessageFormatterInterface" does not exist in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/MessageFormatter/MessageFormatterMapper.php:19
+Stack trace:
+#0 /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/MessageFormatter/MessageFormatterMapper.php(19): ReflectionMethod->__construct()
+#1 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/MessageFormatter/MessageFormatterMapper.php on line 19

@@ -1,0 +1,8 @@
+[22-Jun-2025 23:17:24 UTC] PHP Fatal error:  Uncaught Error: Interface "Dotenv\Repository\RepositoryInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/vlucas/phpdotenv/src/Repository/AdapterRepository.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/vlucas/phpdotenv/src/Repository/AdapterRepository.php on line 11
+[25-Jun-2025 19:46:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Dotenv\Repository\RepositoryInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/vlucas/phpdotenv/src/Repository/AdapterRepository.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/vlucas/phpdotenv/src/Repository/AdapterRepository.php on line 11

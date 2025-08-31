@@ -1,0 +1,12 @@
+[09-Jun-2025 18:23:03 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Writer\TranslationWriterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Writer/TranslationWriter.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Writer/TranslationWriter.php on line 24
+[25-Jun-2025 19:45:43 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Writer\TranslationWriterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Writer/TranslationWriter.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Writer/TranslationWriter.php on line 24
+[21-Aug-2025 13:13:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Writer\TranslationWriterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Writer/TranslationWriter.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Writer/TranslationWriter.php on line 24

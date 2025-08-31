@@ -1,0 +1,24 @@
+[15-Jun-2025 06:56:49 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\VersionUpdater\GitHubChecker" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/IntervalChecker.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/IntervalChecker.php on line 14
+[15-Jun-2025 23:05:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Psy\VersionUpdater\Checker" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/GitHubChecker.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/GitHubChecker.php on line 16
+[17-Jun-2025 12:57:35 UTC] PHP Fatal error:  Uncaught Error: Interface "Psy\VersionUpdater\Checker" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/NoopChecker.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/NoopChecker.php on line 19
+[25-Jun-2025 19:32:26 UTC] PHP Fatal error:  Uncaught Error: Interface "Psy\VersionUpdater\Checker" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/GitHubChecker.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/GitHubChecker.php on line 16
+[25-Jun-2025 19:32:26 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\VersionUpdater\GitHubChecker" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/IntervalChecker.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/IntervalChecker.php on line 14
+[25-Jun-2025 19:32:27 UTC] PHP Fatal error:  Uncaught Error: Interface "Psy\VersionUpdater\Checker" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/NoopChecker.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/VersionUpdater/NoopChecker.php on line 19

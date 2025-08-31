@@ -1,0 +1,228 @@
+[07-Jun-2025 19:09:27 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php on line 22
+[07-Jun-2025 22:34:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php on line 22
+[08-Jun-2025 05:53:13 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypesInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypesInterface.php on line 17
+[08-Jun-2025 15:57:16 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Email" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DraftEmail.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DraftEmail.php on line 20
+[09-Jun-2025 20:25:52 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\RawMessage" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Message.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Message.php on line 22
+[10-Jun-2025 03:15:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Message" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Email.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Email.php on line 26
+[10-Jun-2025 05:33:24 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypesInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypes.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypes.php on line 37
+[18-Jun-2025 20:16:29 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php on line 22
+[18-Jun-2025 20:17:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php on line 22
+[18-Jun-2025 20:18:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypesInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypesInterface.php on line 17
+[18-Jun-2025 20:24:44 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Email" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DraftEmail.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DraftEmail.php on line 20
+[18-Jun-2025 20:29:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\RawMessage" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Message.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Message.php on line 22
+[18-Jun-2025 20:33:05 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Message" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Email.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Email.php on line 26
+[18-Jun-2025 20:34:09 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypesInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypes.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypes.php on line 37
+[18-Jun-2025 20:36:15 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Email" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DraftEmail.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DraftEmail.php on line 20
+[18-Jun-2025 20:54:12 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php on line 22
+[18-Jun-2025 20:55:13 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php on line 22
+[18-Jun-2025 20:56:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypesInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypesInterface.php on line 17
+[18-Jun-2025 21:00:21 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Email" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DraftEmail.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DraftEmail.php on line 20
+[18-Jun-2025 21:06:44 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\RawMessage" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Message.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Message.php on line 22
+[18-Jun-2025 21:07:48 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Message" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Email.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Email.php on line 26
+[18-Jun-2025 21:08:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypesInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypes.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypes.php on line 37
+[18-Jun-2025 21:23:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php on line 22
+[18-Jun-2025 21:24:07 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php on line 22
+[18-Jun-2025 21:29:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypesInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypesInterface.php on line 17
+[18-Jun-2025 21:34:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Message" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Email.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Email.php on line 26
+[18-Jun-2025 21:35:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypesInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypes.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypes.php on line 37
+[18-Jun-2025 21:39:20 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Email" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DraftEmail.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DraftEmail.php on line 20
+[18-Jun-2025 21:40:14 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\RawMessage" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Message.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Message.php on line 22
+[18-Jun-2025 21:58:15 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php on line 22
+[18-Jun-2025 22:02:07 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php on line 22
+[18-Jun-2025 22:03:12 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypesInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypesInterface.php on line 17
+[18-Jun-2025 22:05:20 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Email" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DraftEmail.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DraftEmail.php on line 20
+[18-Jun-2025 22:08:30 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\RawMessage" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Message.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Message.php on line 22
+[18-Jun-2025 22:09:35 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Message" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Email.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Email.php on line 26
+[18-Jun-2025 22:10:35 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypesInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypes.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypes.php on line 37
+[18-Jun-2025 22:45:49 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php on line 22
+[18-Jun-2025 22:46:52 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php on line 22
+[18-Jun-2025 22:47:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypesInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypesInterface.php on line 17
+[18-Jun-2025 22:50:05 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Email" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DraftEmail.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DraftEmail.php on line 20
+[18-Jun-2025 22:53:18 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\RawMessage" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Message.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Message.php on line 22
+[18-Jun-2025 23:04:14 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Message" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Email.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Email.php on line 26
+[18-Jun-2025 23:04:16 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypesInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypes.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypes.php on line 37
+[25-Jun-2025 19:42:34 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Email" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DraftEmail.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DraftEmail.php on line 20
+[25-Jun-2025 19:42:34 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Message" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Email.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Email.php on line 26
+[25-Jun-2025 19:42:35 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php on line 22
+[25-Jun-2025 19:42:36 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php on line 22
+[25-Jun-2025 19:42:37 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\RawMessage" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Message.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Message.php on line 22
+[25-Jun-2025 19:42:37 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypesInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypes.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypes.php on line 37
+[25-Jun-2025 19:42:38 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypesInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypesInterface.php on line 17
+[20-Aug-2025 06:57:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypesInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypes.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypes.php on line 37
+[20-Aug-2025 06:57:52 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php on line 22
+[20-Aug-2025 07:16:13 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php on line 22
+[20-Aug-2025 14:54:20 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\RawMessage" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Message.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Message.php on line 22
+[20-Aug-2025 15:53:44 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Message" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Email.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/Email.php on line 26
+[20-Aug-2025 17:04:33 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypesInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/MimeTypesInterface.php on line 17
+[20-Aug-2025 17:42:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Email" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DraftEmail.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DraftEmail.php on line 20

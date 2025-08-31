@@ -1,0 +1,10 @@
+[18-Jun-2025 14:44:02 UTC] PHP Fatal error:  Uncaught Error: Class "Nette\InvalidStateException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nette/schema/src/Schema/ValidationException.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nette/schema/src/Schema/ValidationException.php on line 18
+[21-Jun-2025 08:21:49 UTC] PHP Fatal error:  Trait "Nette\StaticClass" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nette/schema/src/Schema/Helpers.php on line 19
+[25-Jun-2025 19:22:31 UTC] PHP Fatal error:  Trait "Nette\StaticClass" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nette/schema/src/Schema/Helpers.php on line 19
+[25-Jun-2025 19:22:32 UTC] PHP Fatal error:  Uncaught Error: Class "Nette\InvalidStateException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nette/schema/src/Schema/ValidationException.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nette/schema/src/Schema/ValidationException.php on line 18

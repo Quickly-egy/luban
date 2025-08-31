@@ -1,0 +1,60 @@
+[08-Jun-2025 13:38:02 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\Common\Lexer\AbstractLexer" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailLexer.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailLexer.php on line 9
+[08-Jun-2025 14:48:51 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Parser" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/MessageIDParser.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/MessageIDParser.php on line 13
+[08-Jun-2025 17:23:32 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Parser" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailParser.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailParser.php on line 13
+[22-Jun-2025 01:52:45 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\Common\Lexer\AbstractLexer" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailLexer.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailLexer.php on line 9
+[22-Jun-2025 01:52:50 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Parser" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/MessageIDParser.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/MessageIDParser.php on line 13
+[22-Jun-2025 01:53:08 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Parser" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailParser.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailParser.php on line 13
+[22-Jun-2025 02:01:20 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\Common\Lexer\AbstractLexer" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailLexer.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailLexer.php on line 9
+[22-Jun-2025 02:01:47 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Parser" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/MessageIDParser.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/MessageIDParser.php on line 13
+[22-Jun-2025 02:02:50 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Parser" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailParser.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailParser.php on line 13
+[22-Jun-2025 02:11:06 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\Common\Lexer\AbstractLexer" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailLexer.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailLexer.php on line 9
+[22-Jun-2025 02:11:33 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Parser" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/MessageIDParser.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/MessageIDParser.php on line 13
+[22-Jun-2025 02:12:35 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Parser" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailParser.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailParser.php on line 13
+[25-Jun-2025 18:55:12 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\Common\Lexer\AbstractLexer" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailLexer.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailLexer.php on line 9
+[25-Jun-2025 18:55:13 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Parser" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailParser.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/EmailParser.php on line 13
+[25-Jun-2025 18:55:14 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Parser" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/MessageIDParser.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/MessageIDParser.php on line 13

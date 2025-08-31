@@ -1,0 +1,16 @@
+[18-Jun-2025 08:11:23 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\SerializableClosure\Contracts\Serializable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Serializers/Native.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Serializers/Native.php on line 17
+[22-Jun-2025 06:18:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\SerializableClosure\Contracts\Serializable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Serializers/Signed.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Serializers/Signed.php on line 9
+[25-Jun-2025 19:13:09 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\SerializableClosure\Contracts\Serializable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Serializers/Native.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Serializers/Native.php on line 17
+[25-Jun-2025 19:13:09 UTC] PHP Fatal error:  Uncaught Error: Interface "Laravel\SerializableClosure\Contracts\Serializable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Serializers/Signed.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/serializable-closure/src/Serializers/Signed.php on line 9

@@ -1,0 +1,2 @@
+[25-Jun-2025 19:03:50 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Conditionable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php on line 53
+[27-Jun-2025 18:38:59 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Conditionable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php on line 53

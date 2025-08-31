@@ -1,0 +1,16 @@
+[13-Jun-2025 17:48:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Auth\Access\AuthorizationException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/Exceptions/MissingAbilityException.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/Exceptions/MissingAbilityException.php on line 8
+[14-Jun-2025 13:08:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Auth\Access\AuthorizationException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/Exceptions/MissingScopeException.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/Exceptions/MissingScopeException.php on line 12
+[25-Jun-2025 19:13:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Auth\Access\AuthorizationException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/Exceptions/MissingAbilityException.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/Exceptions/MissingAbilityException.php on line 8
+[25-Jun-2025 19:13:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Auth\Access\AuthorizationException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/Exceptions/MissingScopeException.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/sanctum/src/Exceptions/MissingScopeException.php on line 12

@@ -1,0 +1,312 @@
+[10-Jun-2025 01:28:31 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php on line 21
+[10-Jun-2025 01:29:03 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/QuestionHelper.php:35
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/QuestionHelper.php on line 35
+[10-Jun-2025 01:32:53 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\TableCell" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/TableSeparator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/TableSeparator.php on line 19
+[10-Jun-2025 01:36:49 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\QuestionHelper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/SymfonyQuestionHelper.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/SymfonyQuestionHelper.php on line 26
+[10-Jun-2025 01:40:00 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/InputAwareHelper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/InputAwareHelper.php on line 22
+[10-Jun-2025 01:41:02 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php on line 28
+[10-Jun-2025 01:46:02 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/FormatterHelper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/FormatterHelper.php on line 21
+[10-Jun-2025 01:49:39 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/ProcessHelper.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/ProcessHelper.php on line 26
+[11-Jun-2025 02:42:19 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Helper\HelperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/Helper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/Helper.php on line 22
+[25-Jun-2025 07:24:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/QuestionHelper.php:35
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/QuestionHelper.php on line 35
+[25-Jun-2025 07:25:52 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php on line 21
+[25-Jun-2025 07:26:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\TableCell" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/TableSeparator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/TableSeparator.php on line 19
+[25-Jun-2025 07:27:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\QuestionHelper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/SymfonyQuestionHelper.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/SymfonyQuestionHelper.php on line 26
+[25-Jun-2025 07:29:05 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php on line 28
+[25-Jun-2025 07:30:09 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/InputAwareHelper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/InputAwareHelper.php on line 22
+[25-Jun-2025 07:32:20 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/FormatterHelper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/FormatterHelper.php on line 21
+[25-Jun-2025 07:33:26 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/ProcessHelper.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/ProcessHelper.php on line 26
+[25-Jun-2025 07:36:34 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Helper\HelperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/Helper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/Helper.php on line 22
+[25-Jun-2025 07:49:52 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/QuestionHelper.php:35
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/QuestionHelper.php on line 35
+[25-Jun-2025 07:50:48 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php on line 21
+[25-Jun-2025 07:56:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\TableCell" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/TableSeparator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/TableSeparator.php on line 19
+[25-Jun-2025 07:57:56 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\QuestionHelper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/SymfonyQuestionHelper.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/SymfonyQuestionHelper.php on line 26
+[25-Jun-2025 07:58:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/InputAwareHelper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/InputAwareHelper.php on line 22
+[25-Jun-2025 08:00:01 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php on line 28
+[25-Jun-2025 08:01:02 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/FormatterHelper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/FormatterHelper.php on line 21
+[25-Jun-2025 08:02:08 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php on line 21
+[25-Jun-2025 08:05:13 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/ProcessHelper.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/ProcessHelper.php on line 26
+[25-Jun-2025 08:12:12 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Helper\HelperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/Helper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/Helper.php on line 22
+[25-Jun-2025 08:25:06 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/QuestionHelper.php:35
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/QuestionHelper.php on line 35
+[25-Jun-2025 08:26:10 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php on line 21
+[25-Jun-2025 08:27:13 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\TableCell" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/TableSeparator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/TableSeparator.php on line 19
+[25-Jun-2025 08:29:21 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\QuestionHelper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/SymfonyQuestionHelper.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/SymfonyQuestionHelper.php on line 26
+[25-Jun-2025 08:30:26 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/InputAwareHelper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/InputAwareHelper.php on line 22
+[25-Jun-2025 08:31:26 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php on line 28
+[25-Jun-2025 08:32:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/FormatterHelper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/FormatterHelper.php on line 21
+[25-Jun-2025 08:33:29 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/ProcessHelper.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/ProcessHelper.php on line 26
+[25-Jun-2025 08:35:34 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Helper\HelperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/Helper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/Helper.php on line 22
+[25-Jun-2025 08:40:52 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php on line 28
+[25-Jun-2025 08:51:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/QuestionHelper.php:35
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/QuestionHelper.php on line 35
+[25-Jun-2025 08:52:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php on line 21
+[25-Jun-2025 08:53:55 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\TableCell" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/TableSeparator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/TableSeparator.php on line 19
+[25-Jun-2025 08:55:00 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\QuestionHelper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/SymfonyQuestionHelper.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/SymfonyQuestionHelper.php on line 26
+[25-Jun-2025 08:56:02 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/InputAwareHelper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/InputAwareHelper.php on line 22
+[25-Jun-2025 08:57:03 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php on line 28
+[25-Jun-2025 08:58:05 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/FormatterHelper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/FormatterHelper.php on line 21
+[25-Jun-2025 08:59:08 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/ProcessHelper.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/ProcessHelper.php on line 26
+[25-Jun-2025 09:01:17 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Helper\HelperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/Helper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/Helper.php on line 22
+[25-Jun-2025 09:04:18 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\TableCell" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/TableSeparator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/TableSeparator.php on line 19
+[25-Jun-2025 09:08:02 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php on line 28
+[25-Jun-2025 09:15:21 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/QuestionHelper.php:35
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/QuestionHelper.php on line 35
+[25-Jun-2025 09:16:23 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php on line 21
+[25-Jun-2025 09:18:23 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\TableCell" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/TableSeparator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/TableSeparator.php on line 19
+[25-Jun-2025 09:19:26 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\QuestionHelper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/SymfonyQuestionHelper.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/SymfonyQuestionHelper.php on line 26
+[25-Jun-2025 09:20:30 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php on line 28
+[25-Jun-2025 09:21:35 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/InputAwareHelper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/InputAwareHelper.php on line 22
+[25-Jun-2025 09:22:35 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/FormatterHelper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/FormatterHelper.php on line 21
+[25-Jun-2025 09:23:40 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/ProcessHelper.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/ProcessHelper.php on line 26
+[25-Jun-2025 09:25:47 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Helper\HelperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/Helper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/Helper.php on line 22
+[25-Jun-2025 09:26:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php on line 21
+[25-Jun-2025 09:34:22 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Helper\HelperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/Helper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/Helper.php on line 22
+[25-Jun-2025 09:37:46 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/QuestionHelper.php:35
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/QuestionHelper.php on line 35
+[25-Jun-2025 09:38:52 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php on line 21
+[25-Jun-2025 09:41:48 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\TableCell" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/TableSeparator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/TableSeparator.php on line 19
+[25-Jun-2025 09:42:49 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\QuestionHelper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/SymfonyQuestionHelper.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/SymfonyQuestionHelper.php on line 26
+[25-Jun-2025 09:43:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/InputAwareHelper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/InputAwareHelper.php on line 22
+[25-Jun-2025 09:44:53 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php on line 28
+[25-Jun-2025 09:45:53 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/FormatterHelper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/FormatterHelper.php on line 21
+[25-Jun-2025 09:46:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/ProcessHelper.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/ProcessHelper.php on line 26
+[25-Jun-2025 09:47:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Helper\HelperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/Helper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/Helper.php on line 22
+[25-Jun-2025 19:37:52 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DebugFormatterHelper.php on line 21
+[25-Jun-2025 19:37:53 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/DescriptorHelper.php on line 28
+[25-Jun-2025 19:37:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/FormatterHelper.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/FormatterHelper.php on line 21
+[25-Jun-2025 19:37:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Helper\HelperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/Helper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/Helper.php on line 22
+[25-Jun-2025 19:37:55 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/InputAwareHelper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/InputAwareHelper.php on line 22
+[25-Jun-2025 19:37:56 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/ProcessHelper.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/ProcessHelper.php on line 26
+[25-Jun-2025 19:37:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\Helper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/QuestionHelper.php:35
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/QuestionHelper.php on line 35
+[25-Jun-2025 19:37:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\QuestionHelper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/SymfonyQuestionHelper.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/SymfonyQuestionHelper.php on line 26
+[25-Jun-2025 19:37:58 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Helper\TableCell" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/TableSeparator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Helper/TableSeparator.php on line 19

@@ -1,0 +1,28 @@
+[10-Jun-2025 06:12:04 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Request" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Debug/CliRequest.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Debug/CliRequest.php on line 21
+[25-Jun-2025 19:37:33 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Request" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Debug/CliRequest.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Debug/CliRequest.php on line 21
+[26-Jun-2025 03:41:04 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Request" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Debug/CliRequest.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Debug/CliRequest.php on line 21
+[26-Jun-2025 03:45:00 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Request" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Debug/CliRequest.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Debug/CliRequest.php on line 21
+[26-Jun-2025 04:43:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Request" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Debug/CliRequest.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Debug/CliRequest.php on line 21
+[26-Jun-2025 05:30:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Request" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Debug/CliRequest.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Debug/CliRequest.php on line 21
+[26-Jun-2025 05:54:35 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Request" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Debug/CliRequest.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Debug/CliRequest.php on line 21

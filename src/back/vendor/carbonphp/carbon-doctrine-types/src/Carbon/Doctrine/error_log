@@ -1,0 +1,80 @@
+[16-Jun-2025 15:25:35 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\DBAL\Types\VarDateTimeType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeType.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeType.php on line 12
+[16-Jun-2025 15:26:11 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\DBAL\Types\VarDateTimeImmutableType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeImmutableType.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeImmutableType.php on line 12
+[16-Jun-2025 15:28:17 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\Doctrine\DateTimeType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonType.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonType.php on line 7
+[16-Jun-2025 15:29:14 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\Doctrine\DateTimeImmutableType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonImmutableType.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonImmutableType.php on line 7
+[22-Jun-2025 22:18:04 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\DBAL\Types\VarDateTimeType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeType.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeType.php on line 12
+[22-Jun-2025 22:18:13 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\DBAL\Types\VarDateTimeImmutableType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeImmutableType.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeImmutableType.php on line 12
+[22-Jun-2025 22:18:42 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\Doctrine\DateTimeType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonType.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonType.php on line 7
+[22-Jun-2025 22:19:48 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\Doctrine\DateTimeImmutableType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonImmutableType.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonImmutableType.php on line 7
+[22-Jun-2025 22:28:43 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\DBAL\Types\VarDateTimeType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeType.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeType.php on line 12
+[22-Jun-2025 22:29:49 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\DBAL\Types\VarDateTimeImmutableType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeImmutableType.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeImmutableType.php on line 12
+[22-Jun-2025 22:30:50 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\Doctrine\DateTimeType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonType.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonType.php on line 7
+[22-Jun-2025 22:31:55 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\Doctrine\DateTimeImmutableType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonImmutableType.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonImmutableType.php on line 7
+[25-Jun-2025 18:54:23 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\Doctrine\DateTimeImmutableType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonImmutableType.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonImmutableType.php on line 7
+[25-Jun-2025 18:54:24 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\Doctrine\DateTimeType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonType.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonType.php on line 7
+[25-Jun-2025 18:54:25 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\DBAL\Types\VarDateTimeImmutableType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeImmutableType.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeImmutableType.php on line 12
+[25-Jun-2025 18:54:25 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\DBAL\Types\VarDateTimeType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeType.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeType.php on line 12
+[29-Jun-2025 01:25:43 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\DBAL\Types\VarDateTimeType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeType.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeType.php on line 12
+[29-Jun-2025 01:26:42 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\DBAL\Types\VarDateTimeImmutableType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeImmutableType.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/DateTimeImmutableType.php on line 12
+[29-Jun-2025 01:31:18 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\Doctrine\DateTimeType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonType.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonType.php on line 7
+[29-Jun-2025 01:32:22 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\Doctrine\DateTimeImmutableType" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonImmutableType.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/carbonphp/carbon-doctrine-types/src/Carbon/Doctrine/CarbonImmutableType.php on line 7

@@ -1,0 +1,16 @@
+[21-Jun-2025 15:27:35 UTC] PHP Fatal error:  Uncaught Error: Class "GrahamCampbell\ResultType\Result" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/graham-campbell/result-type/src/Error.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/graham-campbell/result-type/src/Error.php on line 25
+[21-Jun-2025 23:59:08 UTC] PHP Fatal error:  Uncaught Error: Class "GrahamCampbell\ResultType\Result" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/graham-campbell/result-type/src/Success.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/graham-campbell/result-type/src/Success.php on line 25
+[25-Jun-2025 19:00:55 UTC] PHP Fatal error:  Uncaught Error: Class "GrahamCampbell\ResultType\Result" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/graham-campbell/result-type/src/Error.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/graham-campbell/result-type/src/Error.php on line 25
+[25-Jun-2025 19:00:56 UTC] PHP Fatal error:  Uncaught Error: Class "GrahamCampbell\ResultType\Result" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/graham-campbell/result-type/src/Success.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/graham-campbell/result-type/src/Success.php on line 25

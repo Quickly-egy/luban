@@ -1,0 +1,49 @@
+[17-Jun-2025 15:37:31 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\CarbonPeriod" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/CarbonPeriodImmutable.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/CarbonPeriodImmutable.php on line 14
+[18-Jun-2025 03:28:38 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\Translator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/TranslatorImmutable.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/TranslatorImmutable.php on line 18
+[19-Jun-2025 01:36:34 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\Factory" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/FactoryImmutable.php:242
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/FactoryImmutable.php on line 242
+[19-Jun-2025 22:03:01 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "Symfony\Component\Translation\Translator" does not exist in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/Translator.php:18
+Stack trace:
+#0 /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/Translator.php(18): ReflectionMethod->__construct()
+#1 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/Translator.php on line 18
+[19-Jun-2025 22:40:03 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Translator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/AbstractTranslator.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/AbstractTranslator.php on line 22
+[21-Jun-2025 08:24:23 UTC] PHP Fatal error:  Trait "Carbon\Traits\IntervalRounding" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/CarbonPeriod.php on line 176
+[21-Jun-2025 13:12:40 UTC] PHP Fatal error:  Trait "Carbon\Traits\IntervalRounding" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/CarbonInterval.php on line 189
+[21-Jun-2025 13:12:41 UTC] PHP Fatal error:  Trait "Carbon\Traits\Date" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/CarbonImmutable.php on line 510
+[25-Jun-2025 19:19:37 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Translator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/AbstractTranslator.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/AbstractTranslator.php on line 22
+[25-Jun-2025 19:19:37 UTC] PHP Fatal error:  Trait "Carbon\Traits\Date" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/Carbon.php on line 510
+[25-Jun-2025 19:19:38 UTC] PHP Fatal error:  Trait "Carbon\Traits\Date" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/CarbonImmutable.php on line 510
+[25-Jun-2025 19:19:39 UTC] PHP Fatal error:  Trait "Carbon\Traits\IntervalRounding" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/CarbonInterval.php on line 189
+[25-Jun-2025 19:19:39 UTC] PHP Fatal error:  Trait "Carbon\Traits\IntervalRounding" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/CarbonPeriod.php on line 176
+[25-Jun-2025 19:19:40 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\CarbonPeriod" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/CarbonPeriodImmutable.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/CarbonPeriodImmutable.php on line 14
+[25-Jun-2025 19:19:41 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\Factory" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/FactoryImmutable.php:242
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/FactoryImmutable.php on line 242
+[25-Jun-2025 19:19:42 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "Symfony\Component\Translation\Translator" does not exist in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/Translator.php:18
+Stack trace:
+#0 /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/Translator.php(18): ReflectionMethod->__construct()
+#1 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/Translator.php on line 18
+[25-Jun-2025 19:19:42 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\Translator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/TranslatorImmutable.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/src/Carbon/TranslatorImmutable.php on line 18

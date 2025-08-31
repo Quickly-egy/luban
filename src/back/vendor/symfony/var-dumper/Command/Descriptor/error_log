@@ -1,0 +1,44 @@
+[18-Jun-2025 19:58:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Command\Descriptor\DumpDescriptorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/CliDescriptor.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/CliDescriptor.php on line 27
+[18-Jun-2025 19:59:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Command\Descriptor\DumpDescriptorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/HtmlDescriptor.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/HtmlDescriptor.php on line 25
+[23-Jun-2025 03:59:35 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Command\Descriptor\DumpDescriptorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/HtmlDescriptor.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/HtmlDescriptor.php on line 25
+[23-Jun-2025 04:00:04 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Command\Descriptor\DumpDescriptorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/CliDescriptor.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/CliDescriptor.php on line 27
+[23-Jun-2025 04:53:31 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Command\Descriptor\DumpDescriptorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/CliDescriptor.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/CliDescriptor.php on line 27
+[23-Jun-2025 04:54:09 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Command\Descriptor\DumpDescriptorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/HtmlDescriptor.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/HtmlDescriptor.php on line 25
+[25-Jun-2025 19:46:19 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Command\Descriptor\DumpDescriptorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/CliDescriptor.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/CliDescriptor.php on line 27
+[25-Jun-2025 19:46:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Command\Descriptor\DumpDescriptorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/HtmlDescriptor.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/HtmlDescriptor.php on line 25
+[30-Jun-2025 01:38:16 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Command\Descriptor\DumpDescriptorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/HtmlDescriptor.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/HtmlDescriptor.php on line 25
+[30-Jun-2025 01:40:15 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Command\Descriptor\DumpDescriptorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/CliDescriptor.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/CliDescriptor.php on line 27
+[30-Jun-2025 01:51:37 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Command\Descriptor\DumpDescriptorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/CliDescriptor.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Command/Descriptor/CliDescriptor.php on line 27

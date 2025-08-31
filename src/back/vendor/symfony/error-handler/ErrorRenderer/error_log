@@ -1,0 +1,40 @@
+[07-Jun-2025 08:30:41 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\ErrorHandler\ErrorRenderer\ErrorRendererInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/CliErrorRenderer.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/CliErrorRenderer.php on line 24
+[07-Jun-2025 08:30:42 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\ErrorHandler\ErrorRenderer\ErrorRendererInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/HtmlErrorRenderer.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/HtmlErrorRenderer.php on line 25
+[07-Jun-2025 08:36:07 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\ErrorHandler\ErrorRenderer\ErrorRendererInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/HtmlErrorRenderer.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/HtmlErrorRenderer.php on line 25
+[07-Jun-2025 08:36:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\ErrorHandler\ErrorRenderer\ErrorRendererInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/CliErrorRenderer.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/CliErrorRenderer.php on line 24
+[07-Jun-2025 08:44:49 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\ErrorHandler\ErrorRenderer\ErrorRendererInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/HtmlErrorRenderer.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/HtmlErrorRenderer.php on line 25
+[07-Jun-2025 08:45:49 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\ErrorHandler\ErrorRenderer\ErrorRendererInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/CliErrorRenderer.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/CliErrorRenderer.php on line 24
+[07-Jun-2025 10:14:18 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\ErrorHandler\ErrorRenderer\ErrorRendererInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/SerializerErrorRenderer.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/SerializerErrorRenderer.php on line 25
+[25-Jun-2025 19:38:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\ErrorHandler\ErrorRenderer\ErrorRendererInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/CliErrorRenderer.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/CliErrorRenderer.php on line 24
+[25-Jun-2025 19:38:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\ErrorHandler\ErrorRenderer\ErrorRendererInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/HtmlErrorRenderer.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/HtmlErrorRenderer.php on line 25
+[25-Jun-2025 19:38:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\ErrorHandler\ErrorRenderer\ErrorRendererInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/SerializerErrorRenderer.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/error-handler/ErrorRenderer/SerializerErrorRenderer.php on line 25

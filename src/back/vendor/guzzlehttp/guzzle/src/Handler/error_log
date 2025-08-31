@@ -1,0 +1,8 @@
+[19-Jun-2025 10:37:11 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Handler\CurlFactoryInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/guzzlehttp/guzzle/src/Handler/CurlFactory.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/guzzlehttp/guzzle/src/Handler/CurlFactory.php on line 21
+[25-Jun-2025 19:01:13 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Handler\CurlFactoryInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/guzzlehttp/guzzle/src/Handler/CurlFactory.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/guzzlehttp/guzzle/src/Handler/CurlFactory.php on line 21

@@ -1,0 +1,8 @@
+[09-Jun-2025 18:22:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Input\ArgvInput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Completion/CompletionInput.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Completion/CompletionInput.php on line 27
+[25-Jun-2025 19:37:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Input\ArgvInput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Completion/CompletionInput.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Completion/CompletionInput.php on line 27

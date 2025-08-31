@@ -1,0 +1,8 @@
+[20-Jun-2025 04:58:34 UTC] PHP Fatal error:  Uncaught Error: Interface "Dotenv\Loader\LoaderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/vlucas/phpdotenv/src/Loader/Loader.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/vlucas/phpdotenv/src/Loader/Loader.php on line 11
+[25-Jun-2025 19:46:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Dotenv\Loader\LoaderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/vlucas/phpdotenv/src/Loader/Loader.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/vlucas/phpdotenv/src/Loader/Loader.php on line 11

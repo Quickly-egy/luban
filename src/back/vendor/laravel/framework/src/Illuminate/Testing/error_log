@@ -1,0 +1,44 @@
+[13-Jun-2025 06:52:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Collection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/LoggedExceptionCollection.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/LoggedExceptionCollection.php on line 7
+[13-Jun-2025 06:57:21 UTC] PHP Fatal error:  Uncaught Error: Interface "ParaTest\Runners\PHPUnit\RunnerInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/ParallelRunner.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/ParallelRunner.php on line 15
+[13-Jun-2025 07:01:22 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\ConsoleOutput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/ParallelConsoleOutput.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/ParallelConsoleOutput.php on line 8
+[13-Jun-2025 07:07:38 UTC] PHP Fatal error:  Trait "Illuminate\Testing\Concerns\AssertsStatusCodes" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/TestResponse.php on line 33
+[13-Jun-2025 07:14:19 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\Assert" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/Assert.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/Assert.php on line 17
+[13-Jun-2025 22:56:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/ParallelTestingServiceProvider.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/ParallelTestingServiceProvider.php on line 9
+[14-Jun-2025 21:44:04 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/TestView.php on line 14
+[25-Jun-2025 19:11:33 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\Assert" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/Assert.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/Assert.php on line 17
+[25-Jun-2025 19:11:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Collection" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/LoggedExceptionCollection.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/LoggedExceptionCollection.php on line 7
+[25-Jun-2025 19:11:36 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\ConsoleOutput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/ParallelConsoleOutput.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/ParallelConsoleOutput.php on line 8
+[25-Jun-2025 19:11:37 UTC] PHP Fatal error:  Uncaught Error: Interface "ParaTest\Runners\PHPUnit\RunnerInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/ParallelRunner.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/ParallelRunner.php on line 15
+[25-Jun-2025 19:11:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/ParallelTestingServiceProvider.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/ParallelTestingServiceProvider.php on line 9
+[25-Jun-2025 19:11:38 UTC] PHP Fatal error:  Trait "Illuminate\Testing\Concerns\AssertsStatusCodes" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/TestResponse.php on line 33
+[25-Jun-2025 19:11:39 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Testing/TestView.php on line 14

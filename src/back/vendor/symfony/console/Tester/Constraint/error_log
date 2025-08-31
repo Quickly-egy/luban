@@ -1,0 +1,16 @@
+[12-Jun-2025 20:17:55 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\Constraint\Constraint" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Tester/Constraint/CommandIsSuccessful.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Tester/Constraint/CommandIsSuccessful.php on line 17
+[25-Jun-2025 19:38:19 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\Constraint\Constraint" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Tester/Constraint/CommandIsSuccessful.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Tester/Constraint/CommandIsSuccessful.php on line 17
+[01-Jul-2025 17:52:29 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\Constraint\Constraint" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Tester/Constraint/CommandIsSuccessful.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Tester/Constraint/CommandIsSuccessful.php on line 17
+[01-Jul-2025 18:07:48 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\Constraint\Constraint" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Tester/Constraint/CommandIsSuccessful.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Tester/Constraint/CommandIsSuccessful.php on line 17

@@ -1,0 +1,28 @@
+[22-Jun-2025 09:32:53 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeVisitorAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand/TimeitVisitor.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand/TimeitVisitor.php on line 32
+[23-Jun-2025 02:24:42 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeVisitorAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand/TimeitVisitor.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand/TimeitVisitor.php on line 32
+[23-Jun-2025 02:32:56 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeVisitorAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand/TimeitVisitor.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand/TimeitVisitor.php on line 32
+[25-Jun-2025 19:31:28 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeVisitorAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand/TimeitVisitor.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand/TimeitVisitor.php on line 32
+[30-Jun-2025 03:42:24 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeVisitorAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand/TimeitVisitor.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand/TimeitVisitor.php on line 32
+[30-Jun-2025 03:52:54 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeVisitorAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand/TimeitVisitor.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand/TimeitVisitor.php on line 32
+[23-Aug-2025 14:49:11 UTC] PHP Fatal error:  Uncaught Error: Class "PhpParser\NodeVisitorAbstract" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand/TimeitVisitor.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand/TimeitVisitor.php on line 32

@@ -1,0 +1,1208 @@
+[07-Jun-2025 05:48:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_statistics_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_statistics_table.php on line 7
+[07-Jun-2025 05:48:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_hero_section_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_hero_section_table.php on line 7
+[07-Jun-2025 05:48:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_history_features_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_history_features_table.php on line 7
+[07-Jun-2025 05:49:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_features_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_features_table.php on line 7
+[07-Jun-2025 05:50:41 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_090022_add_two_factor_fields_to_clients_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_090022_add_two_factor_fields_to_clients_table.php on line 7
+[07-Jun-2025 05:51:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_082711_add_deleted_at_to_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_082711_add_deleted_at_to_admins_table.php on line 7
+[07-Jun-2025 05:52:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_102431_add_fields_to_admins_table.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_102431_add_fields_to_admins_table.php on line 9
+[07-Jun-2025 05:54:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_222557_create_news_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_222557_create_news_categories_table.php on line 7
+[07-Jun-2025 05:55:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_100000_create_password_resets_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_100000_create_password_resets_table.php on line 7
+[07-Jun-2025 05:56:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_125104_create_home_sliders_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_125104_create_home_sliders_table.php on line 7
+[07-Jun-2025 05:57:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_235005_create_order_items_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_235005_create_order_items_table.php on line 7
+[07-Jun-2025 05:59:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095015_create_permission_role_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095015_create_permission_role_table.php on line 7
+[07-Jun-2025 05:59:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001030_create_coupon_usages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001030_create_coupon_usages_table.php on line 7
+[07-Jun-2025 05:59:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001010_create_discount_usages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001010_create_discount_usages_table.php on line 7
+[07-Jun-2025 06:00:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_08_19_000000_create_failed_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_08_19_000000_create_failed_jobs_table.php on line 7
+[07-Jun-2025 06:01:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_130317_create_testimonials_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_130317_create_testimonials_table.php on line 7
+[07-Jun-2025 06:02:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_105143_create_admin_activities_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_105143_create_admin_activities_table.php on line 7
+[07-Jun-2025 06:03:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_132936_add_soft_deletes_to_roles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_132936_add_soft_deletes_to_roles_table.php on line 7
+[07-Jun-2025 06:04:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133217_add_fields_to_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133217_add_fields_to_admins_table.php on line 7
+[07-Jun-2025 06:05:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[07-Jun-2025 06:06:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_103543_create_login_logs_table.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_103543_create_login_logs_table.php on line 9
+[07-Jun-2025 06:07:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221819_create_product_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221819_create_product_categories_table.php on line 7
+[07-Jun-2025 06:08:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221008_create_warehouses_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221008_create_warehouses_table.php on line 7
+[07-Jun-2025 06:09:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php on line 7
+[07-Jun-2025 06:10:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_122248_create_content_pages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_122248_create_content_pages_table.php on line 7
+[07-Jun-2025 06:11:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_081731_add_two_factor_auth_to_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_081731_add_two_factor_auth_to_admins_table.php on line 7
+[07-Jun-2025 06:12:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_112354_add_sku_to_products_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_112354_add_sku_to_products_table.php on line 7
+[07-Jun-2025 06:13:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001000_create_discounts_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001000_create_discounts_table.php on line 7
+[07-Jun-2025 06:14:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_091848_add_email_verification_fields_to_clients_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_091848_add_email_verification_fields_to_clients_table.php on line 7
+[07-Jun-2025 06:15:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_153930_create_contact_infos_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_153930_create_contact_infos_table.php on line 7
+[07-Jun-2025 06:16:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_105906_create_stock_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_105906_create_stock_settings_table.php on line 7
+[07-Jun-2025 06:17:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_091903_add_status_to_faq_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_091903_add_status_to_faq_categories_table.php on line 7
+[07-Jun-2025 06:18:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_25_000000_create_newsletters_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_25_000000_create_newsletters_table.php on line 7
+[07-Jun-2025 06:19:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_134850_create_warehouse_products_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_134850_create_warehouse_products_table.php on line 7
+[07-Jun-2025 06:21:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095000_create_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095000_create_admins_table.php on line 7
+[07-Jun-2025 06:22:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095031_create_admin_role_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095031_create_admin_role_table.php on line 7
+[07-Jun-2025 06:23:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_130948_create_product_reviews_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_130948_create_product_reviews_table.php on line 7
+[07-Jun-2025 06:24:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_231854_create_stock_transfers_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_231854_create_stock_transfers_table.php on line 7
+[07-Jun-2025 06:25:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104545_create_taxes_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104545_create_taxes_table.php on line 7
+[07-Jun-2025 06:26:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094951_create_roles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094951_create_roles_table.php on line 7
+[07-Jun-2025 06:27:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104535_create_labels_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104535_create_labels_table.php on line 7
+[07-Jun-2025 06:28:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005926_create_carts_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005926_create_carts_table.php on line 7
+[07-Jun-2025 06:29:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133339_update_admin_data.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133339_update_admin_data.php on line 7
+[07-Jun-2025 06:30:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005953_create_currencies_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005953_create_currencies_table.php on line 7
+[07-Jun-2025 06:31:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141725_create_role_permission_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141725_create_role_permission_table.php on line 7
+[07-Jun-2025 06:32:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_154435_create_contact_forms_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_154435_create_contact_forms_table.php on line 7
+[07-Jun-2025 06:33:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125348_create_faq_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125348_create_faq_categories_table.php on line 7
+[07-Jun-2025 06:34:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005900_create_wishlists_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005900_create_wishlists_table.php on line 7
+[07-Jun-2025 06:35:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001020_create_coupons_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001020_create_coupons_table.php on line 7
+[07-Jun-2025 06:36:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_234955_create_orders_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_234955_create_orders_table.php on line 7
+[07-Jun-2025 06:37:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_26_081848_create_articles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_26_081848_create_articles_table.php on line 7
+[07-Jun-2025 06:38:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125354_create_faqs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125354_create_faqs_table.php on line 7
+[07-Jun-2025 06:40:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094957_create_permissions_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094957_create_permissions_table.php on line 7
+[07-Jun-2025 06:41:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141651_create_roles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141651_create_roles_table.php on line 7
+[07-Jun-2025 06:42:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141715_create_admin_role_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141715_create_admin_role_table.php on line 7
+[07-Jun-2025 06:43:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154129_create_clients_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154129_create_clients_table.php on line 7
+[07-Jun-2025 06:44:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_111903_create_products_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_111903_create_products_table.php on line 7
+[07-Jun-2025 06:48:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154006_create_customers_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154006_create_customers_table.php on line 7
+[07-Jun-2025 06:48:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141704_create_permissions_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141704_create_permissions_table.php on line 7
+[17-Jun-2025 21:57:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_statistics_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_statistics_table.php on line 7
+[17-Jun-2025 21:59:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_hero_section_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_hero_section_table.php on line 7
+[17-Jun-2025 22:00:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_history_features_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_history_features_table.php on line 7
+[17-Jun-2025 22:01:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_features_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_features_table.php on line 7
+[17-Jun-2025 22:02:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_090022_add_two_factor_fields_to_clients_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_090022_add_two_factor_fields_to_clients_table.php on line 7
+[17-Jun-2025 22:03:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_082711_add_deleted_at_to_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_082711_add_deleted_at_to_admins_table.php on line 7
+[17-Jun-2025 22:04:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_102431_add_fields_to_admins_table.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_102431_add_fields_to_admins_table.php on line 9
+[17-Jun-2025 22:05:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_222557_create_news_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_222557_create_news_categories_table.php on line 7
+[17-Jun-2025 22:06:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_100000_create_password_resets_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_100000_create_password_resets_table.php on line 7
+[17-Jun-2025 22:07:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_235005_create_order_items_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_235005_create_order_items_table.php on line 7
+[17-Jun-2025 22:08:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_125104_create_home_sliders_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_125104_create_home_sliders_table.php on line 7
+[17-Jun-2025 22:09:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_130317_create_testimonials_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_130317_create_testimonials_table.php on line 7
+[17-Jun-2025 22:10:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001010_create_discount_usages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001010_create_discount_usages_table.php on line 7
+[17-Jun-2025 22:11:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_features_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_features_table.php on line 7
+[17-Jun-2025 22:14:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095015_create_permission_role_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095015_create_permission_role_table.php on line 7
+[17-Jun-2025 22:15:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001030_create_coupon_usages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001030_create_coupon_usages_table.php on line 7
+[17-Jun-2025 22:16:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_082711_add_deleted_at_to_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_082711_add_deleted_at_to_admins_table.php on line 7
+[17-Jun-2025 22:17:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_105143_create_admin_activities_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_105143_create_admin_activities_table.php on line 7
+[17-Jun-2025 22:18:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_08_19_000000_create_failed_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_08_19_000000_create_failed_jobs_table.php on line 7
+[17-Jun-2025 22:19:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_132936_add_soft_deletes_to_roles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_132936_add_soft_deletes_to_roles_table.php on line 7
+[17-Jun-2025 22:20:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133217_add_fields_to_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133217_add_fields_to_admins_table.php on line 7
+[17-Jun-2025 22:21:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[17-Jun-2025 22:22:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_103543_create_login_logs_table.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_103543_create_login_logs_table.php on line 9
+[17-Jun-2025 22:23:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221819_create_product_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221819_create_product_categories_table.php on line 7
+[17-Jun-2025 22:24:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221008_create_warehouses_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221008_create_warehouses_table.php on line 7
+[17-Jun-2025 22:25:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php on line 7
+[17-Jun-2025 22:26:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_122248_create_content_pages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_122248_create_content_pages_table.php on line 7
+[17-Jun-2025 22:27:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_081731_add_two_factor_auth_to_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_081731_add_two_factor_auth_to_admins_table.php on line 7
+[17-Jun-2025 22:28:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_112354_add_sku_to_products_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_112354_add_sku_to_products_table.php on line 7
+[17-Jun-2025 22:29:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001000_create_discounts_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001000_create_discounts_table.php on line 7
+[17-Jun-2025 22:30:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_091848_add_email_verification_fields_to_clients_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_091848_add_email_verification_fields_to_clients_table.php on line 7
+[17-Jun-2025 22:31:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_105906_create_stock_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_105906_create_stock_settings_table.php on line 7
+[17-Jun-2025 22:32:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_153930_create_contact_infos_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_153930_create_contact_infos_table.php on line 7
+[17-Jun-2025 22:33:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_091903_add_status_to_faq_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_091903_add_status_to_faq_categories_table.php on line 7
+[17-Jun-2025 22:34:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_25_000000_create_newsletters_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_25_000000_create_newsletters_table.php on line 7
+[17-Jun-2025 22:35:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_134850_create_warehouse_products_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_134850_create_warehouse_products_table.php on line 7
+[17-Jun-2025 22:37:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095000_create_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095000_create_admins_table.php on line 7
+[17-Jun-2025 22:38:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095031_create_admin_role_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095031_create_admin_role_table.php on line 7
+[17-Jun-2025 22:39:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_231854_create_stock_transfers_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_231854_create_stock_transfers_table.php on line 7
+[17-Jun-2025 22:40:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_130948_create_product_reviews_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_130948_create_product_reviews_table.php on line 7
+[17-Jun-2025 22:41:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104545_create_taxes_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104545_create_taxes_table.php on line 7
+[17-Jun-2025 22:42:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094951_create_roles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094951_create_roles_table.php on line 7
+[17-Jun-2025 22:43:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104535_create_labels_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104535_create_labels_table.php on line 7
+[17-Jun-2025 22:44:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005926_create_carts_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005926_create_carts_table.php on line 7
+[17-Jun-2025 22:45:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133339_update_admin_data.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133339_update_admin_data.php on line 7
+[17-Jun-2025 22:46:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005953_create_currencies_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005953_create_currencies_table.php on line 7
+[17-Jun-2025 22:47:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125348_create_faq_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125348_create_faq_categories_table.php on line 7
+[17-Jun-2025 22:48:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_154435_create_contact_forms_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_154435_create_contact_forms_table.php on line 7
+[17-Jun-2025 22:49:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141725_create_role_permission_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141725_create_role_permission_table.php on line 7
+[17-Jun-2025 22:51:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005900_create_wishlists_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005900_create_wishlists_table.php on line 7
+[17-Jun-2025 22:52:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001020_create_coupons_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001020_create_coupons_table.php on line 7
+[17-Jun-2025 22:53:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_234955_create_orders_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_234955_create_orders_table.php on line 7
+[17-Jun-2025 22:54:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_26_081848_create_articles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_26_081848_create_articles_table.php on line 7
+[17-Jun-2025 22:55:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125354_create_faqs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125354_create_faqs_table.php on line 7
+[17-Jun-2025 22:56:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094957_create_permissions_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094957_create_permissions_table.php on line 7
+[17-Jun-2025 22:57:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141651_create_roles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141651_create_roles_table.php on line 7
+[17-Jun-2025 22:58:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141715_create_admin_role_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141715_create_admin_role_table.php on line 7
+[17-Jun-2025 23:00:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154129_create_clients_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154129_create_clients_table.php on line 7
+[17-Jun-2025 23:01:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_111903_create_products_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_111903_create_products_table.php on line 7
+[17-Jun-2025 23:02:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154006_create_customers_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154006_create_customers_table.php on line 7
+[17-Jun-2025 23:03:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141704_create_permissions_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141704_create_permissions_table.php on line 7
+[17-Jun-2025 23:14:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_statistics_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_statistics_table.php on line 7
+[17-Jun-2025 23:15:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_hero_section_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_hero_section_table.php on line 7
+[17-Jun-2025 23:16:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_history_features_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_history_features_table.php on line 7
+[17-Jun-2025 23:17:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_features_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_features_table.php on line 7
+[17-Jun-2025 23:18:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_090022_add_two_factor_fields_to_clients_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_090022_add_two_factor_fields_to_clients_table.php on line 7
+[17-Jun-2025 23:19:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_082711_add_deleted_at_to_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_082711_add_deleted_at_to_admins_table.php on line 7
+[17-Jun-2025 23:20:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_102431_add_fields_to_admins_table.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_102431_add_fields_to_admins_table.php on line 9
+[17-Jun-2025 23:21:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_100000_create_password_resets_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_100000_create_password_resets_table.php on line 7
+[17-Jun-2025 23:22:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_222557_create_news_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_222557_create_news_categories_table.php on line 7
+[17-Jun-2025 23:23:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_125104_create_home_sliders_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_125104_create_home_sliders_table.php on line 7
+[17-Jun-2025 23:24:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_235005_create_order_items_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_235005_create_order_items_table.php on line 7
+[17-Jun-2025 23:25:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_130317_create_testimonials_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_130317_create_testimonials_table.php on line 7
+[17-Jun-2025 23:26:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095015_create_permission_role_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095015_create_permission_role_table.php on line 7
+[17-Jun-2025 23:27:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_105143_create_admin_activities_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_105143_create_admin_activities_table.php on line 7
+[17-Jun-2025 23:28:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001010_create_discount_usages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001010_create_discount_usages_table.php on line 7
+[17-Jun-2025 23:29:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001030_create_coupon_usages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001030_create_coupon_usages_table.php on line 7
+[17-Jun-2025 23:30:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_102431_add_fields_to_admins_table.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_102431_add_fields_to_admins_table.php on line 9
+[17-Jun-2025 23:31:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_08_19_000000_create_failed_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_08_19_000000_create_failed_jobs_table.php on line 7
+[17-Jun-2025 23:32:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_132936_add_soft_deletes_to_roles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_132936_add_soft_deletes_to_roles_table.php on line 7
+[17-Jun-2025 23:35:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[17-Jun-2025 23:36:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_103543_create_login_logs_table.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_103543_create_login_logs_table.php on line 9
+[17-Jun-2025 23:37:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221819_create_product_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221819_create_product_categories_table.php on line 7
+[17-Jun-2025 23:38:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221008_create_warehouses_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221008_create_warehouses_table.php on line 7
+[17-Jun-2025 23:39:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php on line 7
+[17-Jun-2025 23:40:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_122248_create_content_pages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_122248_create_content_pages_table.php on line 7
+[17-Jun-2025 23:41:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_112354_add_sku_to_products_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_112354_add_sku_to_products_table.php on line 7
+[17-Jun-2025 23:42:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_081731_add_two_factor_auth_to_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_081731_add_two_factor_auth_to_admins_table.php on line 7
+[17-Jun-2025 23:43:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001000_create_discounts_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001000_create_discounts_table.php on line 7
+[17-Jun-2025 23:44:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133217_add_fields_to_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133217_add_fields_to_admins_table.php on line 7
+[17-Jun-2025 23:45:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_091848_add_email_verification_fields_to_clients_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_091848_add_email_verification_fields_to_clients_table.php on line 7
+[17-Jun-2025 23:46:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_105906_create_stock_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_105906_create_stock_settings_table.php on line 7
+[17-Jun-2025 23:59:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_231854_create_stock_transfers_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_231854_create_stock_transfers_table.php on line 7
+[18-Jun-2025 00:00:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_130948_create_product_reviews_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_130948_create_product_reviews_table.php on line 7
+[18-Jun-2025 00:01:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104535_create_labels_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104535_create_labels_table.php on line 7
+[18-Jun-2025 00:03:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094951_create_roles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094951_create_roles_table.php on line 7
+[18-Jun-2025 00:04:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_153930_create_contact_infos_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_153930_create_contact_infos_table.php on line 7
+[18-Jun-2025 00:05:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_091903_add_status_to_faq_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_091903_add_status_to_faq_categories_table.php on line 7
+[18-Jun-2025 00:06:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_25_000000_create_newsletters_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_25_000000_create_newsletters_table.php on line 7
+[18-Jun-2025 00:07:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_134850_create_warehouse_products_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_134850_create_warehouse_products_table.php on line 7
+[18-Jun-2025 00:08:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095000_create_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095000_create_admins_table.php on line 7
+[18-Jun-2025 00:09:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095031_create_admin_role_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095031_create_admin_role_table.php on line 7
+[18-Jun-2025 00:10:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104545_create_taxes_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104545_create_taxes_table.php on line 7
+[18-Jun-2025 00:11:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005926_create_carts_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005926_create_carts_table.php on line 7
+[18-Jun-2025 00:12:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133339_update_admin_data.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133339_update_admin_data.php on line 7
+[18-Jun-2025 00:13:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005953_create_currencies_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005953_create_currencies_table.php on line 7
+[18-Jun-2025 00:14:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_153930_create_contact_infos_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_153930_create_contact_infos_table.php on line 7
+[18-Jun-2025 00:15:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_154435_create_contact_forms_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_154435_create_contact_forms_table.php on line 7
+[18-Jun-2025 00:16:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141725_create_role_permission_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141725_create_role_permission_table.php on line 7
+[18-Jun-2025 00:17:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_25_000000_create_newsletters_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_25_000000_create_newsletters_table.php on line 7
+[18-Jun-2025 00:18:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125348_create_faq_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125348_create_faq_categories_table.php on line 7
+[18-Jun-2025 00:19:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005900_create_wishlists_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005900_create_wishlists_table.php on line 7
+[18-Jun-2025 00:20:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001020_create_coupons_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001020_create_coupons_table.php on line 7
+[18-Jun-2025 00:21:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_234955_create_orders_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_234955_create_orders_table.php on line 7
+[18-Jun-2025 00:22:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_26_081848_create_articles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_26_081848_create_articles_table.php on line 7
+[18-Jun-2025 00:23:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125354_create_faqs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125354_create_faqs_table.php on line 7
+[18-Jun-2025 00:25:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094957_create_permissions_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094957_create_permissions_table.php on line 7
+[18-Jun-2025 00:26:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141651_create_roles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141651_create_roles_table.php on line 7
+[18-Jun-2025 00:27:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141715_create_admin_role_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141715_create_admin_role_table.php on line 7
+[18-Jun-2025 00:28:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154129_create_clients_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154129_create_clients_table.php on line 7
+[18-Jun-2025 00:29:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_111903_create_products_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_111903_create_products_table.php on line 7
+[18-Jun-2025 00:30:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154006_create_customers_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154006_create_customers_table.php on line 7
+[18-Jun-2025 00:31:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141704_create_permissions_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141704_create_permissions_table.php on line 7
+[25-Jun-2025 18:31:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[25-Jun-2025 18:31:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_100000_create_password_resets_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_100000_create_password_resets_table.php on line 7
+[25-Jun-2025 18:31:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_08_19_000000_create_failed_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_08_19_000000_create_failed_jobs_table.php on line 7
+[25-Jun-2025 18:31:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php on line 7
+[25-Jun-2025 18:31:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_features_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_features_table.php on line 7
+[25-Jun-2025 18:31:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_hero_section_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_hero_section_table.php on line 7
+[25-Jun-2025 18:31:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_history_features_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_history_features_table.php on line 7
+[25-Jun-2025 18:31:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_statistics_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_statistics_table.php on line 7
+[25-Jun-2025 18:31:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_25_000000_create_newsletters_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_25_000000_create_newsletters_table.php on line 7
+[25-Jun-2025 18:31:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094951_create_roles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094951_create_roles_table.php on line 7
+[25-Jun-2025 18:31:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094957_create_permissions_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094957_create_permissions_table.php on line 7
+[25-Jun-2025 18:31:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095000_create_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095000_create_admins_table.php on line 7
+[25-Jun-2025 18:31:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095015_create_permission_role_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095015_create_permission_role_table.php on line 7
+[25-Jun-2025 18:31:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095031_create_admin_role_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095031_create_admin_role_table.php on line 7
+[25-Jun-2025 18:31:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_102431_add_fields_to_admins_table.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_102431_add_fields_to_admins_table.php on line 9
+[25-Jun-2025 18:31:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_103543_create_login_logs_table.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_103543_create_login_logs_table.php on line 9
+[25-Jun-2025 18:31:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_105143_create_admin_activities_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_105143_create_admin_activities_table.php on line 7
+[25-Jun-2025 18:31:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125348_create_faq_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125348_create_faq_categories_table.php on line 7
+[25-Jun-2025 18:31:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125354_create_faqs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125354_create_faqs_table.php on line 7
+[25-Jun-2025 18:31:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_153930_create_contact_infos_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_153930_create_contact_infos_table.php on line 7
+[25-Jun-2025 18:31:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_154435_create_contact_forms_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_154435_create_contact_forms_table.php on line 7
+[25-Jun-2025 18:31:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_091903_add_status_to_faq_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_091903_add_status_to_faq_categories_table.php on line 7
+[25-Jun-2025 18:31:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_132936_add_soft_deletes_to_roles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_132936_add_soft_deletes_to_roles_table.php on line 7
+[25-Jun-2025 18:31:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133217_add_fields_to_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133217_add_fields_to_admins_table.php on line 7
+[25-Jun-2025 18:31:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133339_update_admin_data.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133339_update_admin_data.php on line 7
+[25-Jun-2025 18:31:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_122248_create_content_pages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_122248_create_content_pages_table.php on line 7
+[25-Jun-2025 18:31:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_125104_create_home_sliders_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_125104_create_home_sliders_table.php on line 7
+[25-Jun-2025 18:31:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_130317_create_testimonials_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_130317_create_testimonials_table.php on line 7
+[25-Jun-2025 18:31:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221008_create_warehouses_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221008_create_warehouses_table.php on line 7
+[25-Jun-2025 18:31:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221819_create_product_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221819_create_product_categories_table.php on line 7
+[25-Jun-2025 18:31:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_222557_create_news_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_222557_create_news_categories_table.php on line 7
+[25-Jun-2025 18:31:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_26_081848_create_articles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_26_081848_create_articles_table.php on line 7
+[25-Jun-2025 18:31:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154006_create_customers_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154006_create_customers_table.php on line 7
+[25-Jun-2025 18:31:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154129_create_clients_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154129_create_clients_table.php on line 7
+[25-Jun-2025 18:31:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_081731_add_two_factor_auth_to_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_081731_add_two_factor_auth_to_admins_table.php on line 7
+[25-Jun-2025 18:31:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_082711_add_deleted_at_to_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_082711_add_deleted_at_to_admins_table.php on line 7
+[25-Jun-2025 18:31:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_090022_add_two_factor_fields_to_clients_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_090022_add_two_factor_fields_to_clients_table.php on line 7
+[25-Jun-2025 18:31:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_091848_add_email_verification_fields_to_clients_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_091848_add_email_verification_fields_to_clients_table.php on line 7
+[25-Jun-2025 18:31:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104535_create_labels_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104535_create_labels_table.php on line 7
+[25-Jun-2025 18:31:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104545_create_taxes_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104545_create_taxes_table.php on line 7
+[25-Jun-2025 18:31:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_105906_create_stock_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_105906_create_stock_settings_table.php on line 7
+[25-Jun-2025 18:31:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_111903_create_products_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_111903_create_products_table.php on line 7
+[25-Jun-2025 18:31:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_112354_add_sku_to_products_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_112354_add_sku_to_products_table.php on line 7
+[25-Jun-2025 18:31:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_130948_create_product_reviews_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_130948_create_product_reviews_table.php on line 7
+[25-Jun-2025 18:31:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_134850_create_warehouse_products_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_134850_create_warehouse_products_table.php on line 7
+[25-Jun-2025 18:31:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141651_create_roles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141651_create_roles_table.php on line 7
+[25-Jun-2025 18:31:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141704_create_permissions_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141704_create_permissions_table.php on line 7
+[25-Jun-2025 18:31:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141715_create_admin_role_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141715_create_admin_role_table.php on line 7
+[25-Jun-2025 18:31:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141725_create_role_permission_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141725_create_role_permission_table.php on line 7
+[25-Jun-2025 18:31:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_231854_create_stock_transfers_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_231854_create_stock_transfers_table.php on line 7
+[25-Jun-2025 18:31:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_234955_create_orders_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_234955_create_orders_table.php on line 7
+[25-Jun-2025 18:31:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_235005_create_order_items_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_235005_create_order_items_table.php on line 7
+[25-Jun-2025 18:31:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001000_create_discounts_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001000_create_discounts_table.php on line 7
+[25-Jun-2025 18:31:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001010_create_discount_usages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001010_create_discount_usages_table.php on line 7
+[25-Jun-2025 18:31:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001020_create_coupons_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001020_create_coupons_table.php on line 7
+[25-Jun-2025 18:31:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001030_create_coupon_usages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001030_create_coupon_usages_table.php on line 7
+[25-Jun-2025 18:31:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005900_create_wishlists_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005900_create_wishlists_table.php on line 7
+[25-Jun-2025 18:31:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005926_create_carts_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005926_create_carts_table.php on line 7
+[25-Jun-2025 18:31:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005953_create_currencies_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005953_create_currencies_table.php on line 7
+[19-Aug-2025 04:27:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125354_create_faqs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125354_create_faqs_table.php on line 7
+[19-Aug-2025 04:28:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125348_create_faq_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_125348_create_faq_categories_table.php on line 7
+[19-Aug-2025 04:28:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_132936_add_soft_deletes_to_roles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_132936_add_soft_deletes_to_roles_table.php on line 7
+[19-Aug-2025 04:50:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_000000_create_users_table.php on line 7
+[19-Aug-2025 04:50:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141715_create_admin_role_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141715_create_admin_role_table.php on line 7
+[19-Aug-2025 05:30:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php on line 7
+[19-Aug-2025 05:32:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_122248_create_content_pages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_122248_create_content_pages_table.php on line 7
+[19-Aug-2025 05:33:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133217_add_fields_to_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133217_add_fields_to_admins_table.php on line 7
+[19-Aug-2025 05:45:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_features_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_features_table.php on line 7
+[19-Aug-2025 05:46:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095000_create_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095000_create_admins_table.php on line 7
+[19-Aug-2025 05:47:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_154435_create_contact_forms_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_154435_create_contact_forms_table.php on line 7
+[19-Aug-2025 05:47:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_130948_create_product_reviews_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_130948_create_product_reviews_table.php on line 7
+[19-Aug-2025 06:11:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_hero_section_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_hero_section_table.php on line 7
+[19-Aug-2025 06:57:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221008_create_warehouses_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221008_create_warehouses_table.php on line 7
+[19-Aug-2025 06:59:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_07_28_203933_add_shipping_fields_to_orders_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_07_28_203933_add_shipping_fields_to_orders_table.php on line 7
+[19-Aug-2025 08:12:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_081731_add_two_factor_auth_to_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_081731_add_two_factor_auth_to_admins_table.php on line 7
+[19-Aug-2025 08:47:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154006_create_customers_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154006_create_customers_table.php on line 7
+[19-Aug-2025 09:12:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095015_create_permission_role_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095015_create_permission_role_table.php on line 7
+[19-Aug-2025 09:13:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005953_create_currencies_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005953_create_currencies_table.php on line 7
+[19-Aug-2025 12:10:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005926_create_carts_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005926_create_carts_table.php on line 7
+[19-Aug-2025 12:11:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001020_create_coupons_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001020_create_coupons_table.php on line 7
+[19-Aug-2025 12:12:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_130317_create_testimonials_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_130317_create_testimonials_table.php on line 7
+[19-Aug-2025 12:37:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_105143_create_admin_activities_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_105143_create_admin_activities_table.php on line 7
+[19-Aug-2025 12:37:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_103543_create_login_logs_table.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_103543_create_login_logs_table.php on line 9
+[19-Aug-2025 13:27:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_100000_create_password_resets_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2014_10_12_100000_create_password_resets_table.php on line 7
+[19-Aug-2025 13:27:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_08_19_000000_create_failed_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2019_08_19_000000_create_failed_jobs_table.php on line 7
+[19-Aug-2025 13:29:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_134850_create_warehouse_products_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_134850_create_warehouse_products_table.php on line 7
+[19-Aug-2025 14:30:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095031_create_admin_role_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_095031_create_admin_role_table.php on line 7
+[19-Aug-2025 14:30:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001010_create_discount_usages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001010_create_discount_usages_table.php on line 7
+[19-Aug-2025 14:31:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_125104_create_home_sliders_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_125104_create_home_sliders_table.php on line 7
+[19-Aug-2025 15:05:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_153930_create_contact_infos_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_153930_create_contact_infos_table.php on line 7
+[19-Aug-2025 15:23:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_25_000000_create_newsletters_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_25_000000_create_newsletters_table.php on line 7
+[19-Aug-2025 15:24:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094957_create_permissions_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094957_create_permissions_table.php on line 7
+[19-Aug-2025 15:25:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141651_create_roles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141651_create_roles_table.php on line 7
+[19-Aug-2025 15:26:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_231854_create_stock_transfers_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_231854_create_stock_transfers_table.php on line 7
+[19-Aug-2025 16:01:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141704_create_permissions_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141704_create_permissions_table.php on line 7
+[19-Aug-2025 16:02:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133339_update_admin_data.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_133339_update_admin_data.php on line 7
+[19-Aug-2025 16:25:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_history_features_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_history_features_table.php on line 7
+[19-Aug-2025 16:27:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_235005_create_order_items_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_235005_create_order_items_table.php on line 7
+[19-Aug-2025 16:27:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_102431_add_fields_to_admins_table.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_102431_add_fields_to_admins_table.php on line 9
+[19-Aug-2025 17:02:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_105906_create_stock_settings_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_105906_create_stock_settings_table.php on line 7
+[19-Aug-2025 17:03:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_112354_add_sku_to_products_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_112354_add_sku_to_products_table.php on line 7
+[19-Aug-2025 18:01:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_07_28_203427_create_external_orders_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_07_28_203427_create_external_orders_table.php on line 7
+[19-Aug-2025 18:41:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_26_081848_create_articles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_26_081848_create_articles_table.php on line 7
+[19-Aug-2025 18:42:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094951_create_roles_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_22_094951_create_roles_table.php on line 7
+[19-Aug-2025 18:58:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_statistics_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2024_03_20_create_statistics_table.php on line 7
+[19-Aug-2025 18:58:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104545_create_taxes_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104545_create_taxes_table.php on line 7
+[19-Aug-2025 19:26:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001000_create_discounts_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001000_create_discounts_table.php on line 7
+[19-Aug-2025 19:29:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221819_create_product_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_221819_create_product_categories_table.php on line 7
+[19-Aug-2025 19:55:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_234955_create_orders_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_30_234955_create_orders_table.php on line 7
+[19-Aug-2025 19:55:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_111903_create_products_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_111903_create_products_table.php on line 7
+[19-Aug-2025 20:30:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141725_create_role_permission_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_141725_create_role_permission_table.php on line 7
+[19-Aug-2025 20:33:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_090022_add_two_factor_fields_to_clients_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_090022_add_two_factor_fields_to_clients_table.php on line 7
+[19-Aug-2025 20:53:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001030_create_coupon_usages_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_001030_create_coupon_usages_table.php on line 7
+[19-Aug-2025 20:54:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_091903_add_status_to_faq_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_24_091903_add_status_to_faq_categories_table.php on line 7
+[19-Aug-2025 21:23:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154129_create_clients_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_27_154129_create_clients_table.php on line 7
+[19-Aug-2025 21:23:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_222557_create_news_categories_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_25_222557_create_news_categories_table.php on line 7
+[19-Aug-2025 21:54:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_082711_add_deleted_at_to_admins_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_082711_add_deleted_at_to_admins_table.php on line 7
+[19-Aug-2025 22:46:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104535_create_labels_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_104535_create_labels_table.php on line 7
+[19-Aug-2025 22:47:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_091848_add_email_verification_fields_to_clients_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_29_091848_add_email_verification_fields_to_clients_table.php on line 7
+[19-Aug-2025 23:13:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005900_create_wishlists_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/database/migrations/2025_05_31_005900_create_wishlists_table.php on line 7

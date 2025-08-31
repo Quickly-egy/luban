@@ -1,0 +1,16 @@
+[16-Jun-2025 13:26:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Math\CalculatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Math/BrickMathCalculator.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Math/BrickMathCalculator.php on line 32
+[22-Jun-2025 10:43:04 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Math\CalculatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Math/BrickMathCalculator.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Math/BrickMathCalculator.php on line 32
+[22-Jun-2025 11:02:11 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Math\CalculatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Math/BrickMathCalculator.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Math/BrickMathCalculator.php on line 32
+[25-Jun-2025 19:33:26 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Math\CalculatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Math/BrickMathCalculator.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Math/BrickMathCalculator.php on line 32

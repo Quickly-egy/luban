@@ -1,0 +1,37 @@
+[19-Jun-2025 09:58:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connectors\Connector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/PostgresConnector.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/PostgresConnector.php on line 8
+[19-Jun-2025 11:20:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connectors\Connector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/SqlServerConnector.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/SqlServerConnector.php on line 8
+[21-Jun-2025 02:26:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connectors\Connector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/SQLiteConnector.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/SQLiteConnector.php on line 7
+[22-Jun-2025 22:55:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connectors\Connector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/MySqlConnector.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/MySqlConnector.php on line 7
+[22-Jun-2025 23:06:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connectors\Connector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/MySqlConnector.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/MySqlConnector.php on line 7
+[25-Jun-2025 19:05:24 UTC] PHP Fatal error:  Trait "Illuminate\Database\DetectsLostConnections" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/Connector.php on line 11
+[25-Jun-2025 19:05:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connectors\Connector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/MySqlConnector.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/MySqlConnector.php on line 7
+[25-Jun-2025 19:05:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connectors\Connector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/PostgresConnector.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/PostgresConnector.php on line 8
+[25-Jun-2025 19:05:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connectors\Connector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/SQLiteConnector.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/SQLiteConnector.php on line 7
+[25-Jun-2025 19:05:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Connectors\Connector" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/SqlServerConnector.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Connectors/SqlServerConnector.php on line 8

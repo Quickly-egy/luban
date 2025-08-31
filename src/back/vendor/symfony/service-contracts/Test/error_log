@@ -1,0 +1,22 @@
+[09-Jun-2025 08:07:02 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/service-contracts/Test/ServiceLocatorTestCase.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/service-contracts/Test/ServiceLocatorTestCase.php on line 20
+[09-Jun-2025 08:07:19 UTC] PHP Warning:  Class "Symfony\Contracts\Service\Test\ServiceLocatorTestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/service-contracts/Test/ServiceLocatorTest.php on line 14
+[20-Jun-2025 06:51:46 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/service-contracts/Test/ServiceLocatorTestCase.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/service-contracts/Test/ServiceLocatorTestCase.php on line 20
+[20-Jun-2025 07:19:23 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/service-contracts/Test/ServiceLocatorTestCase.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/service-contracts/Test/ServiceLocatorTestCase.php on line 20
+[20-Jun-2025 07:26:48 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/service-contracts/Test/ServiceLocatorTestCase.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/service-contracts/Test/ServiceLocatorTestCase.php on line 20
+[25-Jun-2025 19:44:33 UTC] PHP Warning:  Class "Symfony\Contracts\Service\Test\ServiceLocatorTestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/service-contracts/Test/ServiceLocatorTest.php on line 14
+[25-Jun-2025 19:44:33 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/service-contracts/Test/ServiceLocatorTestCase.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/service-contracts/Test/ServiceLocatorTestCase.php on line 20

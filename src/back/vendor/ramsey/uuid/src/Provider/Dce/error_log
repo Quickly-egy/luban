@@ -1,0 +1,8 @@
+[12-Jun-2025 11:26:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Provider\DceSecurityProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Dce/SystemDceSecurityProvider.php:35
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Dce/SystemDceSecurityProvider.php on line 35
+[25-Jun-2025 19:33:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\Provider\DceSecurityProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Dce/SystemDceSecurityProvider.php:35
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/ramsey/uuid/src/Provider/Dce/SystemDceSecurityProvider.php on line 35

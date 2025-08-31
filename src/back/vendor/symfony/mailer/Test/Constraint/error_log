@@ -1,0 +1,16 @@
+[17-Jun-2025 13:00:15 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\Constraint\Constraint" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/Constraint/EmailCount.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/Constraint/EmailCount.php on line 17
+[18-Jun-2025 03:56:23 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\Constraint\Constraint" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/Constraint/EmailIsQueued.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/Constraint/EmailIsQueued.php on line 17
+[25-Jun-2025 19:42:15 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\Constraint\Constraint" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/Constraint/EmailCount.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/Constraint/EmailCount.php on line 17
+[25-Jun-2025 19:42:15 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\Constraint\Constraint" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/Constraint/EmailIsQueued.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/Constraint/EmailIsQueued.php on line 17

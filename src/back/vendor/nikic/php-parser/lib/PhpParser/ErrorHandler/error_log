@@ -1,0 +1,12 @@
+[25-Jun-2025 19:23:09 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\ErrorHandler" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/ErrorHandler/Collecting.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/ErrorHandler/Collecting.php on line 13
+[25-Jun-2025 19:23:10 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\ErrorHandler" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/ErrorHandler/Throwing.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/ErrorHandler/Throwing.php on line 13
+[05-Jul-2025 01:48:32 UTC] PHP Fatal error:  Uncaught Error: Interface "PhpParser\ErrorHandler" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/ErrorHandler/Collecting.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nikic/php-parser/lib/PhpParser/ErrorHandler/Collecting.php on line 13

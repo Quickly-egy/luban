@@ -1,0 +1,32 @@
+[10-Jun-2025 09:14:30 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\String\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/string/Exception/InvalidArgumentException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/string/Exception/InvalidArgumentException.php on line 14
+[10-Jun-2025 09:16:34 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\String\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/string/Exception/RuntimeException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/string/Exception/RuntimeException.php on line 14
+[25-Jun-2025 19:44:40 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\String\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/string/Exception/InvalidArgumentException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/string/Exception/InvalidArgumentException.php on line 14
+[25-Jun-2025 19:44:40 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\String\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/string/Exception/RuntimeException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/string/Exception/RuntimeException.php on line 14
+[26-Jun-2025 08:31:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\String\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/string/Exception/InvalidArgumentException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/string/Exception/InvalidArgumentException.php on line 14
+[26-Jun-2025 08:34:28 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\String\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/string/Exception/RuntimeException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/string/Exception/RuntimeException.php on line 14
+[26-Jun-2025 08:50:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\String\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/string/Exception/InvalidArgumentException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/string/Exception/InvalidArgumentException.php on line 14
+[26-Jun-2025 08:53:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\String\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/string/Exception/RuntimeException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/string/Exception/RuntimeException.php on line 14

@@ -1,0 +1,224 @@
+[09-Jun-2025 23:14:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php on line 20
+[09-Jun-2025 23:14:44 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\AbstractDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php on line 23
+[09-Jun-2025 23:14:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\CliDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php on line 22
+[09-Jun-2025 23:15:38 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php on line 22
+[10-Jun-2025 00:08:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php on line 23
+[25-Jun-2025 07:14:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php on line 20
+[25-Jun-2025 07:15:26 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\CliDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php on line 22
+[25-Jun-2025 07:16:26 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\AbstractDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php on line 23
+[25-Jun-2025 07:17:31 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php on line 22
+[25-Jun-2025 07:18:33 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php on line 23
+[25-Jun-2025 19:46:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php on line 22
+[25-Jun-2025 19:46:22 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\AbstractDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php on line 23
+[25-Jun-2025 19:46:22 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php on line 20
+[25-Jun-2025 19:46:24 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\CliDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php on line 22
+[25-Jun-2025 19:46:24 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php on line 23
+[26-Jun-2025 09:15:46 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php on line 20
+[26-Jun-2025 09:16:49 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\CliDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php on line 22
+[26-Jun-2025 09:17:52 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\AbstractDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php on line 23
+[26-Jun-2025 09:18:53 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php on line 22
+[26-Jun-2025 09:19:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php on line 23
+[26-Jun-2025 09:28:49 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php on line 20
+[26-Jun-2025 09:29:11 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\CliDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php on line 22
+[26-Jun-2025 09:30:14 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\AbstractDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php on line 23
+[26-Jun-2025 09:31:19 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php on line 22
+[26-Jun-2025 09:32:20 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php on line 23
+[29-Jun-2025 19:16:18 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php on line 20
+[29-Jun-2025 19:23:34 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\CliDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php on line 22
+[29-Jun-2025 19:24:38 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\AbstractDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php on line 23
+[29-Jun-2025 19:26:41 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php on line 22
+[29-Jun-2025 19:27:41 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php on line 23
+[29-Jun-2025 21:52:49 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php on line 20
+[29-Jun-2025 22:03:23 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\AbstractDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php on line 23
+[29-Jun-2025 22:04:26 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\CliDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php on line 22
+[29-Jun-2025 22:06:31 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php on line 22
+[29-Jun-2025 22:07:33 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php on line 23
+[29-Jun-2025 22:24:28 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php on line 20
+[29-Jun-2025 22:25:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\CliDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php on line 22
+[29-Jun-2025 22:26:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\AbstractDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php on line 23
+[29-Jun-2025 22:37:00 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\CliDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php on line 22
+[29-Jun-2025 22:39:08 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php on line 22
+[29-Jun-2025 22:40:09 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php on line 23
+[29-Jun-2025 23:01:19 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php on line 20
+[29-Jun-2025 23:07:39 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\CliDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php on line 22
+[29-Jun-2025 23:08:40 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\AbstractDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php on line 23
+[29-Jun-2025 23:09:42 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php on line 22
+[29-Jun-2025 23:10:46 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php on line 23
+[29-Jun-2025 23:19:18 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\AbstractDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php on line 23
+[29-Jun-2025 23:40:17 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php on line 20
+[29-Jun-2025 23:50:43 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\CliDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php on line 22
+[29-Jun-2025 23:51:48 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\AbstractDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php on line 23
+[29-Jun-2025 23:54:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php on line 22
+[29-Jun-2025 23:57:00 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ServerDumper.php on line 23
+[30-Jun-2025 00:02:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\AbstractDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php on line 23
+[30-Jun-2025 00:04:26 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php on line 20
+[30-Jun-2025 00:12:53 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\AbstractDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/CliDumper.php on line 23
+[30-Jun-2025 00:13:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\CliDumper" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php on line 22

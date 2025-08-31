@@ -1,0 +1,16 @@
+[25-Jun-2025 19:38:23 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\CssSelector\Exception\ParseException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/css-selector/Exception/ExpressionErrorException.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/css-selector/Exception/ExpressionErrorException.php on line 22
+[25-Jun-2025 19:38:23 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\CssSelector\Exception\ParseException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/css-selector/Exception/InternalErrorException.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/css-selector/Exception/InternalErrorException.php on line 22
+[25-Jun-2025 19:38:24 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\CssSelector\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/css-selector/Exception/ParseException.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/css-selector/Exception/ParseException.php on line 22
+[25-Jun-2025 19:38:24 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\CssSelector\Exception\ParseException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/css-selector/Exception/SyntaxErrorException.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/css-selector/Exception/SyntaxErrorException.php on line 24

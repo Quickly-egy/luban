@@ -1,0 +1,40 @@
+[09-Jun-2025 00:18:01 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php on line 23
+[13-Jun-2025 22:09:05 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php on line 23
+[13-Jun-2025 22:22:11 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php on line 23
+[13-Jun-2025 22:34:49 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php on line 23
+[15-Jun-2025 23:55:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php on line 23
+[16-Jun-2025 00:19:37 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php on line 23
+[16-Jun-2025 00:52:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php on line 23
+[16-Jun-2025 02:09:40 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php on line 23
+[25-Jun-2025 19:42:41 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php on line 23
+[21-Aug-2025 07:56:08 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php on line 23

@@ -1,0 +1,48 @@
+[10-Jun-2025 06:19:14 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Style\OutputStyle" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/SymfonyStyle.php:39
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/SymfonyStyle.php on line 39
+[10-Jun-2025 06:40:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/OutputStyle.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/OutputStyle.php on line 24
+[23-Jun-2025 09:48:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Style\OutputStyle" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/SymfonyStyle.php:39
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/SymfonyStyle.php on line 39
+[23-Jun-2025 09:50:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/OutputStyle.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/OutputStyle.php on line 24
+[23-Jun-2025 10:23:24 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Style\OutputStyle" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/SymfonyStyle.php:39
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/SymfonyStyle.php on line 39
+[23-Jun-2025 10:24:27 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/OutputStyle.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/OutputStyle.php on line 24
+[23-Jun-2025 10:33:44 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Style\OutputStyle" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/SymfonyStyle.php:39
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/SymfonyStyle.php on line 39
+[23-Jun-2025 10:34:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/OutputStyle.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/OutputStyle.php on line 24
+[25-Jun-2025 19:38:15 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/OutputStyle.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/OutputStyle.php on line 24
+[25-Jun-2025 19:38:16 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Style\OutputStyle" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/SymfonyStyle.php:39
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/SymfonyStyle.php on line 39
+[21-Aug-2025 19:46:42 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Style\OutputStyle" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/SymfonyStyle.php:39
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/SymfonyStyle.php on line 39
+[21-Aug-2025 22:11:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/OutputStyle.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Style/OutputStyle.php on line 24

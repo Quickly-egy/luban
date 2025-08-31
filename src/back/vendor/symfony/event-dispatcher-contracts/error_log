@@ -1,0 +1,40 @@
+[07-Jun-2025 11:57:17 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\EventDispatcher\EventDispatcherInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/EventDispatcherInterface.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/EventDispatcherInterface.php on line 19
+[08-Jun-2025 02:47:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\EventDispatcher\StoppableEventInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/Event.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/Event.php on line 31
+[13-Jun-2025 01:34:18 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\EventDispatcher\EventDispatcherInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/EventDispatcherInterface.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/EventDispatcherInterface.php on line 19
+[13-Jun-2025 01:37:05 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\EventDispatcher\StoppableEventInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/Event.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/Event.php on line 31
+[13-Jun-2025 01:45:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\EventDispatcher\EventDispatcherInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/EventDispatcherInterface.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/EventDispatcherInterface.php on line 19
+[13-Jun-2025 01:45:23 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\EventDispatcher\StoppableEventInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/Event.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/Event.php on line 31
+[25-Jun-2025 19:39:22 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\EventDispatcher\StoppableEventInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/Event.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/Event.php on line 31
+[25-Jun-2025 19:39:23 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\EventDispatcher\EventDispatcherInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/EventDispatcherInterface.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/EventDispatcherInterface.php on line 19
+[20-Aug-2025 10:53:40 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\EventDispatcher\StoppableEventInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/Event.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/Event.php on line 31
+[20-Aug-2025 11:52:20 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\EventDispatcher\EventDispatcherInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/EventDispatcherInterface.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/event-dispatcher-contracts/EventDispatcherInterface.php on line 19

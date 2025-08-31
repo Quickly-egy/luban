@@ -1,0 +1,49 @@
+[25-Jun-2025 19:11:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Bus\Batch" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/BatchFake.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/BatchFake.php on line 10
+[25-Jun-2025 19:11:27 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Bus\BatchRepository" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/BatchRepositoryFake.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/BatchRepositoryFake.php on line 12
+[25-Jun-2025 19:11:28 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\ReflectsClosures" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/BusFake.php on line 14
+[25-Jun-2025 19:11:28 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\ReflectsClosures" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/EventFake.php on line 13
+[25-Jun-2025 19:11:29 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\ReflectsClosures" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/MailFake.php on line 14
+[25-Jun-2025 19:11:29 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/NotificationFake.php on line 17
+[25-Jun-2025 19:11:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Bus\PendingBatch" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/PendingBatchFake.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/PendingBatchFake.php on line 8
+[25-Jun-2025 19:11:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Bus\PendingChain" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/PendingChainFake.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/PendingChainFake.php on line 9
+[25-Jun-2025 19:11:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\PendingMail" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/PendingMailFake.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/PendingMailFake.php on line 8
+[25-Jun-2025 19:11:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Queue\QueueManager" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/QueueFake.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/QueueFake.php on line 13
+[26-Jun-2025 07:09:31 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/NotificationFake.php on line 17
+[26-Jun-2025 07:12:30 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Bus\BatchRepository" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/BatchRepositoryFake.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/BatchRepositoryFake.php on line 12
+[26-Jun-2025 07:13:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Bus\PendingChain" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/PendingChainFake.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/PendingChainFake.php on line 9
+[26-Jun-2025 07:14:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\PendingMail" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/PendingMailFake.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/PendingMailFake.php on line 8
+[26-Jun-2025 07:17:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Bus\PendingBatch" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/PendingBatchFake.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/PendingBatchFake.php on line 8
+[26-Jun-2025 07:24:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\PendingMail" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/PendingMailFake.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Support/Testing/Fakes/PendingMailFake.php on line 8

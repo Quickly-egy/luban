@@ -1,0 +1,76 @@
+[09-Jun-2025 04:15:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\EventDispatcher\Debug\TraceableEventDispatcher" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/TraceableEventDispatcher.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/TraceableEventDispatcher.php on line 24
+[09-Jun-2025 04:16:24 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\RequestStack" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/VirtualRequestStack.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/VirtualRequestStack.php on line 24
+[09-Jun-2025 04:17:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\HttpKernel\Debug\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/FileLinkFormatter.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/FileLinkFormatter.php on line 16
+[23-Jun-2025 06:38:07 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\EventDispatcher\Debug\TraceableEventDispatcher" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/TraceableEventDispatcher.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/TraceableEventDispatcher.php on line 24
+[23-Jun-2025 06:39:11 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\RequestStack" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/VirtualRequestStack.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/VirtualRequestStack.php on line 24
+[23-Jun-2025 06:40:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\HttpKernel\Debug\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/FileLinkFormatter.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/FileLinkFormatter.php on line 16
+[23-Jun-2025 07:09:39 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\EventDispatcher\Debug\TraceableEventDispatcher" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/TraceableEventDispatcher.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/TraceableEventDispatcher.php on line 24
+[23-Jun-2025 07:10:42 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\RequestStack" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/VirtualRequestStack.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/VirtualRequestStack.php on line 24
+[23-Jun-2025 07:11:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\HttpKernel\Debug\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/FileLinkFormatter.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/FileLinkFormatter.php on line 16
+[23-Jun-2025 07:20:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\HttpKernel\Debug\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/FileLinkFormatter.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/FileLinkFormatter.php on line 16
+[24-Jun-2025 10:27:16 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\EventDispatcher\Debug\TraceableEventDispatcher" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/TraceableEventDispatcher.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/TraceableEventDispatcher.php on line 24
+[24-Jun-2025 10:27:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\RequestStack" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/VirtualRequestStack.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/VirtualRequestStack.php on line 24
+[24-Jun-2025 10:27:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\HttpKernel\Debug\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/FileLinkFormatter.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/FileLinkFormatter.php on line 16
+[25-Jun-2025 19:41:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\HttpKernel\Debug\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/FileLinkFormatter.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/FileLinkFormatter.php on line 16
+[25-Jun-2025 19:41:09 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\EventDispatcher\Debug\TraceableEventDispatcher" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/TraceableEventDispatcher.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/TraceableEventDispatcher.php on line 24
+[25-Jun-2025 19:41:10 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\RequestStack" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/VirtualRequestStack.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/VirtualRequestStack.php on line 24
+[21-Aug-2025 09:50:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Component\HttpKernel\Debug\trigger_deprecation() in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/FileLinkFormatter.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/FileLinkFormatter.php on line 16
+[21-Aug-2025 12:13:04 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\RequestStack" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/VirtualRequestStack.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/VirtualRequestStack.php on line 24
+[21-Aug-2025 23:28:23 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\EventDispatcher\Debug\TraceableEventDispatcher" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/TraceableEventDispatcher.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-kernel/Debug/TraceableEventDispatcher.php on line 24

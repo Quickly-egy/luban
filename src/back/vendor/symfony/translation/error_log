@@ -1,0 +1,231 @@
+[07-Jun-2025 10:31:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\MessageCatalogueInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/MessageCatalogue.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/MessageCatalogue.php on line 20
+[07-Jun-2025 12:20:07 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\LocaleAwareInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LocaleSwitcher.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LocaleSwitcher.php on line 20
+[07-Jun-2025 14:36:33 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LoggingTranslator.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LoggingTranslator.php on line 22
+[07-Jun-2025 14:36:34 UTC] PHP Fatal error:  Trait "Symfony\Contracts\Translation\TranslatorTrait" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/IdentityTranslator.php on line 23
+[07-Jun-2025 14:49:09 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatableInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatableMessage.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatableMessage.php on line 20
+[07-Jun-2025 17:13:21 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/PseudoLocalizationTranslator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/PseudoLocalizationTranslator.php on line 19
+[07-Jun-2025 19:29:01 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollectorTranslator.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollectorTranslator.php on line 22
+[08-Jun-2025 11:54:28 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\TranslatorBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatorBag.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatorBag.php on line 17
+[08-Jun-2025 23:23:28 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Translator.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Translator.php on line 34
+[18-Jun-2025 09:24:52 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\MessageCatalogueInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/MessageCatalogue.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/MessageCatalogue.php on line 20
+[18-Jun-2025 09:25:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\LocaleAwareInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LocaleSwitcher.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LocaleSwitcher.php on line 20
+[18-Jun-2025 09:28:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LoggingTranslator.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LoggingTranslator.php on line 22
+[18-Jun-2025 09:30:50 UTC] PHP Fatal error:  Trait "Symfony\Contracts\Translation\TranslatorTrait" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/IdentityTranslator.php on line 23
+[18-Jun-2025 09:33:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatableInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatableMessage.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatableMessage.php on line 20
+[18-Jun-2025 09:34:40 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/PseudoLocalizationTranslator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/PseudoLocalizationTranslator.php on line 19
+[18-Jun-2025 09:35:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollectorTranslator.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollectorTranslator.php on line 22
+[18-Jun-2025 09:36:50 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\TranslatorBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatorBag.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatorBag.php on line 17
+[18-Jun-2025 09:37:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Translator.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Translator.php on line 34
+[18-Jun-2025 10:12:36 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\MessageCatalogueInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/MessageCatalogue.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/MessageCatalogue.php on line 20
+[18-Jun-2025 10:13:37 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\LocaleAwareInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LocaleSwitcher.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LocaleSwitcher.php on line 20
+[18-Jun-2025 10:14:41 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LoggingTranslator.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LoggingTranslator.php on line 22
+[18-Jun-2025 10:15:46 UTC] PHP Fatal error:  Trait "Symfony\Contracts\Translation\TranslatorTrait" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/IdentityTranslator.php on line 23
+[18-Jun-2025 10:16:52 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatableInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatableMessage.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatableMessage.php on line 20
+[18-Jun-2025 10:17:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/PseudoLocalizationTranslator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/PseudoLocalizationTranslator.php on line 19
+[18-Jun-2025 10:18:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollectorTranslator.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollectorTranslator.php on line 22
+[18-Jun-2025 10:19:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\TranslatorBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatorBag.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatorBag.php on line 17
+[18-Jun-2025 10:21:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Translator.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Translator.php on line 34
+[18-Jun-2025 10:44:17 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\MessageCatalogueInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/MessageCatalogue.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/MessageCatalogue.php on line 20
+[18-Jun-2025 10:44:30 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\LocaleAwareInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LocaleSwitcher.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LocaleSwitcher.php on line 20
+[18-Jun-2025 10:46:15 UTC] PHP Fatal error:  Trait "Symfony\Contracts\Translation\TranslatorTrait" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/IdentityTranslator.php on line 23
+[18-Jun-2025 10:47:18 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LoggingTranslator.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LoggingTranslator.php on line 22
+[18-Jun-2025 10:48:24 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatableInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatableMessage.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatableMessage.php on line 20
+[18-Jun-2025 10:49:24 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/PseudoLocalizationTranslator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/PseudoLocalizationTranslator.php on line 19
+[18-Jun-2025 10:50:30 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollectorTranslator.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollectorTranslator.php on line 22
+[18-Jun-2025 10:51:30 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\TranslatorBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatorBag.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatorBag.php on line 17
+[18-Jun-2025 10:52:31 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Translator.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Translator.php on line 34
+[18-Jun-2025 11:01:06 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\MessageCatalogueInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/MessageCatalogue.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/MessageCatalogue.php on line 20
+[18-Jun-2025 11:01:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\LocaleAwareInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LocaleSwitcher.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LocaleSwitcher.php on line 20
+[18-Jun-2025 11:02:16 UTC] PHP Fatal error:  Trait "Symfony\Contracts\Translation\TranslatorTrait" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/IdentityTranslator.php on line 23
+[18-Jun-2025 11:03:20 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LoggingTranslator.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LoggingTranslator.php on line 22
+[18-Jun-2025 11:04:24 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatableInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatableMessage.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatableMessage.php on line 20
+[18-Jun-2025 11:05:27 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/PseudoLocalizationTranslator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/PseudoLocalizationTranslator.php on line 19
+[18-Jun-2025 11:06:31 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollectorTranslator.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollectorTranslator.php on line 22
+[18-Jun-2025 11:07:34 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\TranslatorBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatorBag.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatorBag.php on line 17
+[18-Jun-2025 11:08:36 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Translator.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Translator.php on line 34
+[25-Jun-2025 19:44:50 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollectorTranslator.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollectorTranslator.php on line 22
+[25-Jun-2025 19:44:50 UTC] PHP Fatal error:  Trait "Symfony\Contracts\Translation\TranslatorTrait" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/IdentityTranslator.php on line 23
+[25-Jun-2025 19:44:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\LocaleAwareInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LocaleSwitcher.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LocaleSwitcher.php on line 20
+[25-Jun-2025 19:44:52 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LoggingTranslator.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LoggingTranslator.php on line 22
+[25-Jun-2025 19:44:52 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\MessageCatalogueInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/MessageCatalogue.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/MessageCatalogue.php on line 20
+[25-Jun-2025 19:44:53 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/PseudoLocalizationTranslator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/PseudoLocalizationTranslator.php on line 19
+[25-Jun-2025 19:44:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatableInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatableMessage.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatableMessage.php on line 20
+[25-Jun-2025 19:44:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Translator.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Translator.php on line 34
+[25-Jun-2025 19:44:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\TranslatorBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatorBag.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatorBag.php on line 17
+[20-Aug-2025 03:48:40 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollectorTranslator.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/DataCollectorTranslator.php on line 22
+[20-Aug-2025 04:24:17 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/PseudoLocalizationTranslator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/PseudoLocalizationTranslator.php on line 19
+[20-Aug-2025 07:11:30 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\LocaleAwareInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LocaleSwitcher.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LocaleSwitcher.php on line 20
+[20-Aug-2025 07:12:41 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LoggingTranslator.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/LoggingTranslator.php on line 22
+[20-Aug-2025 14:09:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Translator.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/Translator.php on line 34
+[20-Aug-2025 16:29:01 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatableInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatableMessage.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatableMessage.php on line 20
+[20-Aug-2025 16:35:13 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\MessageCatalogueInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/MessageCatalogue.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/MessageCatalogue.php on line 20
+[20-Aug-2025 20:58:37 UTC] PHP Fatal error:  Trait "Symfony\Contracts\Translation\TranslatorTrait" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/IdentityTranslator.php on line 23
+[20-Aug-2025 23:01:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\TranslatorBagInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatorBag.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/translation/TranslatorBag.php on line 17

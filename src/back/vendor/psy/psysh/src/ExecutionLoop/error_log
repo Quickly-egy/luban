@@ -1,0 +1,48 @@
+[14-Jun-2025 14:34:29 UTC] PHP Fatal error:  Uncaught Error: Interface "Psy\ExecutionLoop\Listener" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/AbstractListener.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/AbstractListener.php on line 19
+[15-Jun-2025 23:02:06 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\ExecutionLoop\AbstractListener" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/RunkitReloader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/RunkitReloader.php on line 24
+[16-Jun-2025 13:27:09 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\ExecutionLoop\AbstractListener" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/ProcessForker.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/ProcessForker.php on line 24
+[25-Jun-2025 19:31:34 UTC] PHP Fatal error:  Uncaught Error: Interface "Psy\ExecutionLoop\Listener" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/AbstractListener.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/AbstractListener.php on line 19
+[25-Jun-2025 19:31:35 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\ExecutionLoop\AbstractListener" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/ProcessForker.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/ProcessForker.php on line 24
+[25-Jun-2025 19:31:35 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\ExecutionLoop\AbstractListener" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/RunkitReloader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/RunkitReloader.php on line 24
+[05-Jul-2025 02:21:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Psy\ExecutionLoop\Listener" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/AbstractListener.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/AbstractListener.php on line 19
+[05-Jul-2025 02:23:32 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\ExecutionLoop\AbstractListener" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/RunkitReloader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/RunkitReloader.php on line 24
+[05-Jul-2025 02:24:31 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\ExecutionLoop\AbstractListener" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/ProcessForker.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/ProcessForker.php on line 24
+[05-Jul-2025 02:34:40 UTC] PHP Fatal error:  Uncaught Error: Interface "Psy\ExecutionLoop\Listener" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/AbstractListener.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/AbstractListener.php on line 19
+[05-Jul-2025 02:35:44 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\ExecutionLoop\AbstractListener" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/RunkitReloader.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/RunkitReloader.php on line 24
+[05-Jul-2025 02:36:47 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\ExecutionLoop\AbstractListener" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/ProcessForker.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/ExecutionLoop/ProcessForker.php on line 24

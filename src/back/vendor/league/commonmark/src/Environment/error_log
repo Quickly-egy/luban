@@ -1,0 +1,48 @@
+[12-Jun-2025 08:25:09 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Config\ConfigurationProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/EnvironmentInterface.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/EnvironmentInterface.php on line 26
+[20-Jun-2025 21:13:42 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Environment\EnvironmentInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/Environment.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/Environment.php on line 47
+[24-Jun-2025 04:21:29 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Config\ConfigurationProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/EnvironmentBuilderInterface.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/EnvironmentBuilderInterface.php on line 28
+[25-Jun-2025 19:13:29 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Environment\EnvironmentInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/Environment.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/Environment.php on line 47
+[25-Jun-2025 19:13:29 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Config\ConfigurationProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/EnvironmentBuilderInterface.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/EnvironmentBuilderInterface.php on line 28
+[25-Jun-2025 19:13:30 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Config\ConfigurationProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/EnvironmentInterface.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/EnvironmentInterface.php on line 26
+[01-Jul-2025 05:34:24 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Config\ConfigurationProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/EnvironmentInterface.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/EnvironmentInterface.php on line 26
+[01-Jul-2025 05:35:01 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Environment\EnvironmentInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/Environment.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/Environment.php on line 47
+[01-Jul-2025 05:36:04 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Config\ConfigurationProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/EnvironmentBuilderInterface.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/EnvironmentBuilderInterface.php on line 28
+[01-Jul-2025 05:46:48 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Config\ConfigurationProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/EnvironmentInterface.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/EnvironmentInterface.php on line 26
+[01-Jul-2025 05:47:32 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Environment\EnvironmentInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/Environment.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/Environment.php on line 47
+[01-Jul-2025 05:48:32 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Config\ConfigurationProviderInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/EnvironmentBuilderInterface.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Environment/EnvironmentBuilderInterface.php on line 28

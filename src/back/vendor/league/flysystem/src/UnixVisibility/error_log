@@ -1,0 +1,8 @@
+[23-Jun-2025 02:11:13 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Flysystem\UnixVisibility\VisibilityConverter" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/flysystem/src/UnixVisibility/PortableVisibilityConverter.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/flysystem/src/UnixVisibility/PortableVisibilityConverter.php on line 10
+[25-Jun-2025 19:16:37 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Flysystem\UnixVisibility\VisibilityConverter" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/flysystem/src/UnixVisibility/PortableVisibilityConverter.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/flysystem/src/UnixVisibility/PortableVisibilityConverter.php on line 10

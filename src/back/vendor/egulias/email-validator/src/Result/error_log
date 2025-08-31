@@ -1,0 +1,64 @@
+[16-Jun-2025 08:39:52 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Result\InvalidEmail" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/MultipleErrors.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/MultipleErrors.php on line 11
+[17-Jun-2025 04:38:53 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Result\InvalidEmail" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/SpoofEmail.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/SpoofEmail.php on line 6
+[17-Jun-2025 16:45:19 UTC] PHP Fatal error:  Uncaught Error: Interface "Egulias\EmailValidator\Result\Result" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/ValidEmail.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/ValidEmail.php on line 5
+[20-Jun-2025 13:49:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Egulias\EmailValidator\Result\Result" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/InvalidEmail.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/InvalidEmail.php on line 7
+[22-Jun-2025 16:08:57 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Result\InvalidEmail" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/MultipleErrors.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/MultipleErrors.php on line 11
+[22-Jun-2025 16:11:02 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Result\InvalidEmail" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/SpoofEmail.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/SpoofEmail.php on line 6
+[22-Jun-2025 16:20:23 UTC] PHP Fatal error:  Uncaught Error: Interface "Egulias\EmailValidator\Result\Result" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/ValidEmail.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/ValidEmail.php on line 5
+[22-Jun-2025 16:24:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Egulias\EmailValidator\Result\Result" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/InvalidEmail.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/InvalidEmail.php on line 7
+[22-Jun-2025 16:35:43 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Result\InvalidEmail" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/MultipleErrors.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/MultipleErrors.php on line 11
+[22-Jun-2025 16:45:59 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Result\InvalidEmail" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/SpoofEmail.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/SpoofEmail.php on line 6
+[22-Jun-2025 16:47:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Egulias\EmailValidator\Result\Result" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/ValidEmail.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/ValidEmail.php on line 5
+[22-Jun-2025 16:51:16 UTC] PHP Fatal error:  Uncaught Error: Interface "Egulias\EmailValidator\Result\Result" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/InvalidEmail.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/InvalidEmail.php on line 7
+[25-Jun-2025 18:55:22 UTC] PHP Fatal error:  Uncaught Error: Interface "Egulias\EmailValidator\Result\Result" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/InvalidEmail.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/InvalidEmail.php on line 7
+[25-Jun-2025 18:55:23 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Result\InvalidEmail" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/MultipleErrors.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/MultipleErrors.php on line 11
+[25-Jun-2025 18:55:23 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Result\InvalidEmail" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/SpoofEmail.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/SpoofEmail.php on line 6
+[25-Jun-2025 18:55:24 UTC] PHP Fatal error:  Uncaught Error: Interface "Egulias\EmailValidator\Result\Result" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/ValidEmail.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/egulias/email-validator/src/Result/ValidEmail.php on line 5

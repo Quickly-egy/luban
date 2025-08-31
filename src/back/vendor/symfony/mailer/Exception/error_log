@@ -1,0 +1,180 @@
+[10-Jun-2025 09:09:37 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\TransportException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnexpectedResponseException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnexpectedResponseException.php on line 14
+[10-Jun-2025 09:09:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\InvalidArgumentException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/IncompleteDsnException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/IncompleteDsnException.php on line 17
+[10-Jun-2025 09:10:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\TransportException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/HttpTransportException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/HttpTransportException.php on line 19
+[10-Jun-2025 09:11:30 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\RuntimeException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportException.php on line 17
+[10-Jun-2025 09:13:35 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/InvalidArgumentException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/InvalidArgumentException.php on line 17
+[10-Jun-2025 09:15:34 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/LogicException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/LogicException.php on line 17
+[10-Jun-2025 09:17:37 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/RuntimeException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/RuntimeException.php on line 17
+[10-Jun-2025 09:18:42 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportExceptionInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportExceptionInterface.php on line 17
+[10-Jun-2025 09:19:44 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\LogicException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnsupportedSchemeException.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnsupportedSchemeException.php on line 20
+[25-Jun-2025 19:42:07 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\TransportException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/HttpTransportException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/HttpTransportException.php on line 19
+[25-Jun-2025 19:42:07 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\InvalidArgumentException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/IncompleteDsnException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/IncompleteDsnException.php on line 17
+[25-Jun-2025 19:42:08 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/InvalidArgumentException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/InvalidArgumentException.php on line 17
+[25-Jun-2025 19:42:08 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/LogicException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/LogicException.php on line 17
+[25-Jun-2025 19:42:09 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/RuntimeException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/RuntimeException.php on line 17
+[25-Jun-2025 19:42:09 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\RuntimeException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportException.php on line 17
+[25-Jun-2025 19:42:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportExceptionInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportExceptionInterface.php on line 17
+[25-Jun-2025 19:42:10 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\TransportException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnexpectedResponseException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnexpectedResponseException.php on line 14
+[25-Jun-2025 19:42:11 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\LogicException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnsupportedSchemeException.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnsupportedSchemeException.php on line 20
+[26-Jun-2025 08:27:36 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\TransportException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnexpectedResponseException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnexpectedResponseException.php on line 14
+[26-Jun-2025 08:27:41 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\InvalidArgumentException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/IncompleteDsnException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/IncompleteDsnException.php on line 17
+[26-Jun-2025 08:28:35 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\TransportException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/HttpTransportException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/HttpTransportException.php on line 19
+[26-Jun-2025 08:29:13 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\RuntimeException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportException.php on line 17
+[26-Jun-2025 08:30:18 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/InvalidArgumentException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/InvalidArgumentException.php on line 17
+[26-Jun-2025 08:32:24 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/RuntimeException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/RuntimeException.php on line 17
+[26-Jun-2025 08:33:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/LogicException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/LogicException.php on line 17
+[26-Jun-2025 08:35:33 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\LogicException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnsupportedSchemeException.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnsupportedSchemeException.php on line 20
+[26-Jun-2025 08:36:35 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportExceptionInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportExceptionInterface.php on line 17
+[26-Jun-2025 08:47:01 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\TransportException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnexpectedResponseException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnexpectedResponseException.php on line 14
+[26-Jun-2025 08:47:21 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\InvalidArgumentException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/IncompleteDsnException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/IncompleteDsnException.php on line 17
+[26-Jun-2025 08:48:18 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\TransportException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/HttpTransportException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/HttpTransportException.php on line 19
+[26-Jun-2025 08:49:24 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\RuntimeException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportException.php on line 17
+[26-Jun-2025 08:51:30 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/InvalidArgumentException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/InvalidArgumentException.php on line 17
+[26-Jun-2025 08:52:31 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/LogicException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/LogicException.php on line 17
+[26-Jun-2025 08:54:34 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/RuntimeException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/RuntimeException.php on line 17
+[26-Jun-2025 08:55:39 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportExceptionInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportExceptionInterface.php on line 17
+[26-Jun-2025 08:56:39 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\LogicException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnsupportedSchemeException.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnsupportedSchemeException.php on line 20
+[26-Jun-2025 09:06:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\TransportException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnexpectedResponseException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnexpectedResponseException.php on line 14
+[26-Jun-2025 09:07:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\TransportException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/HttpTransportException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/HttpTransportException.php on line 19
+[26-Jun-2025 09:08:16 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\InvalidArgumentException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/IncompleteDsnException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/IncompleteDsnException.php on line 17
+[26-Jun-2025 09:09:20 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\RuntimeException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportException.php on line 17
+[26-Jun-2025 09:10:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/InvalidArgumentException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/InvalidArgumentException.php on line 17
+[26-Jun-2025 09:11:31 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/RuntimeException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/RuntimeException.php on line 17
+[26-Jun-2025 09:12:34 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/LogicException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/LogicException.php on line 17
+[26-Jun-2025 09:13:38 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportExceptionInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/TransportExceptionInterface.php on line 17
+[26-Jun-2025 09:14:44 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\LogicException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnsupportedSchemeException.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Exception/UnsupportedSchemeException.php on line 20

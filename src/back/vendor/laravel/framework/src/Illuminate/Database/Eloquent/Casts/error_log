@@ -1,0 +1,32 @@
+[25-Jun-2025 19:05:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Arrayable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Casts/ArrayObject.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Casts/ArrayObject.php on line 15
+[25-Jun-2025 19:05:49 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Database\Eloquent\Castable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Casts/AsArrayObject.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Casts/AsArrayObject.php on line 8
+[25-Jun-2025 19:05:49 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Database\Eloquent\Castable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Casts/AsCollection.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Casts/AsCollection.php on line 9
+[25-Jun-2025 19:05:50 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Database\Eloquent\Castable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Casts/AsEncryptedArrayObject.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Casts/AsEncryptedArrayObject.php on line 9
+[25-Jun-2025 19:05:50 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Database\Eloquent\Castable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Casts/AsEncryptedCollection.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Casts/AsEncryptedCollection.php on line 10
+[25-Jun-2025 19:05:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Database\Eloquent\Castable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Casts/AsEnumArrayObject.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Casts/AsEnumArrayObject.php on line 10
+[25-Jun-2025 19:05:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Database\Eloquent\Castable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Casts/AsEnumCollection.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Casts/AsEnumCollection.php on line 10
+[25-Jun-2025 19:05:52 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Database\Eloquent\Castable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Casts/AsStringable.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Casts/AsStringable.php on line 9

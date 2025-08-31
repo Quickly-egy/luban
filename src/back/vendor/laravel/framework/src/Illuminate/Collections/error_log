@@ -1,0 +1,51 @@
+[13-Jun-2025 14:57:49 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Arrayable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Enumerable.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Enumerable.php on line 20
+[13-Jun-2025 15:02:54 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Arr.php on line 10
+[13-Jun-2025 20:27:43 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\EnumeratesValues" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Collection.php on line 20
+[15-Jun-2025 01:24:06 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\EnumeratesValues" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/LazyCollection.php on line 23
+[21-Jun-2025 17:42:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Arrayable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Enumerable.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Enumerable.php on line 20
+[21-Jun-2025 17:50:23 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Arr.php on line 10
+[21-Jun-2025 17:54:42 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\EnumeratesValues" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Collection.php on line 20
+[21-Jun-2025 18:04:15 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\EnumeratesValues" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/LazyCollection.php on line 23
+[21-Jun-2025 18:22:34 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Arrayable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Enumerable.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Enumerable.php on line 20
+[21-Jun-2025 18:23:09 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Arr.php on line 10
+[21-Jun-2025 18:30:26 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\EnumeratesValues" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Collection.php on line 20
+[21-Jun-2025 18:36:40 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Arrayable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Enumerable.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Enumerable.php on line 20
+[21-Jun-2025 18:37:45 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Arr.php on line 10
+[21-Jun-2025 18:40:59 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\EnumeratesValues" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/LazyCollection.php on line 23
+[21-Jun-2025 18:54:49 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Arrayable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Enumerable.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Enumerable.php on line 20
+[21-Jun-2025 18:55:06 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Arr.php on line 10
+[21-Jun-2025 18:57:01 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\EnumeratesValues" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Collection.php on line 20
+[21-Jun-2025 19:00:08 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\EnumeratesValues" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/LazyCollection.php on line 23
+[25-Jun-2025 19:03:46 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Arr.php on line 10
+[25-Jun-2025 19:03:46 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\EnumeratesValues" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Collection.php on line 20
+[25-Jun-2025 19:03:47 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Arrayable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Enumerable.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Enumerable.php on line 20
+[25-Jun-2025 19:03:48 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\EnumeratesValues" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/LazyCollection.php on line 23
+[29-Jun-2025 14:01:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Arrayable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Enumerable.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Enumerable.php on line 20
+[29-Jun-2025 14:12:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Support\Arrayable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Enumerable.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Enumerable.php on line 20
+[29-Jun-2025 14:38:31 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Macroable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Arr.php on line 10
+[29-Jun-2025 15:01:32 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\EnumeratesValues" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/Collection.php on line 20
+[29-Jun-2025 15:36:56 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\EnumeratesValues" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Collections/LazyCollection.php on line 23

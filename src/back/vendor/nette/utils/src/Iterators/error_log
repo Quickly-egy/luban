@@ -1,0 +1,2 @@
+[19-Jun-2025 04:57:15 UTC] PHP Fatal error:  Trait "Nette\SmartObject" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nette/utils/src/Iterators/CachingIterator.php on line 27
+[25-Jun-2025 19:22:38 UTC] PHP Fatal error:  Trait "Nette\SmartObject" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nette/utils/src/Iterators/CachingIterator.php on line 27

@@ -1,0 +1,8 @@
+[15-Jun-2025 18:47:15 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Session\Storage\Proxy\AbstractProxy" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Storage/Proxy/SessionHandlerProxy.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Storage/Proxy/SessionHandlerProxy.php on line 19
+[25-Jun-2025 19:40:22 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Session\Storage\Proxy\AbstractProxy" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Storage/Proxy/SessionHandlerProxy.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/http-foundation/Session/Storage/Proxy/SessionHandlerProxy.php on line 19

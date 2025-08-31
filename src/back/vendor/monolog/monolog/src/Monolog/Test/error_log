@@ -1,0 +1,4 @@
+[25-Jun-2025 19:19:04 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/monolog/monolog/src/Monolog/Test/TestCase.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/monolog/monolog/src/Monolog/Test/TestCase.php on line 28

@@ -1,0 +1,40 @@
+[25-Jun-2025 19:04:35 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Bus\Dispatcher" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php on line 5
+[26-Jun-2025 01:07:33 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Bus\Dispatcher" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php on line 5
+[27-Jun-2025 08:27:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Bus\Dispatcher" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php on line 5
+[27-Jun-2025 09:14:17 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Bus\Dispatcher" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php on line 5
+[27-Jun-2025 11:01:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Bus\Dispatcher" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php on line 5
+[27-Jun-2025 11:25:52 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Bus\Dispatcher" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php on line 5
+[27-Jun-2025 13:32:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Bus\Dispatcher" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php on line 5
+[27-Jun-2025 13:41:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Bus\Dispatcher" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php on line 5
+[30-Jun-2025 05:48:29 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Bus\Dispatcher" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php on line 5
+[30-Jun-2025 05:58:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Bus\Dispatcher" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Contracts/Bus/QueueingDispatcher.php on line 5

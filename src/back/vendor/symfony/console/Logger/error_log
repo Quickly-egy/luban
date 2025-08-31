@@ -1,0 +1,52 @@
+[10-Jun-2025 01:48:48 UTC] PHP Fatal error:  Uncaught Error: Class "Psr\Log\AbstractLogger" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php on line 27
+[25-Jun-2025 07:44:51 UTC] PHP Fatal error:  Uncaught Error: Class "Psr\Log\AbstractLogger" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php on line 27
+[25-Jun-2025 07:54:48 UTC] PHP Fatal error:  Uncaught Error: Class "Psr\Log\AbstractLogger" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php on line 27
+[25-Jun-2025 08:04:12 UTC] PHP Fatal error:  Uncaught Error: Class "Psr\Log\AbstractLogger" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php on line 27
+[25-Jun-2025 08:21:52 UTC] PHP Fatal error:  Uncaught Error: Class "Psr\Log\AbstractLogger" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php on line 27
+[25-Jun-2025 09:00:14 UTC] PHP Fatal error:  Uncaught Error: Class "Psr\Log\AbstractLogger" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php on line 27
+[25-Jun-2025 19:38:03 UTC] PHP Fatal error:  Uncaught Error: Class "Psr\Log\AbstractLogger" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php on line 27
+[29-Jun-2025 19:20:35 UTC] PHP Fatal error:  Uncaught Error: Class "Psr\Log\AbstractLogger" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php on line 27
+[29-Jun-2025 19:42:19 UTC] PHP Fatal error:  Uncaught Error: Class "Psr\Log\AbstractLogger" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php on line 27
+[29-Jun-2025 19:53:39 UTC] PHP Fatal error:  Uncaught Error: Class "Psr\Log\AbstractLogger" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php on line 27
+[29-Jun-2025 20:13:21 UTC] PHP Fatal error:  Uncaught Error: Class "Psr\Log\AbstractLogger" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php on line 27
+[29-Jun-2025 20:47:00 UTC] PHP Fatal error:  Uncaught Error: Class "Psr\Log\AbstractLogger" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php on line 27
+[29-Jun-2025 21:16:13 UTC] PHP Fatal error:  Uncaught Error: Class "Psr\Log\AbstractLogger" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Logger/ConsoleLogger.php on line 27

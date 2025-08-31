@@ -1,0 +1,16 @@
+[18-Jun-2025 03:35:11 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\AbstractTranslator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/TranslatorStrongType.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/TranslatorStrongType.php on line 17
+[18-Jun-2025 03:36:35 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\AbstractTranslator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/TranslatorWeakType.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/TranslatorWeakType.php on line 15
+[25-Jun-2025 19:19:30 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\AbstractTranslator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/TranslatorStrongType.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/TranslatorStrongType.php on line 17
+[25-Jun-2025 19:19:30 UTC] PHP Fatal error:  Uncaught Error: Class "Carbon\AbstractTranslator" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/TranslatorWeakType.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/nesbot/carbon/lazy/Carbon/TranslatorWeakType.php on line 15

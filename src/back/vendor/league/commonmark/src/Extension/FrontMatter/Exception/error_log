@@ -1,0 +1,8 @@
+[25-Jun-2025 19:14:56 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Exception\CommonMarkException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/FrontMatter/Exception/InvalidFrontMatterException.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/FrontMatter/Exception/InvalidFrontMatterException.php on line 18
+[02-Jul-2025 11:26:00 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Exception\CommonMarkException" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/FrontMatter/Exception/InvalidFrontMatterException.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/league/commonmark/src/Extension/FrontMatter/Exception/InvalidFrontMatterException.php on line 18

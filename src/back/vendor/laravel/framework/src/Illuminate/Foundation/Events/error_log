@@ -1,0 +1,2 @@
+[25-Jun-2025 19:07:49 UTC] PHP Fatal error:  Trait "Illuminate\Foundation\Events\Dispatchable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Events/PublishingStubs.php on line 5
+[30-Jun-2025 09:08:30 UTC] PHP Fatal error:  Trait "Illuminate\Foundation\Events\Dispatchable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Foundation/Events/PublishingStubs.php on line 5

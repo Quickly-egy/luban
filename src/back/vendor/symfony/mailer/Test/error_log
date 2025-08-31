@@ -1,0 +1,28 @@
+[09-Jun-2025 00:10:44 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/TransportFactoryTestCase.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/TransportFactoryTestCase.php on line 29
+[14-Jun-2025 02:44:09 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/TransportFactoryTestCase.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/TransportFactoryTestCase.php on line 29
+[14-Jun-2025 02:57:18 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/TransportFactoryTestCase.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/TransportFactoryTestCase.php on line 29
+[14-Jun-2025 03:10:11 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/TransportFactoryTestCase.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/TransportFactoryTestCase.php on line 29
+[14-Jun-2025 03:22:48 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/TransportFactoryTestCase.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/TransportFactoryTestCase.php on line 29
+[14-Jun-2025 03:32:39 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/TransportFactoryTestCase.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/TransportFactoryTestCase.php on line 29
+[25-Jun-2025 19:42:14 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/TransportFactoryTestCase.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/mailer/Test/TransportFactoryTestCase.php on line 29

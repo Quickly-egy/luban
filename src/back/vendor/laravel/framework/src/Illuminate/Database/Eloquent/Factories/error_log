@@ -1,0 +1,10 @@
+[24-Jun-2025 06:43:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Sequence" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Factories/CrossJoinSequence.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Factories/CrossJoinSequence.php on line 7
+[25-Jun-2025 19:05:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Factories\Sequence" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Factories/CrossJoinSequence.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Factories/CrossJoinSequence.php on line 7
+[25-Jun-2025 19:05:56 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Conditionable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Factories/Factory.php on line 26
+[02-Jul-2025 08:42:13 UTC] PHP Fatal error:  Trait "Illuminate\Support\Traits\Conditionable" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Factories/Factory.php on line 26

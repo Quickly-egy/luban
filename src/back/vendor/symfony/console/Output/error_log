@@ -1,0 +1,168 @@
+[10-Jun-2025 01:33:40 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/TrimmedBufferOutput.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/TrimmedBufferOutput.php on line 22
+[10-Jun-2025 01:35:49 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutputInterface.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutputInterface.php on line 20
+[10-Jun-2025 01:37:53 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleSectionOutput.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleSectionOutput.php on line 22
+[10-Jun-2025 01:38:56 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutput.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutput.php on line 30
+[10-Jun-2025 01:42:04 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/BufferedOutput.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/BufferedOutput.php on line 17
+[10-Jun-2025 01:51:44 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/StreamOutput.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/StreamOutput.php on line 30
+[10-Jun-2025 01:56:43 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/NullOutput.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/NullOutput.php on line 25
+[11-Jun-2025 05:04:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/Output.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/Output.php on line 30
+[25-Jun-2025 02:52:43 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/TrimmedBufferOutput.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/TrimmedBufferOutput.php on line 22
+[25-Jun-2025 02:52:44 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutputInterface.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutputInterface.php on line 20
+[25-Jun-2025 02:52:48 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleSectionOutput.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleSectionOutput.php on line 22
+[25-Jun-2025 02:52:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutput.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutput.php on line 30
+[25-Jun-2025 03:06:00 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/BufferedOutput.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/BufferedOutput.php on line 17
+[25-Jun-2025 03:08:02 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/StreamOutput.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/StreamOutput.php on line 30
+[25-Jun-2025 03:11:07 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/NullOutput.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/NullOutput.php on line 25
+[25-Jun-2025 03:21:43 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/Output.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/Output.php on line 30
+[25-Jun-2025 03:29:49 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/Output.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/Output.php on line 30
+[25-Jun-2025 03:31:17 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutputInterface.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutputInterface.php on line 20
+[25-Jun-2025 03:32:13 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/TrimmedBufferOutput.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/TrimmedBufferOutput.php on line 22
+[25-Jun-2025 03:39:33 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleSectionOutput.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleSectionOutput.php on line 22
+[25-Jun-2025 03:44:43 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutput.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutput.php on line 30
+[25-Jun-2025 03:47:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/BufferedOutput.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/BufferedOutput.php on line 17
+[25-Jun-2025 03:49:56 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/StreamOutput.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/StreamOutput.php on line 30
+[25-Jun-2025 03:58:15 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/BufferedOutput.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/BufferedOutput.php on line 17
+[25-Jun-2025 04:00:23 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/NullOutput.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/NullOutput.php on line 25
+[25-Jun-2025 04:07:42 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/Output.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/Output.php on line 30
+[25-Jun-2025 19:38:05 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/BufferedOutput.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/BufferedOutput.php on line 17
+[25-Jun-2025 19:38:06 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutput.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutput.php on line 30
+[25-Jun-2025 19:38:06 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutputInterface.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutputInterface.php on line 20
+[25-Jun-2025 19:38:07 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleSectionOutput.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleSectionOutput.php on line 22
+[25-Jun-2025 19:38:08 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/NullOutput.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/NullOutput.php on line 25
+[25-Jun-2025 19:38:08 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/Output.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/Output.php on line 30
+[25-Jun-2025 19:38:09 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/StreamOutput.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/StreamOutput.php on line 30
+[25-Jun-2025 19:38:09 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/TrimmedBufferOutput.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/TrimmedBufferOutput.php on line 22
+[29-Jun-2025 19:13:11 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/TrimmedBufferOutput.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/TrimmedBufferOutput.php on line 22
+[29-Jun-2025 19:14:16 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutputInterface.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutputInterface.php on line 20
+[29-Jun-2025 19:15:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleSectionOutput.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleSectionOutput.php on line 22
+[29-Jun-2025 19:17:22 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutput.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/ConsoleOutput.php on line 30
+[29-Jun-2025 19:18:26 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/BufferedOutput.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/BufferedOutput.php on line 17
+[29-Jun-2025 19:22:40 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/StreamOutput.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/StreamOutput.php on line 30
+[29-Jun-2025 19:25:39 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/NullOutput.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/NullOutput.php on line 25
+[29-Jun-2025 19:29:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/Output.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Output/Output.php on line 30

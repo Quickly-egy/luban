@@ -1,0 +1,124 @@
+[10-Jun-2025 04:33:35 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterStyleInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyle.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyle.php on line 21
+[10-Jun-2025 04:33:40 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatter.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatter.php on line 17
+[10-Jun-2025 04:41:11 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\WrappableOutputFormatterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatter.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatter.php on line 24
+[10-Jun-2025 04:48:27 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterStyleInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatterStyle.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatterStyle.php on line 17
+[10-Jun-2025 04:49:23 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Service\ResetInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyleStack.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyleStack.php on line 20
+[10-Jun-2025 04:51:28 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/WrappableOutputFormatterInterface.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/WrappableOutputFormatterInterface.php on line 19
+[25-Jun-2025 19:37:49 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatter.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatter.php on line 17
+[25-Jun-2025 19:37:49 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterStyleInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatterStyle.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatterStyle.php on line 17
+[25-Jun-2025 19:37:50 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\WrappableOutputFormatterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatter.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatter.php on line 24
+[25-Jun-2025 19:37:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterStyleInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyle.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyle.php on line 21
+[25-Jun-2025 19:37:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Service\ResetInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyleStack.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyleStack.php on line 20
+[25-Jun-2025 19:37:52 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/WrappableOutputFormatterInterface.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/WrappableOutputFormatterInterface.php on line 19
+[27-Jun-2025 18:47:40 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterStyleInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyle.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyle.php on line 21
+[27-Jun-2025 18:47:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatter.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatter.php on line 17
+[27-Jun-2025 18:48:46 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\WrappableOutputFormatterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatter.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatter.php on line 24
+[27-Jun-2025 18:49:52 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterStyleInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatterStyle.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatterStyle.php on line 17
+[27-Jun-2025 18:50:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Service\ResetInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyleStack.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyleStack.php on line 20
+[27-Jun-2025 18:51:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/WrappableOutputFormatterInterface.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/WrappableOutputFormatterInterface.php on line 19
+[27-Jun-2025 19:02:08 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatter.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatter.php on line 17
+[27-Jun-2025 19:02:29 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterStyleInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyle.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyle.php on line 21
+[27-Jun-2025 19:03:30 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\WrappableOutputFormatterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatter.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatter.php on line 24
+[27-Jun-2025 19:04:34 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterStyleInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatterStyle.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatterStyle.php on line 17
+[27-Jun-2025 19:05:34 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Service\ResetInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyleStack.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyleStack.php on line 20
+[27-Jun-2025 19:06:35 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/WrappableOutputFormatterInterface.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/WrappableOutputFormatterInterface.php on line 19
+[29-Jun-2025 23:30:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterStyleInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyle.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyle.php on line 21
+[29-Jun-2025 23:32:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatter.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatter.php on line 17
+[29-Jun-2025 23:33:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\WrappableOutputFormatterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatter.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatter.php on line 24
+[29-Jun-2025 23:37:09 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterStyleInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatterStyle.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/NullOutputFormatterStyle.php on line 17
+[29-Jun-2025 23:38:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Service\ResetInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyleStack.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyleStack.php on line 20
+[29-Jun-2025 23:39:11 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Formatter\OutputFormatterInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/WrappableOutputFormatterInterface.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/WrappableOutputFormatterInterface.php on line 19
+[29-Jun-2025 23:48:41 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Service\ResetInterface" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyleStack.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/symfony/console/Formatter/OutputFormatterStyleStack.php on line 20

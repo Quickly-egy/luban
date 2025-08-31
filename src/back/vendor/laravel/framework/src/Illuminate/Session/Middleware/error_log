@@ -1,0 +1,8 @@
+[23-Jun-2025 23:05:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Session\Middleware\AuthenticatesSessions" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Session/Middleware/AuthenticateSession.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Session/Middleware/AuthenticateSession.php on line 10
+[25-Jun-2025 19:10:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Session\Middleware\AuthenticatesSessions" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Session/Middleware/AuthenticateSession.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Session/Middleware/AuthenticateSession.php on line 10

@@ -1,0 +1,240 @@
+[19-Jun-2025 08:54:06 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ThrowUpCommand.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ThrowUpCommand.php on line 30
+[19-Jun-2025 08:56:14 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/HistoryCommand.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/HistoryCommand.php on line 27
+[19-Jun-2025 08:57:20 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/BufferCommand.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/BufferCommand.php on line 24
+[19-Jun-2025 08:59:24 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/EditCommand.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/EditCommand.php on line 22
+[19-Jun-2025 22:45:22 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ReflectingCommand.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ReflectingCommand.php on line 29
+[20-Jun-2025 04:43:42 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ClearCommand.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ClearCommand.php on line 22
+[20-Jun-2025 04:45:13 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/HelpCommand.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/HelpCommand.php on line 24
+[20-Jun-2025 04:57:42 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\ReflectingCommand" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/DumpCommand.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/DumpCommand.php on line 28
+[20-Jun-2025 07:56:11 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/WhereamiCommand.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/WhereamiCommand.php on line 24
+[20-Jun-2025 13:27:07 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\ReflectingCommand" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ShowCommand.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ShowCommand.php on line 27
+[20-Jun-2025 13:30:13 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TraceCommand.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TraceCommand.php on line 24
+[20-Jun-2025 13:34:51 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\ReflectingCommand" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ListCommand.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ListCommand.php on line 36
+[20-Jun-2025 13:41:37 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ExitCommand.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ExitCommand.php on line 23
+[20-Jun-2025 13:42:43 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand.php on line 25
+[20-Jun-2025 14:24:49 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/PsyVersionCommand.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/PsyVersionCommand.php on line 20
+[20-Jun-2025 19:58:50 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/SudoCommand.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/SudoCommand.php on line 25
+[21-Jun-2025 00:28:07 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\ReflectingCommand" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/DocCommand.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/DocCommand.php on line 27
+[21-Jun-2025 02:13:13 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ParseCommand.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ParseCommand.php on line 30
+[22-Jun-2025 01:27:09 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\TraceCommand" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/WtfCommand.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/WtfCommand.php on line 26
+[23-Jun-2025 00:01:16 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/Command.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/Command.php on line 24
+[25-Jun-2025 19:31:13 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/BufferCommand.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/BufferCommand.php on line 24
+[25-Jun-2025 19:31:13 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ClearCommand.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ClearCommand.php on line 22
+[25-Jun-2025 19:31:14 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/Command.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/Command.php on line 24
+[25-Jun-2025 19:31:14 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\ReflectingCommand" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/DocCommand.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/DocCommand.php on line 27
+[25-Jun-2025 19:31:15 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\ReflectingCommand" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/DumpCommand.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/DumpCommand.php on line 28
+[25-Jun-2025 19:31:15 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/EditCommand.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/EditCommand.php on line 22
+[25-Jun-2025 19:31:16 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ExitCommand.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ExitCommand.php on line 23
+[25-Jun-2025 19:31:17 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/HelpCommand.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/HelpCommand.php on line 24
+[25-Jun-2025 19:31:17 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/HistoryCommand.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/HistoryCommand.php on line 27
+[25-Jun-2025 19:31:18 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\ReflectingCommand" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ListCommand.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ListCommand.php on line 36
+[25-Jun-2025 19:31:18 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ParseCommand.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ParseCommand.php on line 30
+[25-Jun-2025 19:31:19 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/PsyVersionCommand.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/PsyVersionCommand.php on line 20
+[25-Jun-2025 19:31:19 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ReflectingCommand.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ReflectingCommand.php on line 29
+[25-Jun-2025 19:31:20 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\ReflectingCommand" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ShowCommand.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ShowCommand.php on line 27
+[25-Jun-2025 19:31:20 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/SudoCommand.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/SudoCommand.php on line 25
+[25-Jun-2025 19:31:21 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ThrowUpCommand.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ThrowUpCommand.php on line 30
+[25-Jun-2025 19:31:21 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand.php on line 25
+[25-Jun-2025 19:31:22 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TraceCommand.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TraceCommand.php on line 24
+[25-Jun-2025 19:31:22 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/WhereamiCommand.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/WhereamiCommand.php on line 24
+[25-Jun-2025 19:31:23 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\TraceCommand" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/WtfCommand.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/WtfCommand.php on line 26
+[22-Aug-2025 04:58:33 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ExitCommand.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ExitCommand.php on line 23
+[22-Aug-2025 05:20:40 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/BufferCommand.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/BufferCommand.php on line 24
+[22-Aug-2025 05:22:41 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/EditCommand.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/EditCommand.php on line 22
+[22-Aug-2025 06:14:50 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ReflectingCommand.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ReflectingCommand.php on line 29
+[22-Aug-2025 06:14:53 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/SudoCommand.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/SudoCommand.php on line 25
+[22-Aug-2025 06:15:14 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/Command.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/Command.php on line 24
+[22-Aug-2025 06:55:01 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\ReflectingCommand" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/DocCommand.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/DocCommand.php on line 27
+[22-Aug-2025 10:31:37 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/PsyVersionCommand.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/PsyVersionCommand.php on line 20
+[22-Aug-2025 11:30:49 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/WhereamiCommand.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/WhereamiCommand.php on line 24
+[22-Aug-2025 12:22:49 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TraceCommand.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TraceCommand.php on line 24
+[22-Aug-2025 13:25:18 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/HelpCommand.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/HelpCommand.php on line 24
+[22-Aug-2025 13:59:25 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\ReflectingCommand" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ListCommand.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ListCommand.php on line 36
+[22-Aug-2025 15:57:20 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ClearCommand.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ClearCommand.php on line 22
+[22-Aug-2025 16:20:35 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ThrowUpCommand.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ThrowUpCommand.php on line 30
+[22-Aug-2025 17:00:36 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/TimeitCommand.php on line 25
+[22-Aug-2025 18:54:44 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\ReflectingCommand" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/DumpCommand.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/DumpCommand.php on line 28
+[22-Aug-2025 18:55:28 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/HistoryCommand.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/HistoryCommand.php on line 27
+[22-Aug-2025 21:08:47 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\Command" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ParseCommand.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ParseCommand.php on line 30
+[22-Aug-2025 23:30:11 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\TraceCommand" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/WtfCommand.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/WtfCommand.php on line 26
+[22-Aug-2025 23:30:15 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\Command\ReflectingCommand" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ShowCommand.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/psy/psysh/src/Command/ShowCommand.php on line 27

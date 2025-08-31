@@ -1,0 +1,88 @@
+[21-Jun-2025 00:06:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Events\ConnectionEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/TransactionCommitting.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/TransactionCommitting.php on line 5
+[21-Jun-2025 00:31:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Events\ConnectionEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/TransactionCommitted.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/TransactionCommitted.php on line 5
+[22-Jun-2025 00:12:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Events\ConnectionEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/ConnectionEstablished.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/ConnectionEstablished.php on line 5
+[22-Jun-2025 00:58:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Events\ConnectionEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/TransactionBeginning.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/TransactionBeginning.php on line 5
+[22-Jun-2025 23:35:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Events\ConnectionEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/TransactionRolledBack.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/TransactionRolledBack.php on line 5
+[23-Jun-2025 22:40:12 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Database\Events\MigrationEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/DatabaseRefreshed.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/DatabaseRefreshed.php on line 7
+[25-Jun-2025 19:06:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Events\ConnectionEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/ConnectionEstablished.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/ConnectionEstablished.php on line 5
+[25-Jun-2025 19:06:07 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Database\Events\MigrationEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/DatabaseRefreshed.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/DatabaseRefreshed.php on line 7
+[25-Jun-2025 19:06:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Events\MigrationEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationEnded.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationEnded.php on line 5
+[25-Jun-2025 19:06:09 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Database\Events\MigrationEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationEvent.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationEvent.php on line 8
+[25-Jun-2025 19:06:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Events\MigrationsEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationsEnded.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationsEnded.php on line 5
+[25-Jun-2025 19:06:09 UTC] PHP Fatal error:  Uncaught Error: Interface "Illuminate\Contracts\Database\Events\MigrationEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationsEvent.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationsEvent.php on line 7
+[25-Jun-2025 19:06:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Events\MigrationsEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationsStarted.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationsStarted.php on line 5
+[25-Jun-2025 19:06:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Events\MigrationEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationStarted.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationStarted.php on line 5
+[25-Jun-2025 19:06:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Events\ConnectionEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/TransactionBeginning.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/TransactionBeginning.php on line 5
+[25-Jun-2025 19:06:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Events\ConnectionEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/TransactionCommitted.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/TransactionCommitted.php on line 5
+[25-Jun-2025 19:06:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Events\ConnectionEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/TransactionCommitting.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/TransactionCommitting.php on line 5
+[25-Jun-2025 19:06:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Events\ConnectionEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/TransactionRolledBack.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/TransactionRolledBack.php on line 5
+[02-Jul-2025 09:58:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Events\MigrationsEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationsEnded.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationsEnded.php on line 5
+[02-Jul-2025 10:09:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Events\MigrationEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationEnded.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationEnded.php on line 5
+[02-Jul-2025 10:10:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Events\MigrationsEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationsStarted.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationsStarted.php on line 5
+[02-Jul-2025 10:13:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Events\MigrationEvent" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationStarted.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Events/MigrationStarted.php on line 5

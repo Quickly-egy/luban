@@ -1,0 +1,48 @@
+[15-Jun-2025 10:32:20 UTC] PHP Fatal error:  Uncaught Error: Class "Jaybizzle\CrawlerDetect\Fixtures\AbstractProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Exclusions.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Exclusions.php on line 14
+[15-Jun-2025 23:01:28 UTC] PHP Fatal error:  Uncaught Error: Class "Jaybizzle\CrawlerDetect\Fixtures\AbstractProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Headers.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Headers.php on line 14
+[20-Jun-2025 08:08:57 UTC] PHP Fatal error:  Uncaught Error: Class "Jaybizzle\CrawlerDetect\Fixtures\AbstractProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Crawlers.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Crawlers.php on line 14
+[25-Jun-2025 19:02:28 UTC] PHP Fatal error:  Uncaught Error: Class "Jaybizzle\CrawlerDetect\Fixtures\AbstractProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Crawlers.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Crawlers.php on line 14
+[25-Jun-2025 19:02:29 UTC] PHP Fatal error:  Uncaught Error: Class "Jaybizzle\CrawlerDetect\Fixtures\AbstractProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Exclusions.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Exclusions.php on line 14
+[25-Jun-2025 19:02:30 UTC] PHP Fatal error:  Uncaught Error: Class "Jaybizzle\CrawlerDetect\Fixtures\AbstractProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Headers.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Headers.php on line 14
+[02-Jul-2025 02:24:01 UTC] PHP Fatal error:  Uncaught Error: Class "Jaybizzle\CrawlerDetect\Fixtures\AbstractProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Exclusions.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Exclusions.php on line 14
+[02-Jul-2025 02:24:35 UTC] PHP Fatal error:  Uncaught Error: Class "Jaybizzle\CrawlerDetect\Fixtures\AbstractProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Headers.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Headers.php on line 14
+[02-Jul-2025 02:25:38 UTC] PHP Fatal error:  Uncaught Error: Class "Jaybizzle\CrawlerDetect\Fixtures\AbstractProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Crawlers.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Crawlers.php on line 14
+[02-Jul-2025 02:36:04 UTC] PHP Fatal error:  Uncaught Error: Class "Jaybizzle\CrawlerDetect\Fixtures\AbstractProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Exclusions.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Exclusions.php on line 14
+[02-Jul-2025 02:36:35 UTC] PHP Fatal error:  Uncaught Error: Class "Jaybizzle\CrawlerDetect\Fixtures\AbstractProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Headers.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Headers.php on line 14
+[02-Jul-2025 02:37:37 UTC] PHP Fatal error:  Uncaught Error: Class "Jaybizzle\CrawlerDetect\Fixtures\AbstractProvider" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Crawlers.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/jaybizzle/crawler-detect/src/Fixtures/Crawlers.php on line 14

@@ -1,0 +1,32 @@
+[25-Jun-2025 19:06:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Query\Processors\Processor" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/Processors/MySqlProcessor.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/Processors/MySqlProcessor.php on line 5
+[25-Jun-2025 19:06:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Query\Processors\Processor" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/Processors/PostgresProcessor.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/Processors/PostgresProcessor.php on line 7
+[25-Jun-2025 19:06:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Query\Processors\Processor" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/Processors/SQLiteProcessor.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/Processors/SQLiteProcessor.php on line 5
+[25-Jun-2025 19:06:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Query\Processors\Processor" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/Processors/SqlServerProcessor.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/Processors/SqlServerProcessor.php on line 9
+[27-Jun-2025 16:23:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Query\Processors\Processor" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/Processors/SqlServerProcessor.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/Processors/SqlServerProcessor.php on line 9
+[27-Jun-2025 16:23:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Query\Processors\Processor" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/Processors/PostgresProcessor.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/Processors/PostgresProcessor.php on line 7
+[27-Jun-2025 16:25:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Query\Processors\Processor" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/Processors/MySqlProcessor.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/Processors/MySqlProcessor.php on line 5
+[27-Jun-2025 16:26:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Query\Processors\Processor" not found in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/Processors/SQLiteProcessor.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/quiczwaq/app.quickly.codes/luban-elgazal/vendor/laravel/framework/src/Illuminate/Database/Query/Processors/SQLiteProcessor.php on line 5
